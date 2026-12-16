@@ -1,0 +1,247 @@
+@import "tailwindcss";
+
+/* ============================================================
+   Hoopers Construction Services — design tokens v2
+   Yellow + Mack-blue paired system on a rich navy ink canvas.
+   Built for conversion: bigger type, hotter color, more depth.
+   ============================================================ */
+
+:root {
+  /* Primary brand — signal yellow (Hoopers logo) */
+  --brand-yellow: #FFC700;
+  --brand-yellow-600: #E6B400;
+  --brand-yellow-300: #FFE066;
+
+  /* Secondary brand — Mack-truck electric cobalt */
+  --brand-blue: #2453FF;
+  --brand-blue-600: #1E40DD;
+  --brand-blue-300: #6E8AFF;
+
+  /* Ink palette — navy-leaning so the blue pops */
+  --ink: #07090F;
+  --ink-soft: #10131F;
+  --ink-elevated: #161B2C;
+  --ink-muted: #7A7F8E;
+
+  /* Lines */
+  --line: rgba(255, 255, 255, 0.07);
+  --line-strong: rgba(255, 255, 255, 0.14);
+  --line-blue: rgba(36, 83, 255, 0.35);
+  --line-yellow: rgba(255, 199, 0, 0.35);
+
+  /* Paper / light surfaces */
+  --paper: #F7F7F5;
+
+  /* Surfaces */
+  --background: var(--ink);
+  --foreground: #F5F6FA;
+
+  /* Motion */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-bounce: cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-brand: var(--brand-yellow);
+  --color-brand-600: var(--brand-yellow-600);
+  --color-brand-300: var(--brand-yellow-300);
+  --color-blue: var(--brand-blue);
+  --color-blue-600: var(--brand-blue-600);
+  --color-blue-300: var(--brand-blue-300);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-ink-elevated: var(--ink-elevated);
+  --color-ink-muted: var(--ink-muted);
+  --color-paper: var(--paper);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-line-blue: var(--line-blue);
+  --color-line-yellow: var(--line-yellow);
+
+  --font-sans: var(--font-sans), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-display: var(--font-display), var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius: 14px;
+  --radius-lg: 22px;
+  --radius-2xl: 32px;
+
+  --shadow-glow-yellow: 0 14px 60px -12px rgba(255, 199, 0, 0.55);
+  --shadow-glow-blue: 0 14px 60px -12px rgba(36, 83, 255, 0.55);
+  --shadow-lift: 0 30px 80px -30px rgba(0, 0, 0, 0.7);
+}
+
+html,
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
+
+body {
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: var(--brand-yellow);
+  color: var(--ink);
+}
+
+:focus-visible {
+  outline: 2px solid var(--brand-yellow);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+/* ---------- Utility surfaces ---------- */
+
+.hairline {
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    var(--line-strong) 20%,
+    var(--line-strong) 80%,
+    transparent 100%
+  );
+  height: 1px;
+}
+
+.grain {
+  background-image: radial-gradient(
+    rgba(255, 255, 255, 0.04) 1px,
+    transparent 1px
+  );
+  background-size: 3px 3px;
+}
+
+/* Subtle electric mesh used behind hero and key sections */
+.mesh-bg {
+  background:
+    radial-gradient(
+      80% 60% at 15% 10%,
+      rgba(36, 83, 255, 0.22) 0%,
+      transparent 60%
+    ),
+    radial-gradient(
+      60% 50% at 90% 90%,
+      rgba(255, 199, 0, 0.18) 0%,
+      transparent 60%
+    ),
+    var(--ink);
+}
+
+.mesh-bg-soft {
+  background:
+    radial-gradient(
+      60% 50% at 20% 0%,
+      rgba(36, 83, 255, 0.10) 0%,
+      transparent 70%
+    ),
+    radial-gradient(
+      50% 40% at 100% 100%,
+      rgba(255, 199, 0, 0.08) 0%,
+      transparent 70%
+    ),
+    var(--ink-soft);
+}
+
+/* Big gradient text used on H1 accents */
+.text-gradient-brand {
+  background-image: linear-gradient(
+    100deg,
+    var(--brand-yellow) 0%,
+    var(--brand-yellow-300) 35%,
+    var(--brand-blue-300) 65%,
+    var(--brand-blue) 100%
+  );
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  background-size: 200% 100%;
+  animation: gradient-pan 10s linear infinite;
+}
+
+@keyframes gradient-pan {
+  from { background-position: 0% 50%; }
+  to   { background-position: 200% 50%; }
+}
+
+.h-display {
+  font-family: var(--font-display);
+  font-weight: 800;
+  letter-spacing: -0.035em;
+  line-height: 0.95;
+  text-wrap: balance;
+}
+
+/* Conic ring used on stat tiles + floating proof cards */
+.conic-ring {
+  background:
+    conic-gradient(
+      from 180deg at 50% 50%,
+      var(--brand-yellow) 0deg,
+      var(--brand-blue) 120deg,
+      var(--brand-yellow) 240deg,
+      var(--brand-blue) 360deg
+    );
+  filter: blur(28px);
+  opacity: 0.35;
+}
+
+/* ---------- Motion ---------- */
+
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+@keyframes marquee-reverse {
+  from { transform: translateX(-50%); }
+  to   { transform: translateX(0); }
+}
+.animate-marquee {
+  animation: marquee 38s linear infinite;
+}
+.animate-marquee-reverse {
+  animation: marquee-reverse 46s linear infinite;
+}
+.pauseable:hover,
+.group:hover .pauseable {
+  animation-play-state: paused;
+}
+
+@keyframes pulse-ring {
+  0%   { box-shadow: 0 0 0 0 rgba(255, 199, 0, 0.6); }
+  70%  { box-shadow: 0 0 0 18px rgba(255, 199, 0, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(255, 199, 0, 0); }
+}
+.pulse-ring { animation: pulse-ring 2.4s var(--ease-out-expo) infinite; }
+
+@keyframes pulse-ring-blue {
+  0%   { box-shadow: 0 0 0 0 rgba(36, 83, 255, 0.6); }
+  70%  { box-shadow: 0 0 0 18px rgba(36, 83, 255, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(36, 83, 255, 0); }
+}
+.pulse-ring-blue { animation: pulse-ring-blue 2.4s var(--ease-out-expo) infinite; }
+
+@keyframes float-y {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(-8px); }
+}
+.float-y { animation: float-y 5s ease-in-out infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee,
+  .animate-marquee-reverse,
+  .float-y,
+  .pulse-ring,
+  .pulse-ring-blue,
+  .text-gradient-brand { animation: none; }
+  * {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}

@@ -72,7 +72,7 @@ export function QuickFacts({ place, serviceLabel }: QuickFactsProps) {
         </dd>
 
         <dt className="font-medium uppercase tracking-[0.12em] text-[11px] text-foreground/55">Pricing</dt>
-        <dd className="text-foreground/90">Flat-rate dumpsters from $600 · No hidden fuel or environmental fees.</dd>
+        <dd className="text-foreground/90">Flat-rate dumpsters from $512 · No hidden fuel or environmental fees.</dd>
 
         <dt className="font-medium uppercase tracking-[0.12em] text-[11px] text-foreground/55">Licensed &amp; insured</dt>
         <dd className="text-foreground/90">Yes — licensed and insured for Florida demolition, hauling &amp; roll-off.</dd>

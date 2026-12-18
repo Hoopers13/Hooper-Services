@@ -27,11 +27,11 @@ export const PSEO_SERVICES: PseoService[] = [
       "Flat-rate 20 and 30-yard roll-off containers with same-day delivery goal and clean, branded trucks.",
     proof: [
       "Two sizes in stock — 20 and 30 cubic yard, plus a heavy-duty concrete can",
-      "Flat-rate pricing from $600, no hidden fuel or environmental fees",
+      "Flat-rate pricing from $512, no hidden fuel or environmental fees",
       "14-day rental window included",
       "Family-owned out of Brooksville — call the office, talk to a person",
     ],
-    pricing: "From $600 (20 yd) · $700 (30 yd)",
+    pricing: "From $512 (20 yd) · $617 (30 yd)",
     pillarHref: "/dumpsters",
   },
   {
@@ -41,14 +41,14 @@ export const PSEO_SERVICES: PseoService[] = [
     category: "dumpster",
     intent: "transactional",
     promise:
-      "Our most popular size — 20-yard roll-off for kitchen/bath remodels, deck rebuilds, and mid-size cleanouts. $600 flat with 3.5 tons.",
+      "Our most popular size — 20-yard roll-off for kitchen/bath remodels, deck rebuilds, and mid-size cleanouts. $512 flat with 3.5 tons.",
     proof: [
       "20-yard capacity holds ~6 pickup-truck loads of debris",
-      "3.5 tons included in the $600 flat rate",
+      "3.5 tons included in the $512 flat rate",
       "Low-profile walls make loading by hand simple",
       "14-day rental window standard",
     ],
-    pricing: "$600 flat — 3.5 tons included",
+    pricing: "$512 flat — 3.5 tons included",
     pillarHref: "/dumpsters",
   },
   {
@@ -58,14 +58,14 @@ export const PSEO_SERVICES: PseoService[] = [
     category: "dumpster",
     intent: "transactional",
     promise:
-      "The big one — 30-yard roll-off for full-house cleanouts, new construction, and demo waste. $700 flat with 4.5 tons.",
+      "The big one — 30-yard roll-off for full-house cleanouts, new construction, and demo waste. $617 flat with 4.5 tons.",
     proof: [
       "30-yard capacity — handles full-home cleanouts and small demo jobs",
-      "4.5 tons included in the $700 flat rate",
+      "4.5 tons included in the $617 flat rate",
       "Same trucks, same drivers — no third-party dispatchers",
       "Need a permit pull? We'll walk you through it",
     ],
-    pricing: "$700 flat — 4.5 tons included",
+    pricing: "$617 flat — 4.5 tons included",
     pillarHref: "/dumpsters",
   },
   {

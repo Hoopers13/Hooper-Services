@@ -10,6 +10,7 @@ import { ServiceAreaMarquee } from "@/components/marquee";
 import { Reveal } from "@/components/reveal";
 import { Faq } from "@/components/faq";
 import { QuickFacts } from "@/components/quick-facts";
+import { WorkGallery } from "@/components/work-gallery";
 import { JsonLd } from "@/components/json-ld";
 import { faqSchema } from "@/lib/schema";
 import { asset } from "@/lib/media";
@@ -51,7 +52,7 @@ export default function HomePage() {
         secondaryCta={{ href: "/services", label: "See what we do" }}
         proof={{
           eyebrow: "Flat-rate roll-off",
-          value: "$600",
+          value: "$512",
           note: "20-yard delivered, picked up, and dumped. 3.5 tons included, 14-day rental for homeowners.",
         }}
       />
@@ -146,6 +147,24 @@ export default function HomePage() {
           </Reveal>
         </div>
       </section>
+
+      {/* Recent work */}
+      <Section eyebrow="On the job" id="our-work">
+        <Reveal>
+          <div className="grid gap-6 md:grid-cols-12 md:items-end">
+            <h2 className="h-display text-4xl md:text-6xl text-white md:col-span-7">
+              Real jobs. Real crews. Our trucks.
+            </h2>
+            <p className="md:col-span-5 md:pl-8 text-foreground/70 leading-relaxed">
+              Every photo here is a Hoopers truck, a Hoopers can, or a Hoopers
+              operator on a Central Florida jobsite.
+            </p>
+          </div>
+        </Reveal>
+        <div className="mt-12">
+          <WorkGallery />
+        </div>
+      </Section>
 
       {/* Dumpsters */}
       <Section eyebrow="Roll-off sizes" id="dumpsters" tone="dark">

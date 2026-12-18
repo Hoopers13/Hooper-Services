@@ -9,14 +9,14 @@ import { SITE } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Dumpster sizes, prices, and what fits — Hoopers guide",
-  description: `Published Central Florida roll-off rates: 20-yard from $600, 30-yard from $700, ${PRICING_TERMS.overagePerTon}/ton overage. Sizing notes from the Brooksville yard.`,
+  description: `Published Central Florida roll-off rates: 20-yard from $512, 30-yard from $617, ${PRICING_TERMS.overagePerTon}/ton overage. Sizing notes from the Brooksville yard.`,
   alternates: { canonical: `${SITE.url}/blog` },
 };
 
 const faqs = [
   {
     q: "How much is a roll-off dumpster from Hoopers?",
-    a: "The published flat rates are $600 for a 20-yard with 3.5 tons included and $700 for a 30-yard with 4.5 tons included. The heavy-duty concrete can is quoted by the load. Extra days are $10. Extra weight is $55 per ton.",
+    a: "The published flat rates are $512 for a 20-yard with 3.5 tons included and $617 for a 30-yard with 4.5 tons included. The heavy-duty concrete can is quoted by the load. Extra days are $10. Extra weight is $55 per ton.",
   },
   {
     q: "How long can the dumpster stay?",
@@ -40,13 +40,13 @@ export default function BlogPage() {
           <article className="mt-8 space-y-4 text-foreground/80 leading-relaxed">
             <h2 className="text-2xl font-semibold text-foreground">How a bill is built</h2>
             <p>
-              The published card is $600 for a 20-yard with 3.5 tons and 14 days, or $700 for a 30-yard with 4.5 tons and 14 days. A day past that window is ${PRICING_TERMS.overagePerDay}. A ton past the allowance is ${PRICING_TERMS.overagePerTon}. There is no fuel line and no environmental line on that card. The heavy-duty concrete can is quoted by the load because concrete reaches the weight limit before the box looks full.
+              The published card is $512 for a 20-yard with 3.5 tons and 14 days, or $617 for a 30-yard with 4.5 tons and 14 days. A day past that window is ${PRICING_TERMS.overagePerDay}. A ton past the allowance is ${PRICING_TERMS.overagePerTon}. There is no fuel line and no environmental line on that card. The heavy-duty concrete can is quoted by the load because concrete reaches the weight limit before the box looks full.
             </p>
             <p>
-              Example: a 20-yard that scales at 4.2 tons is 0.7 tons over 3.5. At $55 a ton that is $38.50 on top of the $600. A 30-yard that scales at 6 tons is 1.5 tons over 4.5, which is $82.50 on top of the $700. A can that stays 21 days is 7 extra days, $70, on whichever size you rented. Mixed remodel debris usually stays inside the allowance. Dirt, tile, and block usually do not.
+              Example: a 20-yard that scales at 4.2 tons is 0.7 tons over 3.5. At $55 a ton that is $38.50 on top of the $512. A 30-yard that scales at 6 tons is 1.5 tons over 4.5, which is $82.50 on top of the $617. A can that stays 21 days is 7 extra days, $70, on whichever size you rented. Mixed remodel debris usually stays inside the allowance. Dirt, tile, and block usually do not.
             </p>
             <p>
-              We do not publish a 10-yard can. A small pile still uses the 20-yard at $600. Two 20-yard drops are $1,200 before any overage. One 30-yard is $700. If the pile is nine or ten pickup loads, start with the larger can. The 20-yard is still the right call for a full-house cleanout, a larger remodel, a mid-size roof, and light demo when the volume fits six or seven pickup loads and the driveway can hold a 16-foot box.
+              We do not publish a 10-yard can. A small pile still uses the 20-yard at $512. Two 20-yard drops are $1,024 before any overage. One 30-yard is $617. If the pile is nine or ten pickup loads, start with the larger can. The 20-yard is still the right call for a full-house cleanout, a larger remodel, a mid-size roof, and light demo when the volume fits six or seven pickup loads and the driveway can hold a 16-foot box.
             </p>
             <p>
               You load a rental. If the crew has to load it, that is junk removal, and it is not priced off this card. If the structure is coming down, that is demolition, and haul-off is part of that crew. Call {SITE.phone}. Trucks leave {SITE.address.street}, {SITE.address.city}. Read the{" "}

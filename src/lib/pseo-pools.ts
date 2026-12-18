@@ -389,7 +389,7 @@ export const BENEFITS_CATEGORY: Record<ServiceCategory, string[]> = {
     "14-day rental window standard, with easy swaps and extensions.",
     "Mixed C&D debris welcome — no three-way sorting required.",
     "Same-day swap-outs to keep active job sites moving.",
-    "Flat pricing from $600 with the tonnage built in.",
+    "Flat pricing from $512 with the tonnage built in.",
     "Fast, no-drama pickup the day you call it done.",
     "Right-sized recommendations so you don't pay for a second haul.",
     "Low-profile walls on the 20-yard make loading by hand easy.",
@@ -658,7 +658,7 @@ export const FAQ_CATEGORY: Record<ServiceCategory, FaqEntry[]> = {
     },
     {
       q: "How much does a dumpster cost in {place}?",
-      a: "Flat-rate: $600 for a 20-yard (3.5 tons) and $700 for a 30-yard (4.5 tons), delivery, pickup, and dump included. Concrete/heavy-duty cans are quoted on the call.",
+      a: "Flat-rate: $512 for a 20-yard (3.5 tons) and $617 for a 30-yard (4.5 tons), delivery, pickup, and dump included. Concrete/heavy-duty cans are quoted on the call.",
     },
     {
       q: "Can you swap or add a container mid-project in {place}?",

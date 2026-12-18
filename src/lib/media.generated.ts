@@ -2,6 +2,8 @@
 // Re-run `node scripts/upload-blob.mjs` after adding/removing media.
 
 export const MEDIA = {
+  "images/work-30-yard-dumpsters-on-jobsite.jpg": "/images/work-30-yard-dumpsters-on-jobsite.jpg",
+  "images/work-rolloff-truck-setting-dumpster.jpg": "/images/work-rolloff-truck-setting-dumpster.jpg",
   "images/citypages-15yd-hoopers-dumpster-driveway.jpg": "/images/citypages-15yd-hoopers-dumpster-driveway.jpg",
   "images/citytemplate-yellow-dumpster-residential-driveway.jpg": "/images/citytemplate-yellow-dumpster-residential-driveway.jpg",
   "images/dumpsters-15-yard-hoopers-branded.jpeg": "/images/dumpsters-15-yard-hoopers-branded.jpeg",

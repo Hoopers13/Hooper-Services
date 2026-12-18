@@ -18,7 +18,7 @@ const FAQS: { q: string; a: string }[] = [
   },
   {
     q: "How much does a roll-off dumpster cost in Brooksville, FL?",
-    a: "Hoopers' flat-rate pricing: $600 for a 20-yard (3.5 tons included) and $700 for a 30-yard (4.5 tons included). Includes delivery, pickup, dump fees, and the included tonnage. No hidden fuel or environmental surcharges. Concrete/heavy-duty cans are quoted on the call.",
+    a: "Hoopers' flat-rate pricing: $512 for a 20-yard (3.5 tons included) and $617 for a 30-yard (4.5 tons included). Includes delivery, pickup, dump fees, and the included tonnage. No hidden fuel or environmental surcharges. Concrete/heavy-duty cans are quoted on the call.",
   },
   {
     q: "How long is the dumpster rental?",

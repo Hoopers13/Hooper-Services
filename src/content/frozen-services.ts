@@ -22,7 +22,7 @@ export type FrozenServicePage = {
 const UPDATED = CONTENT_VERSION_DATE;
 
 const RATES =
-  "The published card at the Brooksville yard is $600 for a 20-yard roll-off with 3.5 tons included, and $700 for a 30-yard roll-off with 4.5 tons included. Both include 14 days. A day past that window is $10. A ton past the allowance is $55. The heavy-duty concrete can is the same 20-yard box, quoted by the load because concrete hits the tonnage limit before it fills the rim. Contractor and repeat-account pricing is quoted separately.";
+  "The published card at the Brooksville yard is $512 for a 20-yard roll-off with 3.5 tons included, and $617 for a 30-yard roll-off with 4.5 tons included. Both include 14 days. A day past that window is $10. A ton past the allowance is $55. The heavy-duty concrete can is the same 20-yard box, quoted by the load because concrete hits the tonnage limit before it fills the rim. Contractor and repeat-account pricing is quoted separately.";
 
 const YARD =
   "Every truck leaves 16297 Cortez Blvd, Brooksville, FL 34601. The dispatch number is (352) 238-3147. There is no second office in Spring Hill, Tampa, or anywhere else on the list. Same- or next-business-day is the scheduling goal once the street address is known. It is not a promise that ignores drive time or a full board.";
@@ -38,10 +38,10 @@ export const FROZEN_SERVICES: FrozenServicePage[] = [
     slug: "dumpster-rental",
     title: "Dumpster Rental in Brooksville, FL",
     description:
-      "Dumpster rental from Hoopers: $600 for a 20-yard with 3.5 tons, $700 for a 30-yard with 4.5 tons, 14 days included. Call (352) 238-3147.",
+      "Dumpster rental from Hoopers: $512 for a 20-yard with 3.5 tons, $617 for a 30-yard with 4.5 tons, 14 days included. Call (352) 238-3147.",
     h1: "Dumpster rental in Brooksville, Florida",
     lead:
-      "A dumpster rental from Hoopers is a roll-off container dropped from the Brooksville yard: $600 for the 20-yard with 3.5 tons, or $700 for the 30-yard with 4.5 tons, for 14 days.",
+      "A dumpster rental from Hoopers is a roll-off container dropped from the Brooksville yard: $512 for the 20-yard with 3.5 tons, or $617 for the 30-yard with 4.5 tons, for 14 days.",
     links: [
       { href: "/dumpsters", label: "Compare the cans" },
       { href: "/20-yard-dumpster", label: "20-yard details" },
@@ -71,7 +71,7 @@ export const FROZEN_SERVICES: FrozenServicePage[] = [
         heading: "Which can to ask for",
         paragraphs: [
           "Count the debris in pickup loads before you call. Around six loads of mixed remodel trash is the 20-yard. Roofing plus household junk, or a full house cleanout, is the 30-yard. A pile that is mostly concrete, block, or brick is the heavy-duty 20-yard even when the pile looks small. Dense material reaches 3.5 tons while the box still looks half empty.",
-          "Do not order a 10-yard from this yard. We do not publish a 10-yard can. The sizes on the card are 20, 30, and the heavy-duty concrete 20. If a smaller pile is all you have, the 20-yard is still the can we drop, at the $600 rate, and you simply will not fill it.",
+          "Do not order a 10-yard from this yard. We do not publish a 10-yard can. The sizes on the card are 20, 30, and the heavy-duty concrete 20. If a smaller pile is all you have, the 20-yard is still the can we drop, at the $512 rate, and you simply will not fill it.",
         ],
       },
       {
@@ -84,7 +84,7 @@ export const FROZEN_SERVICES: FrozenServicePage[] = [
     faqs: [
       {
         q: "How much is a dumpster rental from Hoopers?",
-        a: "The published rates are $600 for a 20-yard with 3.5 tons and $700 for a 30-yard with 4.5 tons. Both include 14 days. Extra days are $10. Extra tons are $55 each.",
+        a: "The published rates are $512 for a 20-yard with 3.5 tons and $617 for a 30-yard with 4.5 tons. Both include 14 days. Extra days are $10. Extra tons are $55 each.",
       },
       {
         q: "How long can the dumpster stay?",
@@ -108,10 +108,10 @@ export const FROZEN_SERVICES: FrozenServicePage[] = [
     slug: "20-yard-dumpster",
     title: "20 Yard Dumpster Rental in Brooksville, FL",
     description:
-      "20 yard dumpster rental is $600 with 3.5 tons and 14 days. The box is 16 ft by 7.5 ft by 5 ft. Call Hoopers at (352) 238-3147.",
+      "20 yard dumpster rental is $512 with 3.5 tons and 14 days. The box is 16 ft by 7.5 ft by 5 ft. Call Hoopers at (352) 238-3147.",
     h1: "20 yard dumpster rental in Brooksville, Florida",
     lead:
-      "The 20-yard dumpster rental from Hoopers is $600, with 3.5 tons and 14 days included, in a box that is 16 feet long, 7.5 feet wide, and 5 feet high.",
+      "The 20-yard dumpster rental from Hoopers is $512, with 3.5 tons and 14 days included, in a box that is 16 feet long, 7.5 feet wide, and 5 feet high.",
     links: [
       { href: "/dumpster-rental", label: "All dumpster rentals" },
       { href: "/30-yard-dumpster", label: "When you need the 30-yard" },
@@ -124,7 +124,7 @@ export const FROZEN_SERVICES: FrozenServicePage[] = [
         paragraphs: [
           "About six to seven pickup-truck loads. That is a kitchen and bath remodel, a deck tear-off, a single-layer roof on a modest house, or a garage cleanout with some furniture. The walls are low enough that a homeowner can throw debris over the side without a ladder. It is the can we drop most often because it fits a residential driveway and still takes a real remodel.",
           RATES,
-          "If the debris is concrete, block, or brick, do not use this standard 20-yard. Ask for the heavy-duty concrete can. It is the same outer size, but it is rated for dense loads, and it is priced by the load rather than the $600 mixed-debris rate. A standard can full of concrete will exceed 3.5 tons long before it looks full, and the $55-per-ton overage will cost more than booking the right box.",
+          "If the debris is concrete, block, or brick, do not use this standard 20-yard. Ask for the heavy-duty concrete can. It is the same outer size, but it is rated for dense loads, and it is priced by the load rather than the $512 mixed-debris rate. A standard can full of concrete will exceed 3.5 tons long before it looks full, and the $55-per-ton overage will cost more than booking the right box.",
         ],
       },
       {
@@ -132,14 +132,14 @@ export const FROZEN_SERVICES: FrozenServicePage[] = [
         paragraphs: [
           "The 20-yard is the can we publish for a full-house cleanout, a larger remodel, a mid-size roof, and light demo. Use the 30-yard when the pile is a new addition, an estate, or roofing plus an interior gut that will not fit six or seven pickup loads. People who guess low and then order a second 20-yard spend more than starting with the larger can. If you are unsure, describe the pile in pickup loads.",
           YARD,
-          "The 20-yard still comes from Brooksville, including jobs in Spring Hill, Pasco, Citrus, and the Tampa side of the map. The rate on this page is the published card. A longer drive does not add a fuel line to the $600. If the street cannot take the truck, we say so before the drop instead of after.",
+          "The 20-yard still comes from Brooksville, including jobs in Spring Hill, Pasco, Citrus, and the Tampa side of the map. The rate on this page is the published card. A longer drive does not add a fuel line to the $512. If the street cannot take the truck, we say so before the drop instead of after.",
         ],
       },
     ],
     faqs: [
       {
         q: "How much is a 20 yard dumpster?",
-        a: "$600 flat from Hoopers, with 3.5 tons and 14 days. Extra days are $10. Extra weight is $55 per ton.",
+        a: "$512 flat from Hoopers, with 3.5 tons and 14 days. Extra days are $10. Extra weight is $55 per ton.",
       },
       {
         q: "How big is a 20-yard dumpster?",
@@ -147,7 +147,7 @@ export const FROZEN_SERVICES: FrozenServicePage[] = [
       },
       {
         q: "Can I put concrete in a 20-yard?",
-        a: "Only in the heavy-duty concrete can, which is quoted separately. The $600 20-yard is for mixed construction and household debris.",
+        a: "Only in the heavy-duty concrete can, which is quoted separately. The $512 20-yard is for mixed construction and household debris.",
       },
     ],
   }),
@@ -155,10 +155,10 @@ export const FROZEN_SERVICES: FrozenServicePage[] = [
     slug: "30-yard-dumpster",
     title: "30 Yard Dumpster Rental in Brooksville, FL",
     description:
-      "30 yard dumpster rental is $700 with 4.5 tons and 14 days. The box is 22 ft by 7.5 ft by 6 ft. Call Hoopers at (352) 238-3147.",
+      "30 yard dumpster rental is $617 with 4.5 tons and 14 days. The box is 22 ft by 7.5 ft by 6 ft. Call Hoopers at (352) 238-3147.",
     h1: "30 yard dumpster rental in Brooksville, Florida",
     lead:
-      "The 30-yard dumpster rental from Hoopers is $700, with 4.5 tons and 14 days included, in a box that is 22 feet long, 7.5 feet wide, and 6 feet high.",
+      "The 30-yard dumpster rental from Hoopers is $617, with 4.5 tons and 14 days included, in a box that is 22 feet long, 7.5 feet wide, and 6 feet high.",
     links: [
       { href: "/dumpster-rental", label: "All dumpster rentals" },
       { href: "/20-yard-dumpster", label: "The smaller 20-yard" },
@@ -185,7 +185,7 @@ export const FROZEN_SERVICES: FrozenServicePage[] = [
     faqs: [
       {
         q: "How much is a 30 yard dumpster?",
-        a: "$700 flat from Hoopers, with 4.5 tons and 14 days. Extra days are $10. Extra weight is $55 per ton.",
+        a: "$617 flat from Hoopers, with 4.5 tons and 14 days. Extra days are $10. Extra weight is $55 per ton.",
       },
       {
         q: "How big is a 30-yard dumpster?",
@@ -193,7 +193,7 @@ export const FROZEN_SERVICES: FrozenServicePage[] = [
       },
       {
         q: "Is the 30-yard worth it over the 20-yard?",
-        a: "Yes when the pile is a whole house, an addition, or roofing plus interior demo. The price difference is $100. A second 20-yard drop costs another $600.",
+        a: "Yes when the pile is a whole house, an addition, or roofing plus interior demo. The price difference is $105. A second 20-yard drop costs another $512.",
       },
     ],
   }),
@@ -215,10 +215,10 @@ export const FROZEN_SERVICES: FrozenServicePage[] = [
       {
         heading: "What builders actually get",
         paragraphs: [
-          "One office, not a national call center. You talk to dispatch at (352) 238-3147. The cans are the same 20-yard and 30-yard boxes on the public card: $600 with 3.5 tons, or $700 with 4.5 tons, 14 days, then $10 a day and $55 a ton. A standing account can be priced differently for repeat swaps. That number is quoted. It is not listed here because it depends on how many sites you run.",
+          "One office, not a national call center. You talk to dispatch at (352) 238-3147. The cans are the same 20-yard and 30-yard boxes on the public card: $512 with 3.5 tons, or $617 with 4.5 tons, 14 days, then $10 a day and $55 a ton. A standing account can be priced differently for repeat swaps. That number is quoted. It is not listed here because it depends on how many sites you run.",
           "The point of a construction can is the swap. When the box is full, the crew should not stop. Call for a pull and a fresh set on the same visit. Tell us the gate code, the superintendent's name, and whether the can sits on the street or inside the fence. Street placement may need a permit from that city. We will say so. We do not pull city permits in your name unless that was part of the quote.",
           YARD,
-          "Debris on a construction can is lumber, drywall, packaging, roofing, and light demo. Concrete and block go in the heavy-duty can, not mixed into a $600 box until it is overweight. If the site also needs the building torn down, that is the demolition crew, not a rental. The dumpster is the container. The demolition page is the crew.",
+          "Debris on a construction can is lumber, drywall, packaging, roofing, and light demo. Concrete and block go in the heavy-duty can, not mixed into a $512 box until it is overweight. If the site also needs the building torn down, that is the demolition crew, not a rental. The dumpster is the container. The demolition page is the crew.",
         ],
       },
     ],
@@ -228,7 +228,7 @@ export const FROZEN_SERVICES: FrozenServicePage[] = [
         a: "Same- or next-business-day is the goal from the Brooksville yard once dispatch has the address. It depends on the board and the drive.",
       },
       {
-        q: "Is builder pricing the same as the $600 and $700 card?",
+        q: "Is builder pricing the same as the $512 and $617 card?",
         a: "The card is the published rate. Repeat and multi-site accounts are quoted separately. Call (352) 238-3147.",
       },
     ],
@@ -254,7 +254,7 @@ export const FROZEN_SERVICES: FrozenServicePage[] = [
         heading: "What this crew tears down",
         paragraphs: [
           "Residential tear-downs, garage and outbuilding removal, interior gutting, pool shells, slabs, and selective commercial demo. The machines are excavators and skid steers that belong to the company. The debris leaves on our roll-offs and tri-axles. You are not hiring a demo guy who then subcontracts the dumpster.",
-          "A demolition quote needs the address, what is coming down, and whether utilities are still connected. House demolition on this site includes permit and utility coordination in the published scope. A bare dumpster rental does not. If you only need a can because your own crew is doing the tear-out, use the dumpster rental page and the $600 or $700 card.",
+          "A demolition quote needs the address, what is coming down, and whether utilities are still connected. House demolition on this site includes permit and utility coordination in the published scope. A bare dumpster rental does not. If you only need a can because your own crew is doing the tear-out, use the dumpster rental page and the $512 or $617 card.",
           "The published claim on this service is that about 80 percent of demolition debris is recycled, meaning concrete, metal, and clean wood are pulled out of the landfill stream when the load allows it. That is a yard practice, not a promise that every stick on your lot will miss the landfill. Mixed trash still goes to a proper facility.",
           YARD,
           "Contact our office for Florida demolition licensing and insurance information. Ask the office if a GC or a county wants the certificate before the bid.",
@@ -275,7 +275,7 @@ export const FROZEN_SERVICES: FrozenServicePage[] = [
       },
       {
         q: "Can I just rent a dumpster instead?",
-        a: "Yes, if your crew is doing the tear-out. A 20-yard is $600 and a 30-yard is $700. Demolition is the crew plus the haul-off.",
+        a: "Yes, if your crew is doing the tear-out. A 20-yard is $512 and a 30-yard is $617. Demolition is the crew plus the haul-off.",
       },
       {
         q: "Are you licensed?",
@@ -385,7 +385,7 @@ export const FROZEN_SERVICES: FrozenServicePage[] = [
         paragraphs: [
           "A full removal breaks the shell and takes it away. A partial fill, sometimes called an engineered abandonment, breaks the bottom so it cannot hold water, then fills what remains. Which one you need depends on the next use of the yard and on what that county accepts. We will not guess that on a web page. Send the address and say whether you want lawn, a pad, or an addition on top of the old pool.",
           "Backfill is clean fill dirt, crushed concrete, or a mix. Both materials are delivered from our yard, not bought from a random truck on the day. Compaction is done in lifts so the ground does not sink after the first rain. The published finish is a grade ready for sod or hardscape, not the sod itself.",
-          "The concrete from the shell is a heavy load. It does not go in a standard $600 household dumpster. If you are doing the breakout yourself and only need a can, ask for the heavy-duty concrete container and a quote. If you want the crew, this is the page.",
+          "The concrete from the shell is a heavy load. It does not go in a standard $512 household dumpster. If you are doing the breakout yourself and only need a can, ask for the heavy-duty concrete container and a quote. If you want the crew, this is the page.",
           YARD,
         ],
       },
@@ -489,7 +489,7 @@ export const FROZEN_SERVICES: FrozenServicePage[] = [
       {
         heading: "What junk removal is, and what it is not",
         paragraphs: [
-          "It is a loaded cleanout. Furniture, appliances, yard debris, and the contents of a garage or a vacant rental. The crew does the lifting. That is the difference from a dumpster rental, where you load the can yourself for $600 or $700. If you can load, rent the can. If you cannot, or the house is full, book the crew.",
+          "It is a loaded cleanout. Furniture, appliances, yard debris, and the contents of a garage or a vacant rental. The crew does the lifting. That is the difference from a dumpster rental, where you load the can yourself for $512 or $617. If you can load, rent the can. If you cannot, or the house is full, book the crew.",
           "Estate, foreclosure, and heavy cleanouts are accepted. A house packed wall to wall is a walkthrough, not a guess from one photo of the driveway. Appliances and electronics are recycled, donated, or disposed of properly. The published rule is that nothing is dumped on a roadside.",
           "Same-day hauling is the goal on most cleanouts when the board allows it. It is the same Brooksville dispatch as the dumpsters. A cleanout in Pinellas or Polk is a longer slot than a garage in Spring Hill.",
           YARD,
@@ -500,7 +500,7 @@ export const FROZEN_SERVICES: FrozenServicePage[] = [
     faqs: [
       {
         q: "Is junk removal the same as a dumpster rental?",
-        a: "No. A dumpster rental means you load a 20-yard for $600 or a 30-yard for $700. Junk removal means Hoopers loads the pile.",
+        a: "No. A dumpster rental means you load a 20-yard for $512 or a 30-yard for $617. Junk removal means Hoopers loads the pile.",
       },
       {
         q: "Do you take appliances?",

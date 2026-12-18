@@ -27,7 +27,7 @@ export const SITE = {
 } as const;
 
 /** Bump when visible page copy changes. Sitemap lastModified uses this, not the build clock. */
-export const CONTENT_VERSION_DATE = "2026-09-29";
+export const CONTENT_VERSION_DATE = "2026-12-18";
 
 /**
  * Sister company. Hooper & Sons Concrete is a SEPARATE business on its own

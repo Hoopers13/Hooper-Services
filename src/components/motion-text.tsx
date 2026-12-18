@@ -11,8 +11,6 @@ type Props = {
   stagger?: number;
   /** highlight a span of words [start, endExclusive] in brand color */
   highlight?: [number, number];
-  /** color a span of words [start, endExclusive] red */
-  red?: [number, number];
   /** "word" (default) or "char" for letter-by-letter */
   by?: "word" | "char";
   as?: "h1" | "h2" | "h3" | "p" | "span" | "div";
@@ -47,26 +45,15 @@ export function MotionText({
   delay = 0,
   stagger = 0.06,
   highlight,
-  red,
   by = "word",
   as: As = "span",
 }: Props) {
   const reduce = useReducedMotion();
   const units =
     by === "word" ? text.split(" ").map((w) => w + " ") : Array.from(text);
-  const isRed = (i: number) => red !== undefined && i >= red[0] && i < red[1];
 
   if (reduce) {
-    if (!red) return <As className={className}>{text}</As>;
-    return (
-      <As className={className}>
-        {units.map((unit, i) => (
-          <span key={i} className={isRed(i) ? "text-red-600" : undefined}>
-            {unit}
-          </span>
-        ))}
-      </As>
-    );
+    return <As className={className}>{text}</As>;
   }
 
   return (
@@ -92,8 +79,7 @@ export function MotionText({
                 variants={childVariants}
                 className={cn(
                   "inline-block",
-                  inHighlight && "text-gradient-brand",
-                  isRed(i) && "text-red-600"
+                  inHighlight && "text-gradient-brand"
                 )}
               >
                 {unit === " " ? "\u00A0" : unit}

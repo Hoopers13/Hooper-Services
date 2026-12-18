@@ -43,6 +43,26 @@ export function ServicesGrid() {
           </Reveal>
         );
       })}
+      {/* Fill tile: with 8 services the 3-col grid leaves one gap — use it as a CTA */}
+      <Link
+        href="/contact"
+        className="group hidden lg:flex flex-col justify-between bg-brand p-7 text-ink transition-colors hover:bg-brand-300"
+      >
+        <span className="label-tick text-ink/70 [&::before]:bg-ink">Not on the list?</span>
+        <span>
+          <span className="block font-display text-3xl font-black leading-tight tracking-tight">
+            Not sure what you need?
+          </span>
+          <span className="mt-3 block text-sm text-ink/75">
+            Tell us about the job. We&apos;ll size the dumpster, scope the demo,
+            or quote the load.
+          </span>
+        </span>
+        <span className="mt-6 inline-flex items-center gap-2 font-semibold">
+          Talk to dispatch
+          <ArrowUpRight className="h-5 w-5 transition group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+        </span>
+      </Link>
     </div>
   );
 }

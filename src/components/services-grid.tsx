@@ -7,36 +7,37 @@ import { asset } from "@/lib/media";
 
 export function ServicesGrid() {
   return (
-    <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+    <div className="grid gap-px overflow-hidden rounded-xl border border-line bg-line md:grid-cols-2 lg:grid-cols-3">
       {SERVICES.map((s, i) => {
         const Icon = s.icon;
         return (
-          <Reveal key={s.slug} delay={i * 0.04}>
+          <Reveal key={s.slug} delay={i * 0.04} className="bg-ink-soft">
             <Link
               href={`/services#${s.slug}`}
-              className="group relative block overflow-hidden rounded-2xl border border-line bg-ink-soft hover:border-brand/60 transition-colors h-full"
+              className="group relative flex h-full flex-col bg-ink-soft transition-colors hover:bg-ink-elevated"
             >
-              <div className="relative aspect-[5/3] overflow-hidden">
+              <div className="relative aspect-[16/9] overflow-hidden">
                 <Image
                   src={asset(s.image)}
                   alt={s.title}
                   fill
                   sizes="(min-width:1024px) 33vw, (min-width:768px) 50vw, 100vw"
-                  className="object-cover transition-transform duration-700 group-hover:scale-105"
+                  className="object-cover grayscale-[35%] transition duration-700 group-hover:scale-105 group-hover:grayscale-0"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-ink via-ink/20 to-transparent" />
-                <span className="absolute top-4 left-4 inline-flex h-10 w-10 items-center justify-center rounded-full bg-background/70 backdrop-blur border border-line-strong">
-                  <Icon className="h-5 w-5 text-brand" />
+                <div className="absolute inset-0 bg-gradient-to-t from-ink-soft/90 via-transparent to-transparent" />
+                <span className="absolute top-0 left-0 font-mono text-xs font-semibold text-ink bg-brand px-2.5 py-1.5">
+                  {String(i + 1).padStart(2, "0")}
                 </span>
               </div>
-              <div className="p-5 md:p-6">
+              <div className="flex flex-1 flex-col p-6 md:p-7">
                 <div className="flex items-start justify-between gap-4">
-                  <h3 className="text-xl font-semibold tracking-tight text-foreground group-hover:text-brand transition-colors">
+                  <h3 className="flex items-center gap-2.5 font-display text-xl font-extrabold tracking-tight text-white">
+                    <Icon className="h-5 w-5 text-brand" aria-hidden />
                     {s.title}
                   </h3>
-                  <ArrowUpRight className="h-5 w-5 text-foreground/40 group-hover:text-brand group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
+                  <ArrowUpRight className="h-5 w-5 shrink-0 text-foreground/40 transition group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-brand" />
                 </div>
-                <p className="mt-2 text-sm text-foreground/70">{s.short}</p>
+                <p className="mt-3 text-sm leading-relaxed text-foreground/70">{s.short}</p>
               </div>
             </Link>
           </Reveal>

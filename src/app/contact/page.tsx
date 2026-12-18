@@ -35,7 +35,7 @@ export default async function ContactPage({
 
             <ul className="mt-10 space-y-5">
               <li className="flex gap-4">
-                <span className="inline-flex h-11 w-11 items-center justify-center rounded-full bg-brand/15 border border-brand/30 shrink-0">
+                <span className="inline-flex h-11 w-11 items-center justify-center rounded-lg bg-brand/15 border border-brand/30 shrink-0">
                   <Phone className="h-5 w-5 text-brand" />
                 </span>
                 <div>
@@ -46,7 +46,7 @@ export default async function ContactPage({
                 </div>
               </li>
               <li className="flex gap-4">
-                <span className="inline-flex h-11 w-11 items-center justify-center rounded-full bg-brand/15 border border-brand/30 shrink-0">
+                <span className="inline-flex h-11 w-11 items-center justify-center rounded-lg bg-brand/15 border border-brand/30 shrink-0">
                   <Mail className="h-5 w-5 text-brand" />
                 </span>
                 <div>
@@ -57,7 +57,7 @@ export default async function ContactPage({
                 </div>
               </li>
               <li className="flex gap-4">
-                <span className="inline-flex h-11 w-11 items-center justify-center rounded-full bg-brand/15 border border-brand/30 shrink-0">
+                <span className="inline-flex h-11 w-11 items-center justify-center rounded-lg bg-brand/15 border border-brand/30 shrink-0">
                   <MapPin className="h-5 w-5 text-brand" />
                 </span>
                 <div>
@@ -70,7 +70,7 @@ export default async function ContactPage({
                 </div>
               </li>
               <li className="flex gap-4">
-                <span className="inline-flex h-11 w-11 items-center justify-center rounded-full bg-brand/15 border border-brand/30 shrink-0">
+                <span className="inline-flex h-11 w-11 items-center justify-center rounded-lg bg-brand/15 border border-brand/30 shrink-0">
                   <Clock className="h-5 w-5 text-brand" />
                 </span>
                 <div>

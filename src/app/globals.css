@@ -1,36 +1,38 @@
 @import "tailwindcss";
 
 /* ============================================================
-   Hoopers Construction Services — design tokens v2
-   Yellow + Mack-blue paired system on a rich navy ink canvas.
-   Built for conversion: bigger type, hotter color, more depth.
+   Hoopers Construction Services — design tokens v3 ("Done right")
+   Industrial editorial: warm charcoal canvas, signal-yellow as the
+   single hot accent, steel blue as a quiet secondary. Crisp edges,
+   no neon glows, light "paper" bands for rhythm.
    ============================================================ */
 
 :root {
   /* Primary brand — signal yellow (Hoopers logo) */
-  --brand-yellow: #FFC700;
-  --brand-yellow-600: #E6B400;
-  --brand-yellow-300: #FFE066;
+  --brand-yellow: #FFC400;
+  --brand-yellow-600: #E5AF00;
+  --brand-yellow-300: #FFD95C;
 
-  /* Secondary brand — Mack-truck electric cobalt */
-  --brand-blue: #2453FF;
-  --brand-blue-600: #1E40DD;
-  --brand-blue-300: #6E8AFF;
+  /* Secondary — steel blue, used sparingly */
+  --brand-blue: #2F5BEA;
+  --brand-blue-600: #2449C4;
+  --brand-blue-300: #8FA8F5;
 
-  /* Ink palette — navy-leaning so the blue pops */
-  --ink: #07090F;
-  --ink-soft: #10131F;
-  --ink-elevated: #161B2C;
-  --ink-muted: #7A7F8E;
+  /* Ink palette — warm charcoal, reads like asphalt not neon */
+  --ink: #0F1012;
+  --ink-soft: #17191C;
+  --ink-elevated: #1F2226;
+  --ink-muted: #8C9096;
 
   /* Lines */
-  --line: rgba(255, 255, 255, 0.07);
-  --line-strong: rgba(255, 255, 255, 0.14);
-  --line-blue: rgba(36, 83, 255, 0.35);
-  --line-yellow: rgba(255, 199, 0, 0.35);
+  --line: rgba(255, 255, 255, 0.08);
+  --line-strong: rgba(255, 255, 255, 0.16);
+  --line-blue: rgba(47, 91, 234, 0.4);
+  --line-yellow: rgba(255, 196, 0, 0.45);
 
   /* Paper / light surfaces */
-  --paper: #F7F7F5;
+  --paper: #F4F2EC;
+  --paper-line: rgba(15, 16, 18, 0.12);
 
   /* Surfaces */
   --background: var(--ink);
@@ -55,6 +57,7 @@
   --color-ink-elevated: var(--ink-elevated);
   --color-ink-muted: var(--ink-muted);
   --color-paper: var(--paper);
+  --color-paper-line: var(--paper-line);
   --color-line: var(--line);
   --color-line-strong: var(--line-strong);
   --color-line-blue: var(--line-blue);
@@ -63,15 +66,18 @@
   --font-sans: var(--font-sans), ui-sans-serif, system-ui, -apple-system, sans-serif;
   --font-display: var(--font-display), var(--font-sans), ui-sans-serif, system-ui, sans-serif;
 
-  --radius-xs: 4px;
-  --radius-sm: 8px;
-  --radius: 14px;
-  --radius-lg: 22px;
-  --radius-2xl: 32px;
+  --radius-xs: 3px;
+  --radius-sm: 6px;
+  --radius: 10px;
+  --radius-lg: 14px;
+  --radius-2xl: 18px;
+  /* Tighten Tailwind's stock radii site-wide so every card/frame reads crisper */
+  --radius-xl: 12px;
+  --radius-3xl: 18px;
 
-  --shadow-glow-yellow: 0 14px 60px -12px rgba(255, 199, 0, 0.55);
-  --shadow-glow-blue: 0 14px 60px -12px rgba(36, 83, 255, 0.55);
-  --shadow-lift: 0 30px 80px -30px rgba(0, 0, 0, 0.7);
+  --shadow-glow-yellow: 0 10px 30px -14px rgba(255, 196, 0, 0.45);
+  --shadow-glow-blue: 0 10px 30px -14px rgba(47, 91, 234, 0.45);
+  --shadow-lift: 0 24px 60px -28px rgba(0, 0, 0, 0.75);
 }
 
 html,
@@ -112,84 +118,73 @@ body {
 
 .grain {
   background-image: radial-gradient(
-    rgba(255, 255, 255, 0.04) 1px,
+    rgba(255, 255, 255, 0.035) 1px,
     transparent 1px
   );
   background-size: 3px 3px;
 }
 
-/* Subtle electric mesh used behind hero and key sections */
+/* Blueprint grid — quiet structural texture behind hero + dark bands */
 .mesh-bg {
-  background:
-    radial-gradient(
-      80% 60% at 15% 10%,
-      rgba(36, 83, 255, 0.22) 0%,
-      transparent 60%
-    ),
-    radial-gradient(
-      60% 50% at 90% 90%,
-      rgba(255, 199, 0, 0.18) 0%,
-      transparent 60%
-    ),
-    var(--ink);
+  background-color: var(--ink);
+  background-image:
+    linear-gradient(var(--line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--line) 1px, transparent 1px);
+  background-size: 64px 64px;
+  background-position: -1px -1px;
 }
 
 .mesh-bg-soft {
-  background:
-    radial-gradient(
-      60% 50% at 20% 0%,
-      rgba(36, 83, 255, 0.10) 0%,
-      transparent 70%
-    ),
-    radial-gradient(
-      50% 40% at 100% 100%,
-      rgba(255, 199, 0, 0.08) 0%,
-      transparent 70%
-    ),
-    var(--ink-soft);
+  background-color: var(--ink-soft);
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  background-size: 64px 64px;
 }
 
-/* Big gradient text used on H1 accents */
+/* H1 accent — solid signal yellow (the old animated rainbow is retired) */
 .text-gradient-brand {
-  background-image: linear-gradient(
-    100deg,
-    var(--brand-yellow) 0%,
-    var(--brand-yellow-300) 35%,
-    var(--brand-blue-300) 65%,
-    var(--brand-blue) 100%
-  );
-  background-clip: text;
-  -webkit-background-clip: text;
-  color: transparent;
-  background-size: 200% 100%;
-  animation: gradient-pan 10s linear infinite;
-}
-
-@keyframes gradient-pan {
-  from { background-position: 0% 50%; }
-  to   { background-position: 200% 50%; }
+  color: var(--brand-yellow);
 }
 
 .h-display {
   font-family: var(--font-display);
   font-weight: 800;
-  letter-spacing: -0.035em;
-  line-height: 0.95;
+  letter-spacing: -0.025em;
+  line-height: 0.98;
   text-wrap: balance;
 }
 
-/* Conic ring used on stat tiles + floating proof cards */
+/* Small uppercase label with a yellow tick, used for eyebrows + meta */
+.label-tick {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+.label-tick::before {
+  content: "";
+  width: 0.75rem;
+  height: 0.75rem;
+  background: var(--brand-yellow);
+  clip-path: polygon(0 0, 100% 0, 0 100%);
+}
+
+/* Hazard stripe — a thin construction-tape accent */
+.hazard {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    var(--brand-yellow) 0 14px,
+    var(--ink) 14px 28px
+  );
+}
+
+/* Kept as a no-op so legacy markup doesn't render a blurred blob */
 .conic-ring {
-  background:
-    conic-gradient(
-      from 180deg at 50% 50%,
-      var(--brand-yellow) 0deg,
-      var(--brand-blue) 120deg,
-      var(--brand-yellow) 240deg,
-      var(--brand-blue) 360deg
-    );
-  filter: blur(28px);
-  opacity: 0.35;
+  display: none;
 }
 
 /* ---------- Motion ---------- */
@@ -227,11 +222,8 @@ body {
 }
 .pulse-ring-blue { animation: pulse-ring-blue 2.4s var(--ease-out-expo) infinite; }
 
-@keyframes float-y {
-  0%, 100% { transform: translateY(0); }
-  50%      { transform: translateY(-8px); }
-}
-.float-y { animation: float-y 5s ease-in-out infinite; }
+/* Floating cards are retired in v3 — keep the class inert for old markup */
+.float-y { animation: none; }
 
 @media (prefers-reduced-motion: reduce) {
   .animate-marquee,

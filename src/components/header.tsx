@@ -32,7 +32,7 @@ export function Header() {
       className={cn(
         "fixed inset-x-0 z-50 transition-all duration-300",
         scrolled
-          ? "top-0 backdrop-blur-md bg-background/75 border-b border-line"
+          ? "top-0 backdrop-blur-md bg-ink/90 border-b border-line shadow-[0_8px_30px_-20px_rgba(0,0,0,0.8)]"
           : "top-9 bg-transparent"
       )}
     >
@@ -55,7 +55,7 @@ export function Header() {
             <Link
               key={item.href}
               href={item.href}
-              className="px-3 py-2 text-sm text-foreground/80 hover:text-brand transition-colors"
+              className="relative px-3 py-2 text-sm font-medium text-foreground/80 hover:text-white transition-colors after:absolute after:left-3 after:right-3 after:-bottom-0.5 after:h-0.5 after:origin-left after:scale-x-0 after:bg-brand after:transition-transform hover:after:scale-x-100"
             >
               {item.label}
             </Link>
@@ -77,7 +77,7 @@ export function Header() {
 
         <button
           aria-label="Open menu"
-          className="lg:hidden inline-flex h-10 w-10 items-center justify-center rounded-full border border-line-strong text-foreground"
+          className="lg:hidden inline-flex h-10 w-10 items-center justify-center rounded-lg border border-line-strong text-foreground"
           onClick={() => setOpen(true)}
         >
           <Menu className="h-5 w-5" />
@@ -91,13 +91,13 @@ export function Header() {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.25 }}
-            className="fixed inset-0 z-50 bg-ink/95 backdrop-blur-xl"
+            className="fixed inset-0 z-50 bg-ink/97 backdrop-blur-xl"
           >
             <div className="flex items-center justify-between px-5 h-16">
               <span className="text-sm uppercase tracking-[0.2em] text-ink-muted">Menu</span>
               <button
                 aria-label="Close menu"
-                className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-line-strong"
+                className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-line-strong"
                 onClick={() => setOpen(false)}
               >
                 <X className="h-5 w-5" />
@@ -123,7 +123,7 @@ export function Header() {
                   <Link
                     href={item.href}
                     onClick={() => setOpen(false)}
-                    className="block py-4 text-3xl font-semibold tracking-tight hover:text-brand border-b border-line"
+                    className="block py-4 font-display text-3xl font-extrabold tracking-tight hover:text-brand border-b border-line"
                   >
                     {item.label}
                   </Link>
@@ -134,7 +134,7 @@ export function Header() {
               <Button href={SITE.phoneHref} variant="primary" size="lg" withPhone>
                 {SITE.phone}
               </Button>
-              <Link href="/book" onClick={() => setOpen(false)} className="inline-flex h-14 items-center justify-center rounded-full border border-line-strong text-base font-semibold hover:border-brand hover:text-brand">
+              <Link href="/book" onClick={() => setOpen(false)} className="inline-flex h-14 items-center justify-center rounded-lg border border-line-strong text-base font-semibold hover:border-brand hover:text-brand">
                 Book a Dumpster
               </Link>
               {/* Cross-site referral to the sister concrete business. Desktop shows
@@ -144,7 +144,7 @@ export function Header() {
                 target="_blank"
                 rel="noopener"
                 onClick={() => setOpen(false)}
-                className="group mt-3 flex items-center justify-between gap-3 rounded-2xl border border-line-strong bg-ink-elevated px-4 py-3.5 transition-colors hover:border-line-yellow"
+                className="group mt-3 flex items-center justify-between gap-3 rounded-xl border border-line-strong bg-ink-elevated px-4 py-3.5 transition-colors hover:border-line-yellow"
               >
                 <span className="flex flex-col">
                   <span className="text-xs uppercase tracking-[0.16em] text-ink-muted">

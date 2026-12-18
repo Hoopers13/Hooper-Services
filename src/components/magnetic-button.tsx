@@ -25,10 +25,9 @@ type Props = {
 };
 
 const variants: Record<Variant, string> = {
-  primary:
-    "bg-brand text-ink shadow-[var(--shadow-glow-yellow)] hover:shadow-[0_22px_70px_-12px_rgba(255,199,0,0.85)]",
+  primary: "bg-brand text-ink hover:bg-brand-300",
   secondary:
-    "bg-blue text-white shadow-[var(--shadow-glow-blue)] hover:shadow-[0_22px_70px_-12px_rgba(36,83,255,0.85)]",
+    "bg-white/[0.06] border border-line-strong text-white backdrop-blur hover:border-brand hover:text-brand",
   outline:
     "border border-line-strong text-foreground hover:border-brand hover:text-brand bg-transparent",
 };
@@ -44,7 +43,7 @@ export function MagneticButton({
   className,
   withArrow,
   withPhone,
-  strength = 18,
+  strength = 8,
 }: Props) {
   const ref = useRef<HTMLAnchorElement>(null);
   const x = useMotionValue(0);
@@ -86,7 +85,7 @@ export function MagneticButton({
   );
 
   const cls = cn(
-    "group relative inline-flex h-14 items-center justify-center rounded-full px-8 text-base font-semibold tracking-tight transition-all duration-300 active:scale-[0.98] focus-visible:ring-2 focus-visible:ring-brand",
+    "group relative inline-flex h-14 items-center justify-center rounded-lg px-7 text-base font-semibold tracking-tight transition-colors duration-200 active:scale-[0.98] focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 focus-visible:ring-offset-ink",
     variants[variant],
     className
   );

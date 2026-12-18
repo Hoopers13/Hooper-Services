@@ -8,15 +8,36 @@ import { MapPin, Phone, Mail } from "lucide-react";
 
 export function Footer() {
   return (
-    <footer className="bg-ink border-t border-line text-foreground">
-      <Container className="py-16 md:py-20">
+    <footer className="bg-ink text-foreground">
+      <div className="h-2 hazard" aria-hidden />
+      <Container className="pt-16 md:pt-20">
+        <div className="flex flex-col gap-6 border-b border-line pb-12 md:flex-row md:items-end md:justify-between">
+          <p className="h-display text-4xl md:text-6xl text-white max-w-2xl">
+            Heavy work, <span className="text-brand">done right.</span>
+          </p>
+          <div className="flex flex-wrap gap-3">
+            <Link
+              href="/book"
+              className="inline-flex h-12 items-center justify-center rounded-lg bg-brand px-6 text-[15px] font-semibold text-ink hover:bg-brand-300"
+            >
+              Book a dumpster
+            </Link>
+            <a
+              href={SITE.phoneHref}
+              className="inline-flex h-12 items-center justify-center gap-2 rounded-lg border border-line-strong px-6 text-[15px] font-semibold text-white hover:border-brand hover:text-brand"
+            >
+              <Phone className="h-4 w-4" /> {SITE.phone}
+            </a>
+          </div>
+        </div>
+      </Container>
+      <Container className="py-14 md:py-16">
         <div className="grid gap-10 md:grid-cols-12">
           <div className="md:col-span-4">
             <Link href="/" className="flex items-center gap-3">
-              <span className="relative h-10 w-10 shrink-0">
-                <Image src="/brand/logo.png" alt="" fill sizes="40px" className="object-contain" />
+              <span className="relative h-14 w-44 shrink-0">
+                <Image src="/brand/logo.png" alt={SITE.name} fill sizes="176px" className="object-contain object-left" />
               </span>
-              <span className="text-lg font-semibold">Hoopers</span>
             </Link>
             <p className="mt-5 text-sm text-ink-muted max-w-sm">
               Hoopers Construction Services is a Construction-Based, Demolition
@@ -52,7 +73,7 @@ export function Footer() {
           </div>
 
           <div className="md:col-span-3">
-            <h4 className="text-xs uppercase tracking-[0.2em] text-brand">Services</h4>
+            <h4 className="label-tick text-white/70">Services</h4>
             <ul className="mt-5 space-y-2 text-sm">
               {SERVICES.map((s) => (
                 <li key={s.slug}>
@@ -68,7 +89,7 @@ export function Footer() {
           </div>
 
           <div className="md:col-span-3">
-            <h4 className="text-xs uppercase tracking-[0.2em] text-brand">
+            <h4 className="label-tick text-white/70">
               Service Areas
             </h4>
             <ul className="mt-5 grid grid-cols-2 gap-x-4 gap-y-2 text-sm">
@@ -96,7 +117,7 @@ export function Footer() {
           </div>
 
           <div className="md:col-span-2">
-            <h4 className="text-xs uppercase tracking-[0.2em] text-brand">Company</h4>
+            <h4 className="label-tick text-white/70">Company</h4>
             <ul className="mt-5 space-y-2 text-sm">
               <li><Link href="/about" className="text-foreground/80 hover:text-brand">About</Link></li>
               <li><Link href="/blog" className="text-foreground/80 hover:text-brand">Blog</Link></li>

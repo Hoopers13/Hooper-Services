@@ -144,7 +144,7 @@ export default async function ServicePlacePage({
               {SITE.phone}
             </Button>
             {s.pricing && (
-              <div className="ml-1 rounded-full border border-line-strong bg-background/50 backdrop-blur px-4 py-2 text-sm text-foreground/85">
+              <div className="ml-1 rounded-lg border border-line-strong bg-background/50 backdrop-blur px-4 py-2 text-sm text-foreground/85">
                 <span className="font-semibold text-brand">{s.pricing}</span>
               </div>
             )}
@@ -203,7 +203,7 @@ export default async function ServicePlacePage({
               <ol className="mt-5 space-y-4">
                 {process.map((step, i) => (
                   <li key={step} className="flex gap-4 items-start">
-                    <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-brand/15 text-sm font-semibold text-brand">
+                    <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-brand/15 text-sm font-semibold text-brand">
                       {i + 1}
                     </span>
                     <span className="text-foreground/80 leading-relaxed">{step}</span>

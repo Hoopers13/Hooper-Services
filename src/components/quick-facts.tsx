@@ -22,7 +22,7 @@ export function QuickFacts({ place, serviceLabel }: QuickFactsProps) {
     <section
       aria-labelledby="quick-facts-heading"
       data-speakable
-      className="speakable my-12 rounded-2xl border border-line bg-ink-elevated p-6 md:p-8 text-foreground shadow-[var(--shadow-lift)]"
+      className="speakable my-12 rounded-xl border border-line border-l-4 border-l-brand bg-ink-elevated p-6 md:p-8 text-foreground"
     >
       <h2
         id="quick-facts-heading"

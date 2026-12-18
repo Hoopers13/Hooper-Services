@@ -99,7 +99,7 @@ export default async function ServiceHubPage({
                 {SITE.phone}
               </Button>
               {s.pricing && (
-                <div className="ml-1 rounded-full border border-line-strong bg-background/50 backdrop-blur px-4 py-2 text-sm text-foreground/85">
+                <div className="ml-1 rounded-lg border border-line-strong bg-background/50 backdrop-blur px-4 py-2 text-sm text-foreground/85">
                   <span className="font-semibold text-brand">{s.pricing}</span>
                 </div>
               )}

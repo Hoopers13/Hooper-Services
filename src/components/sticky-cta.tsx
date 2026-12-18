@@ -14,16 +14,16 @@ export function StickyCta() {
       transition={{ delay: 0.8, duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
       className="fixed bottom-4 inset-x-4 z-40 md:hidden"
     >
-      <div className="flex gap-2 rounded-full border border-line-strong bg-background/90 backdrop-blur-xl p-1.5 shadow-2xl">
+      <div className="flex gap-2 rounded-xl border border-line-strong bg-ink/95 backdrop-blur-xl p-1.5 shadow-2xl">
         <a
           href={SITE.phoneHref}
-          className="flex-1 inline-flex items-center justify-center gap-2 h-12 rounded-full bg-brand text-ink font-semibold text-sm shadow-[0_8px_30px_-8px_rgba(255,199,0,0.6)]"
+          className="flex-1 inline-flex items-center justify-center gap-2 h-12 rounded-lg bg-brand text-ink font-semibold text-sm"
         >
           <Phone className="h-4 w-4" /> Call now
         </a>
         <Link
           href="/book"
-          className="flex-1 inline-flex items-center justify-center gap-2 h-12 rounded-full bg-blue text-white font-semibold text-sm shadow-[0_8px_30px_-8px_rgba(36,83,255,0.6)]"
+          className="flex-1 inline-flex items-center justify-center gap-2 h-12 rounded-lg bg-white text-ink font-semibold text-sm"
         >
           <CalendarDays className="h-4 w-4" /> Book online
         </Link>

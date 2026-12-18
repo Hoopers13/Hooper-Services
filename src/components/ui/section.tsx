@@ -25,8 +25,13 @@ export function Section({
     <section id={id} className={cn("relative py-20 md:py-28", tones[tone], className)}>
       <Container className={innerClassName}>
         {eyebrow && (
-          <div className="mb-6 inline-flex items-center gap-2 text-xs font-mono uppercase tracking-[0.18em] text-brand">
-            <span className="h-px w-8 bg-brand" /> {eyebrow}
+          <div
+            className={cn(
+              "label-tick mb-6",
+              tone === "paper" ? "text-ink/70" : "text-foreground/70"
+            )}
+          >
+            {eyebrow}
           </div>
         )}
         {children}

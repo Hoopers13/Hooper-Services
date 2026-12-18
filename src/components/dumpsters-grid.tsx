@@ -10,11 +10,11 @@ export function DumpstersGrid() {
     <div className="grid gap-5 lg:grid-cols-3">
       {DUMPSTERS.map((d, i) => (
         <Reveal key={d.slug} delay={i * 0.06}>
-          <article className="group relative h-full overflow-hidden rounded-2xl border border-line bg-ink-soft p-6 transition-all duration-300 hover:-translate-y-1 hover:border-brand/60 hover:shadow-[var(--shadow-lift)]">
+          <article className="group relative h-full overflow-hidden rounded-xl border border-line bg-ink-soft p-6 transition-colors duration-300 hover:border-brand/70">
             <div className="flex items-start justify-between gap-3">
               <div>
-                <p className="text-xs uppercase tracking-[0.2em] text-brand">{d.size} yd</p>
-                <h3 className="mt-1 text-2xl font-semibold tracking-tight text-foreground">
+                <p className="label-tick text-foreground/70">{d.size} yard</p>
+                <h3 className="mt-2 font-display text-2xl font-extrabold tracking-tight text-white">
                   {d.name}
                 </h3>
                 <p className="mt-1 text-sm text-foreground/60">
@@ -24,14 +24,14 @@ export function DumpstersGrid() {
               <div className="text-right shrink-0">
                 {d.priceFrom !== null ? (
                   <>
-                    <p className="text-3xl font-semibold text-brand leading-none">${d.priceFrom}</p>
+                    <p className="font-display text-4xl font-black text-brand leading-none">${d.priceFrom}</p>
                     <p className="mt-1 text-[10px] uppercase tracking-[0.15em] text-foreground/50">
                       flat · ea
                     </p>
                   </>
                 ) : (
                   <>
-                    <p className="text-2xl font-semibold text-brand leading-none">Call</p>
+                    <p className="font-display text-3xl font-black text-brand leading-none">Call</p>
                     <p className="mt-1 text-[10px] uppercase tracking-[0.15em] text-foreground/50">
                       for pricing
                     </p>
@@ -39,7 +39,7 @@ export function DumpstersGrid() {
                 )}
               </div>
             </div>
-            <div className="relative my-6 aspect-[16/10] overflow-hidden rounded-xl bg-ink">
+            <div className="relative my-6 aspect-[16/10] overflow-hidden rounded-lg bg-ink">
               <Image
                 src={asset(d.image)}
                 alt={d.name}

@@ -49,8 +49,10 @@ export function MotionText({
   as: As = "span",
 }: Props) {
   const reduce = useReducedMotion();
-  const units =
-    by === "word" ? text.split(" ").map((w) => w + " ") : Array.from(text);
+  // Words are rendered without trailing spaces; the gap comes from margin on
+  // each word wrapper. (Trailing spaces inside inline-block spans collapse,
+  // which is what made "Heavy work" render as "Heavywork".)
+  const units = by === "word" ? text.split(" ") : Array.from(text);
 
   if (reduce) {
     return <As className={className}>{text}</As>;
@@ -73,7 +75,10 @@ export function MotionText({
           return (
             <span
               key={i}
-              className="inline-block overflow-hidden align-baseline"
+              className={cn(
+                "inline-block overflow-hidden align-bottom pb-[0.08em]",
+                by === "word" && i < units.length - 1 && "mr-[0.24em]"
+              )}
             >
               <motion.span
                 variants={childVariants}

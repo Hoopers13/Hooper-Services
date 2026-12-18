@@ -19,10 +19,10 @@ export function ServiceAreaMarquee() {
           {items.map((c, i) => (
             <span
               key={`a-${c.slug}-${i}`}
-              className="inline-flex items-center gap-3 text-2xl md:text-3xl font-semibold tracking-tight text-foreground/70 hover:text-brand transition-colors"
+              className="inline-flex items-center gap-3 font-display text-3xl md:text-5xl font-black uppercase tracking-tight text-white hover:text-brand transition-colors"
             >
               {c.name}
-              <span className="h-1.5 w-1.5 rounded-full bg-brand" />
+              <span className="h-2.5 w-2.5 rotate-45 bg-brand" />
             </span>
           ))}
         </div>
@@ -32,10 +32,10 @@ export function ServiceAreaMarquee() {
           {items.map((c, i) => (
             <span
               key={`b-${c.slug}-${i}`}
-              className="inline-flex items-center gap-3 text-2xl md:text-3xl font-semibold tracking-tight text-foreground/50 hover:text-blue transition-colors"
+              className="inline-flex items-center gap-3 font-display text-3xl md:text-5xl font-black uppercase tracking-tight text-transparent [-webkit-text-stroke:1px_rgba(255,255,255,0.35)] hover:[-webkit-text-stroke:1px_var(--brand-yellow)] transition-colors"
             >
               {c.name}
-              <span className="h-1.5 w-1.5 rounded-full bg-blue" />
+              <span className="h-2.5 w-2.5 rotate-45 border border-white/40" />
             </span>
           ))}
         </div>

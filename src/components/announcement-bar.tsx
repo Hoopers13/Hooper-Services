@@ -16,7 +16,7 @@ const items = [
  */
 export function AnnouncementBar() {
   return (
-    <div className="relative z-[60] bg-blue text-white text-[12px] md:text-[13px]">
+    <div className="relative z-[60] bg-ink-elevated text-white/85 border-b border-line text-[12px] md:text-[13px]">
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-5 md:px-8 h-9">
         <div className="flex-1 min-w-0 overflow-hidden">
           {/* mobile: marquee single line */}
@@ -60,7 +60,7 @@ export function AnnouncementBar() {
           <span aria-hidden="true" className="hidden md:inline h-3.5 w-px bg-white/25" />
           <a
             href={SITE.phoneHref}
-            className="inline-flex items-center gap-2 font-semibold tracking-tight hover:text-brand transition-colors"
+            className="inline-flex items-center gap-2 font-semibold tracking-tight text-brand hover:text-brand-300 transition-colors"
           >
             <Phone className="h-3.5 w-3.5" />
             {SITE.phone}

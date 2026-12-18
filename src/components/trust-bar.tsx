@@ -9,38 +9,33 @@ import { Clock, Hammer, Recycle, MapPin } from "lucide-react";
 //  - "We recycle more than 80% of all our destruction debris"
 //  - "Cover a Large Area to All Corners of the State of Florida"
 const items = [
-  { icon: Clock, label: "Same-day delivery goal", accent: "yellow" as const },
-  { icon: Hammer, label: "Construction \u00b7 Demolition \u00b7 Roll-Off", accent: "blue" as const },
-  { icon: Recycle, label: "80% of demolition debris recycled", accent: "yellow" as const },
-  { icon: MapPin, label: "Statewide demolition reach", accent: "blue" as const },
+  { icon: Clock, k: "Same day", label: "Delivery goal on roll-offs" },
+  { icon: Hammer, k: "One crew", label: "Construction · demolition · roll-off" },
+  { icon: Recycle, k: "80%+", label: "Of demolition debris recycled" },
+  { icon: MapPin, k: "Statewide", label: "Demolition reach across Florida" },
 ];
 
 export function TrustBar() {
   const reduce = useReducedMotion();
   return (
-    <div className="border-y border-line bg-ink-elevated">
+    <div className="border-b border-line bg-ink-soft">
       <div className="mx-auto max-w-7xl px-5 md:px-8 grid grid-cols-2 md:grid-cols-4">
-        {items.map(({ icon: Icon, label, accent }, i) => (
+        {items.map(({ icon: Icon, k, label }, i) => (
           <motion.div
             key={label}
             initial={reduce ? false : { opacity: 0, y: 14 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-10%" }}
             transition={{ duration: 0.6, delay: i * 0.07, ease: [0.16, 1, 0.3, 1] }}
-            className="group flex items-center gap-3 py-5 md:py-7 border-r last:border-r-0 even:border-r-0 md:even:border-r border-line"
+            className="flex items-start gap-3 py-6 md:py-8 pr-4 md:pl-6 md:first:pl-0 border-line md:border-l md:first:border-l-0"
           >
-            <span
-              className={`inline-flex h-9 w-9 items-center justify-center rounded-full border transition-transform duration-300 group-hover:scale-110 group-hover:rotate-6 ${
-                accent === "yellow"
-                  ? "bg-brand/10 border-line-yellow text-brand"
-                  : "bg-blue/10 border-line-blue text-blue-300"
-              }`}
-            >
-              <Icon className="h-4 w-4" />
-            </span>
-            <span className="text-sm md:text-[15px] text-foreground/85 font-medium">
-              {label}
-            </span>
+            <Icon className="mt-1 h-5 w-5 shrink-0 text-brand" aria-hidden />
+            <div>
+              <p className="font-display text-xl md:text-2xl font-extrabold tracking-tight text-white">
+                {k}
+              </p>
+              <p className="mt-0.5 text-[13px] md:text-sm text-foreground/65">{label}</p>
+            </div>
           </motion.div>
         ))}
       </div>

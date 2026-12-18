@@ -20,14 +20,18 @@ export function Faq({ items }: { items: Item[] }) {
               className="w-full flex items-center justify-between gap-6 py-6 text-left"
               aria-expanded={isOpen}
             >
-              <span className="text-lg md:text-xl font-semibold text-foreground">
+              <span className="font-display text-lg md:text-xl font-bold tracking-tight text-foreground">
                 {it.q}
               </span>
-              <Plus
-                className={`h-5 w-5 shrink-0 text-brand transition-transform duration-300 ${
-                  isOpen ? "rotate-45" : ""
+              <span
+                className={`inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-md transition-colors duration-300 ${
+                  isOpen ? "bg-brand text-ink" : "border border-line-strong text-brand"
                 }`}
-              />
+              >
+                <Plus
+                  className={`h-4 w-4 transition-transform duration-300 ${isOpen ? "rotate-45" : ""}`}
+                />
+              </span>
             </button>
             <AnimatePresence initial={false}>
               {isOpen && (

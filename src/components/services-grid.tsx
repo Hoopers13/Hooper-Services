@@ -48,7 +48,7 @@ export function ServicesGrid() {
         href="/contact"
         className="group hidden lg:flex flex-col justify-between bg-brand p-7 text-ink transition-colors hover:bg-brand-300"
       >
-        <span className="label-tick text-ink/70 [&::before]:bg-ink">Not on the list?</span>
+        <span className="text-xs font-semibold uppercase tracking-[0.16em] text-ink/70">Not on the list?</span>
         <span>
           <span className="block font-display text-3xl font-black leading-tight tracking-tight">
             Not sure what you need?

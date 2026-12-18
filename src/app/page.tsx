@@ -48,6 +48,7 @@ export default function HomePage() {
         eyebrow="Brooksville · Spring Hill · Tampa Bay"
         title="Heavy work, done light."
         highlight={[2, 4]}
+        red={[0, 2]}
         subtitle="Roll-off dumpsters, demolition and site work delivered by a family-owned crew that actually shows up. Same-day drops, flat-rate pricing, no runaround."
         primaryCta={{ href: "/book", label: "Book a dumpster" }}
         secondaryCta={{ href: "/services", label: "See what we do" }}

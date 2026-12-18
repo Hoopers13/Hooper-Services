@@ -16,6 +16,7 @@ type Props = {
   eyebrow?: string;
   title: string;
   highlight?: [number, number];
+  red?: [number, number];
   subtitle?: React.ReactNode;
   primaryCta?: { href: string; label: string };
   secondaryCta?: { href: string; label: string };
@@ -30,6 +31,7 @@ export function VideoHero({
   eyebrow,
   title,
   highlight,
+  red,
   subtitle,
   primaryCta = { href: "/contact", label: "Get a free quote" },
   secondaryCta,
@@ -105,6 +107,7 @@ export function VideoHero({
               as="h1"
               text={title}
               highlight={highlight}
+              red={red}
               by="word"
               stagger={0.07}
               className="h-display text-5xl sm:text-6xl md:text-7xl lg:text-[96px] text-white"

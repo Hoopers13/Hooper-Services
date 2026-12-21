@@ -34,6 +34,11 @@ const LEGACY_CITY_REDIRECTS: { from: string; to: string }[] = [
 ];
 
 const nextConfig: NextConfig = {
+  // Media is served from this project's own Vercel Blob store (see
+  // scripts/upload-blob.mjs). Allow next/image to optimize those URLs.
+  images: {
+    remotePatterns: [{ protocol: "https", hostname: "*.public.blob.vercel-storage.com" }],
+  },
   async redirects() {
     return [
       ...LEGACY_CITY_REDIRECTS.map((r) => ({

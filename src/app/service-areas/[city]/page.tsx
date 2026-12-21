@@ -92,7 +92,7 @@ export default async function CityPage({
         facts={[
           { k: "20-yard", v: twenty?.priceFrom ? `$${twenty.priceFrom}` : "Call" },
           { k: "30-yard", v: thirty?.priceFrom ? `$${thirty.priceFrom}` : "Call" },
-          { k: "Rental", v: `${twenty?.residentialDays ?? 14} days` },
+          { k: "Rental", v: `${twenty?.residentialDays ?? 14} / ${twenty?.commercialDays ?? 30} days` },
           { k: "Delivery", v: "Same-day goal" },
         ]}
         image={{ src: "/images/citypages-15yd-hoopers-dumpster-driveway.jpg", alt: `Hoopers dumpster on a ${city.name} driveway` }}

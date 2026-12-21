@@ -7,8 +7,10 @@ export type Dumpster = {
   pickupTruckEquiv: string;
   /** Flat rental price in USD. null = call for pricing. */
   priceFrom: number | null;
-  /** Included weight allowance in tons. */
-  tonsIncluded: number;
+  /** Included weight allowance in tons. null = no weight limit (concrete can). */
+  tonsIncluded: number | null;
+  /** Concrete (HD) can: no dump fee is charged. */
+  noDumpFee?: boolean;
   /** Residential rental window in days. */
   residentialDays: number;
   /** Commercial rental window in days. */
@@ -26,6 +28,10 @@ export const PRICING_TERMS = {
   overagePerDay: 15,
   overagePerTon: 75,
   contractorNote: "Contractor pricing may vary for bulk or repeat rentals.",
+  residentialDays: 14,
+  commercialDays: 30,
+  rentalNote: "14 days for residential rentals, 30-day terms for commercial.",
+  concreteNote: "Concrete dumpsters have no dump fee and no weight limit.",
 } as const;
 
 export const DUMPSTERS: Dumpster[] = [
@@ -39,7 +45,7 @@ export const DUMPSTERS: Dumpster[] = [
     priceFrom: 512,
     tonsIncluded: 2,
     residentialDays: 14,
-    commercialDays: 14,
+    commercialDays: 30,
     bestFor: [
       "Full-house cleanout",
       "Larger remodels (2+ rooms)",
@@ -58,7 +64,7 @@ export const DUMPSTERS: Dumpster[] = [
     priceFrom: 617,
     tonsIncluded: 3,
     residentialDays: 14,
-    commercialDays: 14,
+    commercialDays: 30,
     bestFor: [
       "New construction & additions",
       "Whole-home demolition debris",
@@ -75,15 +81,16 @@ export const DUMPSTERS: Dumpster[] = [
     dims: { length: "16 ft", width: "7.5 ft", height: "5 ft" },
     pickupTruckEquiv: "≈ 6–7 pickup loads",
     priceFrom: null,
-    tonsIncluded: 2,
+    tonsIncluded: null,
+    noDumpFee: true,
     residentialDays: 14,
-    commercialDays: 14,
+    commercialDays: 30,
     bestFor: [
       "Concrete slabs & block",
       "Brick and masonry",
       "Heavy demolition debris",
       "Foundation & footing waste",
     ],
-    examples: ["Heavy-duty rated container", "Built for dense concrete loads"],
+    examples: ["No dump fee, no weight limit", "Heavy-duty rated for dense concrete loads"],
   },
 ];

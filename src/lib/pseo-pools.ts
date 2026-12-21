@@ -151,7 +151,7 @@ export const BODY_CATEGORY: Record<ServiceCategory, string[]> = {
     "Driveway placement is our specialty — boards go under the rails to protect concrete and pavers on every {place} drop.",
     "Mixed construction debris, household junk, roofing, and yard waste can all go in the same can — no three-way sorting.",
     "Our flat rate includes delivery, pickup, dump fees, and a generous tonnage allowance, so most {place} homeowners never see an overage.",
-    "The 14-day rental window gives {place} projects room to breathe, and swaps or extensions are a quick phone call away.",
+    "The 14-day residential window (30 days on commercial terms) gives {place} projects room to breathe, and swaps or extensions are a quick phone call away.",
     "For heavier loads like concrete and masonry, we bring a heavy-duty can rated for dense material.",
     "Contractors running multiple {place} sites get standing-account pricing and same-day swap-outs to keep crews productive.",
     "We flag whether your {place} placement needs a right-of-way permit before the truck ever rolls.",
@@ -386,7 +386,7 @@ export const BENEFITS_CATEGORY: Record<ServiceCategory, string[]> = {
     "Driveway-safe placement with boards under the rails to protect your concrete.",
     "20 and 30-yard roll-offs plus a heavy-duty concrete can for dense loads.",
     "Generous included tonnage, so most homeowners never hit an overage.",
-    "14-day rental window standard, with easy swaps and extensions.",
+    "14-day residential / 30-day commercial rental window, with easy swaps and extensions.",
     "Mixed C&D debris welcome — no three-way sorting required.",
     "Same-day swap-outs to keep active job sites moving.",
     "Flat pricing from $512 with the tonnage built in.",
@@ -590,7 +590,7 @@ export const FAQ_SHARED: FaqEntry[] = [
   },
   {
     q: "How long is the rental?",
-    a: "14 days on standard rentals. Need longer? Extensions are easy — call the office before the rental ends.",
+    a: "14 days on residential rentals, 30 days on commercial terms. Need longer? Extensions are easy — call the office before the rental ends.",
   },
   {
     q: "Do you serve {place} specifically?",
@@ -658,7 +658,7 @@ export const FAQ_CATEGORY: Record<ServiceCategory, FaqEntry[]> = {
     },
     {
       q: "How much does a dumpster cost in {place}?",
-      a: "Flat-rate: $512 for a 20-yard (2 tons) and $617 for a 30-yard (3 tons), delivery, pickup, and dump included. Concrete/heavy-duty cans are quoted on the call.",
+      a: "Flat-rate: $512 for a 20-yard (2 tons) and $617 for a 30-yard (3 tons), delivery, pickup, and dump included. Concrete/heavy-duty cans are quoted on the call and have no dump fee and no weight limit.",
     },
     {
       q: "Can you swap or add a container mid-project in {place}?",

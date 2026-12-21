@@ -34,7 +34,9 @@ export function DispatchCard({
             <span>
               <span className="block text-[15px] font-semibold text-ink">{d.name}</span>
               <span className="block text-xs text-ink-muted">
-                {d.tonsIncluded} tons · {d.residentialDays} days
+                {d.tonsIncluded !== null
+                  ? `${d.tonsIncluded} tons · ${d.residentialDays} days res. / ${d.commercialDays} comm.`
+                  : "No dump fee · no weight limit"}
               </span>
             </span>
             <span className="font-display text-xl font-black text-ink">

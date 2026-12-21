@@ -79,7 +79,7 @@ export const FROZEN_PAD: Record<string, FrozenSection[]> = {
     {
       heading: "One office for the cans",
       paragraphs: [
-        "Builders get the same card the homeowner sees unless an account rate was quoted for repeat sites. $512 and $617, 14 days, $15 a day, $75 a ton. Gate codes and a person who answers are part of the order. Concrete is a different can. Demolition by our crew already includes haul-off. Call (352) 238-3147.",
+        "Builders get the same card the homeowner sees unless an account rate was quoted for repeat sites. $512 and $617, 14 days residential or 30 days commercial, $15 a day, $75 a ton. Gate codes and a person who answers are part of the order. Concrete is a different can. Demolition by our crew already includes haul-off. Call (352) 238-3147.",
       ],
     },
   ],

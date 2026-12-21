@@ -29,7 +29,7 @@ const FAQS = [
   },
   {
     q: "How long can I keep the dumpster?",
-    a: "Standard rental windows are 14 days (2 weeks). Need it longer? Just ask — extensions are billed at a low daily rate.",
+    a: "Residential rentals include 14 days (2 weeks). Commercial rentals are on 30-day terms. Need it longer? Just ask — extensions are billed at a low daily rate.",
   },
   {
     q: "What can't go in the dumpster?",
@@ -52,13 +52,15 @@ export default function DumpstersPage() {
           <>
             Our 20 and 30-yard roll-offs and heavy-duty concrete cans cover everything
             from a single garage cleanout to a full apartment build. Every price below
-            includes delivery, pickup, dump fees, the rental window and a weight allowance.
+            includes delivery, pickup, dump fees, the rental window and a weight allowance —
+            14 days for residential, 30 days for commercial. Concrete cans have no dump fee
+            and no weight limit.
           </>
         }
         facts={[
           { k: "20-yard", v: `$${twenty.priceFrom}` },
           { k: "30-yard", v: `$${thirty.priceFrom}` },
-          { k: "Rental", v: `${twenty.residentialDays} days` },
+          { k: "Rental", v: `${twenty.residentialDays} / ${twenty.commercialDays} days` },
           { k: "Extra ton", v: `$${PRICING_TERMS.overagePerTon}` },
         ]}
         image={{ src: "/images/work-30-yard-dumpsters-on-jobsite.jpg", alt: "Two branded Hoopers 30-yard roll-off dumpsters on a jobsite" }}

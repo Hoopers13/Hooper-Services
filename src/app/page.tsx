@@ -75,7 +75,7 @@ export default function HomePage() {
               {[
                 "Delivery, pickup & dump fees included",
                 "Same-day delivery goal",
-                "14-day rental on every size",
+                "14 days residential · 30 commercial",
                 "Local dispatch — a person answers",
               ].map((t) => (
                 <li key={t} className="flex items-center gap-2 text-[15px] font-medium text-ink/85">

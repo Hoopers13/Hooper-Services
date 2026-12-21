@@ -56,19 +56,28 @@ export function PriceChecker({ className }: { className?: string }) {
           </p>
         </div>
         <ul className="mt-4 grid gap-1.5 text-[15px] text-ink/85 sm:grid-cols-2">
-          {[
-            "Delivery & pickup",
-            "Dump fees",
-            `${d.tonsIncluded} tons included`,
-            `${d.residentialDays}-day rental`,
-          ].map((t) => (
+          {(d.tonsIncluded !== null
+            ? [
+                "Delivery & pickup",
+                "Dump fees",
+                `${d.tonsIncluded} tons included`,
+                `${d.residentialDays} days residential · ${d.commercialDays} commercial`,
+              ]
+            : [
+                "No dump fee",
+                "No weight limit",
+                "Delivery & pickup",
+                `${d.residentialDays} days residential · ${d.commercialDays} commercial`,
+              ]
+          ).map((t) => (
             <li key={t} className="flex items-center gap-2">
               <Check className="h-4 w-4 text-blue" aria-hidden /> {t}
             </li>
           ))}
         </ul>
         <p className="mt-3 text-xs text-ink-muted">
-          Best for: {d.bestFor.slice(0, 3).join(" · ")}. Extra days ${PRICING_TERMS.overagePerDay}, extra tons ${PRICING_TERMS.overagePerTon}.
+          Best for: {d.bestFor.slice(0, 3).join(" · ")}. Extra days ${PRICING_TERMS.overagePerDay}
+          {d.tonsIncluded !== null ? `, extra tons $${PRICING_TERMS.overagePerTon}` : ""}.
         </p>
         <div className="mt-5 grid grid-cols-2 gap-2">
           {d.priceFrom !== null ? (

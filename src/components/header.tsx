@@ -130,7 +130,7 @@ export function Header() {
 
             {twenty?.priceFrom && (
               <div className="mx-5 mt-5 rounded-xl bg-brand-50 border border-line-yellow px-4 py-3 text-sm text-ink">
-                Flat-rate roll-offs from <strong>${twenty.priceFrom}</strong> — delivery, pickup &amp; {twenty.tonsIncluded} tons included.
+                Flat-rate roll-offs from <strong>${twenty.priceFrom}</strong> — delivery, pickup &amp; {twenty.tonsIncluded} tons included. 14 days residential · 30 days commercial.
               </div>
             )}
 

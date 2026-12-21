@@ -22,7 +22,7 @@ export type FrozenServicePage = {
 const UPDATED = CONTENT_VERSION_DATE;
 
 const RATES =
-  "The published card at the Brooksville yard is $512 for a 20-yard roll-off with 2 tons included, and $617 for a 30-yard roll-off with 3 tons included. Both include 14 days. A day past that window is $15. A ton past the allowance is $75. The heavy-duty concrete can is the same 20-yard box, quoted by the load because concrete hits the tonnage limit before it fills the rim. Contractor and repeat-account pricing is quoted separately.";
+  "The published card at the Brooksville yard is $512 for a 20-yard roll-off with 2 tons included, and $617 for a 30-yard roll-off with 3 tons included. Both include 14 days for residential rentals and 30 days on commercial terms. A day past that window is $15. A ton past the allowance is $75. The heavy-duty concrete can is the same 20-yard box, quoted by the load, with no dump fee and no weight limit. Contractor and repeat-account pricing is quoted separately.";
 
 const YARD =
   "Every truck leaves 16297 Cortez Blvd, Brooksville, FL 34601. The dispatch number is (352) 238-3147. There is no second office in Spring Hill, Tampa, or anywhere else on the list. Same- or next-business-day is the scheduling goal once the street address is known. It is not a promise that ignores drive time or a full board.";
@@ -84,11 +84,11 @@ export const FROZEN_SERVICES: FrozenServicePage[] = [
     faqs: [
       {
         q: "How much is a dumpster rental from Hoopers?",
-        a: "The published rates are $512 for a 20-yard with 2 tons and $617 for a 30-yard with 3 tons. Both include 14 days. Extra days are $15. Extra tons are $75 each.",
+        a: "The published rates are $512 for a 20-yard with 2 tons and $617 for a 30-yard with 3 tons. Both include 14 days for residential rentals and 30 days on commercial terms. Extra days are $15. Extra tons are $75 each.",
       },
       {
         q: "How long can the dumpster stay?",
-        a: "14 days on the 20-yard, the 30-yard, and the heavy-duty concrete can. Call before the window ends if you need more days.",
+        a: "14 days for residential rentals and 30 days on commercial terms, on the 20-yard, the 30-yard, and the heavy-duty concrete can. Call before the window ends if you need more days.",
       },
       {
         q: "Do you have a 10-yard dumpster?",
@@ -124,7 +124,7 @@ export const FROZEN_SERVICES: FrozenServicePage[] = [
         paragraphs: [
           "About six to seven pickup-truck loads. That is a kitchen and bath remodel, a deck tear-off, a single-layer roof on a modest house, or a garage cleanout with some furniture. The walls are low enough that a homeowner can throw debris over the side without a ladder. It is the can we drop most often because it fits a residential driveway and still takes a real remodel.",
           RATES,
-          "If the debris is concrete, block, or brick, do not use this standard 20-yard. Ask for the heavy-duty concrete can. It is the same outer size, but it is rated for dense loads, and it is priced by the load rather than the $512 mixed-debris rate. A standard can full of concrete will exceed 2 tons long before it looks full, and the $75-per-ton overage will cost more than booking the right box.",
+          "If the debris is concrete, block, or brick, do not use this standard 20-yard. Ask for the heavy-duty concrete can. It is the same outer size, but it is rated for dense loads, and it is priced by the load rather than the $512 mixed-debris rate, with no dump fee and no weight limit. A standard can full of concrete will exceed 2 tons long before it looks full, and the $75-per-ton overage will cost more than booking the right box.",
         ],
       },
       {
@@ -147,7 +147,7 @@ export const FROZEN_SERVICES: FrozenServicePage[] = [
       },
       {
         q: "Can I put concrete in a 20-yard?",
-        a: "Only in the heavy-duty concrete can, which is quoted separately. The $512 20-yard is for mixed construction and household debris.",
+        a: "Only in the heavy-duty concrete can, which is quoted separately and has no dump fee and no weight limit. The $512 20-yard is for mixed construction and household debris.",
       },
     ],
   }),
@@ -215,7 +215,7 @@ export const FROZEN_SERVICES: FrozenServicePage[] = [
       {
         heading: "What builders actually get",
         paragraphs: [
-          "One office, not a national call center. You talk to dispatch at (352) 238-3147. The cans are the same 20-yard and 30-yard boxes on the public card: $512 with 2 tons, or $617 with 3 tons, 14 days, then $15 a day and $75 a ton. A standing account can be priced differently for repeat swaps. That number is quoted. It is not listed here because it depends on how many sites you run.",
+          "One office, not a national call center. You talk to dispatch at (352) 238-3147. The cans are the same 20-yard and 30-yard boxes on the public card: $512 with 2 tons, or $617 with 3 tons, 14 days residential or 30 days on commercial terms, then $15 a day and $75 a ton. A standing account can be priced differently for repeat swaps. That number is quoted. It is not listed here because it depends on how many sites you run.",
           "The point of a construction can is the swap. When the box is full, the crew should not stop. Call for a pull and a fresh set on the same visit. Tell us the gate code, the superintendent's name, and whether the can sits on the street or inside the fence. Street placement may need a permit from that city. We will say so. We do not pull city permits in your name unless that was part of the quote.",
           YARD,
           "Debris on a construction can is lumber, drywall, packaging, roofing, and light demo. Concrete and block go in the heavy-duty can, not mixed into a $512 box until it is overweight. If the site also needs the building torn down, that is the demolition crew, not a rental. The dumpster is the container. The demolition page is the crew.",

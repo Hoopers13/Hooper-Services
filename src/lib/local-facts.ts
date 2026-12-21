@@ -21,7 +21,7 @@ const thirty = DUMPSTERS.find((d) => d.slug === "30-yard");
 
 function publishedRates(): string {
   if (!twenty || !thirty) return "";
-  return `Published roll-off rates are $${twenty.priceFrom} for the ${twenty.size}-yard (${twenty.tonsIncluded} tons, ${twenty.dims.length} × ${twenty.dims.width} × ${twenty.dims.height}, ${twenty.pickupTruckEquiv}) and $${thirty.priceFrom} for the ${thirty.size}-yard (${thirty.tonsIncluded} tons, ${thirty.dims.length} × ${thirty.dims.width} × ${thirty.dims.height}). The rental window is ${twenty.residentialDays} days. After that it is $${PRICING_TERMS.overagePerDay} per extra day and $${PRICING_TERMS.overagePerTon} per ton over the allowance. ${PRICING_TERMS.contractorNote}`;
+  return `Published roll-off rates are $${twenty.priceFrom} for the ${twenty.size}-yard (${twenty.tonsIncluded} tons, ${twenty.dims.length} × ${twenty.dims.width} × ${twenty.dims.height}, ${twenty.pickupTruckEquiv}) and $${thirty.priceFrom} for the ${thirty.size}-yard (${thirty.tonsIncluded} tons, ${thirty.dims.length} × ${thirty.dims.width} × ${thirty.dims.height}). The rental window is ${PRICING_TERMS.residentialDays} days for residential rentals and ${PRICING_TERMS.commercialDays} days on commercial terms. After that it is $${PRICING_TERMS.overagePerDay} per extra day and $${PRICING_TERMS.overagePerTon} per ton over the allowance. ${PRICING_TERMS.concreteNote} ${PRICING_TERMS.contractorNote}`;
 }
 
 /**

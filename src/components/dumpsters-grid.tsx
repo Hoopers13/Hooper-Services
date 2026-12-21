@@ -20,8 +20,10 @@ export function DumpstersGrid() {
         const specs = [
           { icon: Ruler, k: "Size", v: `${d.dims.length} × ${d.dims.width} × ${d.dims.height}` },
           { icon: Truck, k: "Holds", v: d.pickupTruckEquiv.replace("≈ ", "about ") },
-          { icon: Weight, k: "Weight included", v: `${d.tonsIncluded} tons` },
-          { icon: CalendarDays, k: "Rental", v: `${d.residentialDays} days` },
+          d.tonsIncluded !== null
+            ? { icon: Weight, k: "Weight included", v: `${d.tonsIncluded} tons` }
+            : { icon: Weight, k: "Weight & dump fee", v: "No limit · no dump fee" },
+          { icon: CalendarDays, k: "Rental", v: `${d.residentialDays} days res. · ${d.commercialDays} comm.` },
         ];
         return (
           <Reveal key={d.slug} delay={i * 0.06} className="h-full">
@@ -120,10 +122,11 @@ export function FeesTable({ className }: { className?: string }) {
   const rows: { item: string; cost: string; note: string }[] = [
     { item: "20-yard flat rate", cost: `$${twenty.priceFrom}`, note: `Delivery, pickup, dump fees and ${twenty.tonsIncluded} tons` },
     { item: "30-yard flat rate", cost: `$${thirty.priceFrom}`, note: `Delivery, pickup, dump fees and ${thirty.tonsIncluded} tons` },
-    { item: "Rental window", cost: "Included", note: `${twenty.residentialDays} days on every size` },
+    { item: "Residential rental", cost: `${PRICING_TERMS.residentialDays} days`, note: "Included on every size" },
+    { item: "Commercial rental", cost: `${PRICING_TERMS.commercialDays} days`, note: "Included — 30-day terms for commercial accounts" },
     { item: "Extra day", cost: `$${PRICING_TERMS.overagePerDay}/day`, note: "Only if you keep it past the window" },
-    { item: "Extra weight", cost: `$${PRICING_TERMS.overagePerTon}/ton`, note: "Only for tons over the included allowance" },
-    { item: "Concrete / heavy-duty can", cost: "Quoted", note: "Priced by the load — call dispatch" },
+    { item: "Extra weight", cost: `$${PRICING_TERMS.overagePerTon}/ton`, note: "20 & 30-yard only — tons over the included allowance" },
+    { item: "Concrete (HD) can", cost: "Quoted", note: "No dump fee and no weight limit — priced by the load" },
   ];
   return (
     <div className={cn("overflow-hidden rounded-2xl border border-line bg-white shadow-[var(--shadow-card)]", className)}>

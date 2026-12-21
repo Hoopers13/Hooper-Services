@@ -33,7 +33,7 @@ const COLUMNS = [
       "Dirt",
       "Foundation & footing waste",
     ],
-    note: "Dense loads hit the weight limit long before the box looks full.",
+    note: "The concrete can has no dump fee and no weight limit. In a standard can, these hit the weight allowance long before the box looks full.",
   },
   {
     icon: AlertTriangle,
@@ -100,7 +100,7 @@ export function SizeHelper() {
     { project: "Mid-size roof tear-off", size: "20-yard", why: "Shingles are heavy — 2 tons included" },
     { project: "New construction, additions", size: "30-yard", why: "About 9–10 pickup loads, higher walls for bulky items" },
     { project: "Whole-home demo debris, estate cleanout", size: "30-yard", why: "3 tons included, 22 ft box" },
-    { project: "Concrete, block, brick or dirt", size: "20-yard HD", why: "Heavy-duty rated can, quoted by the load" },
+    { project: "Concrete, block, brick or dirt", size: "20-yard HD", why: "No dump fee, no weight limit — quoted by the load" },
   ];
   return (
     <div className="overflow-hidden rounded-2xl border border-line bg-white shadow-[var(--shadow-card)]">

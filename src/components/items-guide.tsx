@@ -97,9 +97,9 @@ export function SizeHelper() {
   const rows: { project: string; size: string; why: string }[] = [
     { project: "Kitchen or bath remodel, garage cleanout", size: "20-yard", why: "About 6–7 pickup loads — fits a tight driveway" },
     { project: "Full-house cleanout, 2+ room remodel", size: "20-yard", why: "Our most-requested size for mixed debris" },
-    { project: "Mid-size roof tear-off", size: "20-yard", why: "Shingles are heavy — 3.5 tons included" },
+    { project: "Mid-size roof tear-off", size: "20-yard", why: "Shingles are heavy — 2 tons included" },
     { project: "New construction, additions", size: "30-yard", why: "About 9–10 pickup loads, higher walls for bulky items" },
-    { project: "Whole-home demo debris, estate cleanout", size: "30-yard", why: "4.5 tons included, 22 ft box" },
+    { project: "Whole-home demo debris, estate cleanout", size: "30-yard", why: "3 tons included, 22 ft box" },
     { project: "Concrete, block, brick or dirt", size: "20-yard HD", why: "Heavy-duty rated can, quoted by the load" },
   ];
   return (

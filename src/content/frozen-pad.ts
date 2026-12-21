@@ -71,7 +71,7 @@ export const FROZEN_PAD: Record<string, FrozenSection[]> = {
     {
       heading: "Rim, scale, and the pull",
       paragraphs: [
-        "Stop at the rim. Call when you are done or when you need a swap. The $617 includes 4.5 tons and 14 days. The scale decides the rest at $55 a ton, and the calendar decides extra days at $10. The box is 22 by 7.5 by 6 feet. If that footprint does not fit, the 20-yard is the can that does.",
+        "Stop at the rim. Call when you are done or when you need a swap. The $617 includes 3 tons and 14 days. The scale decides the rest at $75 a ton, and the calendar decides extra days at $10. The box is 22 by 7.5 by 6 feet. If that footprint does not fit, the 20-yard is the can that does.",
       ],
     },
   ],
@@ -79,7 +79,7 @@ export const FROZEN_PAD: Record<string, FrozenSection[]> = {
     {
       heading: "One office for the cans",
       paragraphs: [
-        "Builders get the same card the homeowner sees unless an account rate was quoted for repeat sites. $512 and $617, 14 days, $10 a day, $55 a ton. Gate codes and a person who answers are part of the order. Concrete is a different can. Demolition by our crew already includes haul-off. Call (352) 238-3147.",
+        "Builders get the same card the homeowner sees unless an account rate was quoted for repeat sites. $512 and $617, 14 days, $15 a day, $75 a ton. Gate codes and a person who answers are part of the order. Concrete is a different can. Demolition by our crew already includes haul-off. Call (352) 238-3147.",
       ],
     },
   ],

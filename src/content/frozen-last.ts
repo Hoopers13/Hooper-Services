@@ -22,7 +22,7 @@ export const FROZEN_LAST: Record<string, FrozenSection[]> = {
     {
       heading: "A week on a live site",
       paragraphs: [
-        "The can is set on the side the superintendent named, not wherever the driver finds space. The crew fills it with that phase's debris and stops at the rim. When it is full, someone calls (352) 238-3147 for a swap. The full can leaves, an empty one is set, and the phase continues. Each of those cans is its own ticket: $512 or $617, 3.5 or 4.5 tons, 14 days, then $10 a day and $55 a ton.",
+        "The can is set on the side the superintendent named, not wherever the driver finds space. The crew fills it with that phase's debris and stops at the rim. When it is full, someone calls (352) 238-3147 for a swap. The full can leaves, an empty one is set, and the phase continues. Each of those cans is its own ticket: $512 or $617, 2 or 3 tons, 14 days, then $15 a day and $75 a ton.",
         "If the next phase is concrete or block, do not keep using the mixed can. Switch to the heavy-duty container for that debris. If the building is coming down under our demolition crew, stop renting a separate can for that debris. The haul-off is already in the demo scope. Mixing a rental and a tear-down you did not explain is how two trucks show up for one pile.",
         "End of week, the last can is either swapped or pulled for good. Say which. A can left over a weekend inside 14 days is fine. A can left because nobody called is how a site pays days it did not need. The truck goes back to 16297 Cortez Blvd. There is not a yard in Tampa holding your next box.",
       ],

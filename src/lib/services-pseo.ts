@@ -41,14 +41,14 @@ export const PSEO_SERVICES: PseoService[] = [
     category: "dumpster",
     intent: "transactional",
     promise:
-      "Our most popular size — 20-yard roll-off for kitchen/bath remodels, deck rebuilds, and mid-size cleanouts. $512 flat with 3.5 tons.",
+      "Our most popular size — 20-yard roll-off for kitchen/bath remodels, deck rebuilds, and mid-size cleanouts. $512 flat with 2 tons.",
     proof: [
       "20-yard capacity holds ~6 pickup-truck loads of debris",
-      "3.5 tons included in the $512 flat rate",
+      "2 tons included in the $512 flat rate",
       "Low-profile walls make loading by hand simple",
       "14-day rental window standard",
     ],
-    pricing: "$512 flat — 3.5 tons included",
+    pricing: "$512 flat — 2 tons included",
     pillarHref: "/dumpsters",
   },
   {
@@ -58,14 +58,14 @@ export const PSEO_SERVICES: PseoService[] = [
     category: "dumpster",
     intent: "transactional",
     promise:
-      "The big one — 30-yard roll-off for full-house cleanouts, new construction, and demo waste. $617 flat with 4.5 tons.",
+      "The big one — 30-yard roll-off for full-house cleanouts, new construction, and demo waste. $617 flat with 3 tons.",
     proof: [
       "30-yard capacity — handles full-home cleanouts and small demo jobs",
-      "4.5 tons included in the $617 flat rate",
+      "3 tons included in the $617 flat rate",
       "Same trucks, same drivers — no third-party dispatchers",
       "Need a permit pull? We'll walk you through it",
     ],
-    pricing: "$617 flat — 4.5 tons included",
+    pricing: "$617 flat — 3 tons included",
     pillarHref: "/dumpsters",
   },
   {

@@ -19,12 +19,12 @@ export type Dumpster = {
 
 /**
  * Pricing & terms reflect the rates published on hooper-services.com.
- * Overage: $10 / day past the rental window. Weight overage: $55 / ton.
+ * Overage: $15 / day past the rental window. Weight overage: $75 / ton.
  * Contractor / bulk / repeat pricing varies — call for a quote.
  */
 export const PRICING_TERMS = {
-  overagePerDay: 10,
-  overagePerTon: 55,
+  overagePerDay: 15,
+  overagePerTon: 75,
   contractorNote: "Contractor pricing may vary for bulk or repeat rentals.",
 } as const;
 
@@ -37,7 +37,7 @@ export const DUMPSTERS: Dumpster[] = [
     dims: { length: "16 ft", width: "7.5 ft", height: "5 ft" },
     pickupTruckEquiv: "≈ 6–7 pickup loads",
     priceFrom: 512,
-    tonsIncluded: 3.5,
+    tonsIncluded: 2,
     residentialDays: 14,
     commercialDays: 14,
     bestFor: [
@@ -56,7 +56,7 @@ export const DUMPSTERS: Dumpster[] = [
     dims: { length: "22 ft", width: "7.5 ft", height: "6 ft" },
     pickupTruckEquiv: "≈ 9–10 pickup loads",
     priceFrom: 617,
-    tonsIncluded: 4.5,
+    tonsIncluded: 3,
     residentialDays: 14,
     commercialDays: 14,
     bestFor: [
@@ -75,7 +75,7 @@ export const DUMPSTERS: Dumpster[] = [
     dims: { length: "16 ft", width: "7.5 ft", height: "5 ft" },
     pickupTruckEquiv: "≈ 6–7 pickup loads",
     priceFrom: null,
-    tonsIncluded: 3.5,
+    tonsIncluded: 2,
     residentialDays: 14,
     commercialDays: 14,
     bestFor: [

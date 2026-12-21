@@ -658,7 +658,7 @@ export const FAQ_CATEGORY: Record<ServiceCategory, FaqEntry[]> = {
     },
     {
       q: "How much does a dumpster cost in {place}?",
-      a: "Flat-rate: $512 for a 20-yard (3.5 tons) and $617 for a 30-yard (4.5 tons), delivery, pickup, and dump included. Concrete/heavy-duty cans are quoted on the call.",
+      a: "Flat-rate: $512 for a 20-yard (2 tons) and $617 for a 30-yard (3 tons), delivery, pickup, and dump included. Concrete/heavy-duty cans are quoted on the call.",
     },
     {
       q: "Can you swap or add a container mid-project in {place}?",

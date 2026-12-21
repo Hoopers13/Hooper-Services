@@ -6,7 +6,7 @@ export const FROZEN_DEPTH: Record<string, FrozenSection[]> = {
     {
       heading: "How the bill is actually calculated",
       paragraphs: [
-        "Start with the can. A 20-yard is $512. A 30-yard is $617. That number already includes the first 14 days and the first 2 or 3 tons. Nothing else is added for fuel or an environmental line on the published card. The two ways the number moves are days and weight.",
+        "Start with the can. A 20-yard is $512. A 30-yard is $617. That number already includes the first 14 days and the first 2 or 3 tons. Every dumpster rental carries a 5% gas surcharge, and there is no environmental line. Past that, the two ways the number moves are days and weight.",
         "Days: count from the morning the can is set. Day 15 is the first $15 day. A can that sits three weeks is 7 extra days, which is $105, not a new rental. Call before the window ends if the remodel slipped. Dispatch would rather extend the ticket than send a truck you did not expect.",
         "Weight: the landfill scale, not a guess from the rim. A 20-yard that weighs 2.7 tons is 0.7 tons over 2. At $75 a ton that overage is $52.50. A 30-yard that weighs 4.5 tons is 1.5 tons over 3, which is $112.50. Mixed household and remodel debris usually stays inside the allowance. Concrete, dirt, and roofing tile are what blow past it. If the pile is mostly those, say so and take the heavy-duty can instead of discovering the overage on the ticket.",
         "The heavy-duty 20-yard is its own $600 line, and it carries no dump fee and no weight limit. It exists because a box of concrete can be legal on volume and illegal on the road by weight. Do not fill a standard can with a broken patio and hope the included tons cover it.",

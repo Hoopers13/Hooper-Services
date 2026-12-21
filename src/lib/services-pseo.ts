@@ -27,7 +27,7 @@ export const PSEO_SERVICES: PseoService[] = [
       "Flat-rate 20 and 30-yard roll-off containers with same-day delivery goal and clean, branded trucks.",
     proof: [
       "Two sizes in stock — 20 and 30 cubic yard, plus a heavy-duty concrete can",
-      "Flat-rate pricing from $512, no hidden fuel or environmental fees",
+      "Flat-rate pricing from $512, plus a 5% gas surcharge",
       "14-day residential / 30-day commercial rental window",
       "Family-owned out of Brooksville — call the office, talk to a person",
     ],

@@ -128,6 +128,7 @@ export function FeesTable({ className }: { className?: string }) {
     { item: "Extra day", cost: `$${PRICING_TERMS.overagePerDay}/day`, note: "Only if you keep it past the window" },
     { item: "Extra weight", cost: `$${PRICING_TERMS.overagePerTon}/ton`, note: "20 & 30-yard only — tons over the included allowance" },
     { item: "Concrete (HD) flat rate", cost: hd.priceFrom !== null ? `$${hd.priceFrom}` : "Call", note: "Delivery & pickup — no dump fee and no weight limit" },
+    { item: "Gas surcharge", cost: `${PRICING_TERMS.gasSurchargePct}%`, note: "Added to every dumpster rental, all sizes" },
   ];
   return (
     <div className={cn("overflow-hidden rounded-2xl border border-line bg-white shadow-[var(--shadow-card)]", className)}>
@@ -154,7 +155,7 @@ export function FeesTable({ className }: { className?: string }) {
         </tbody>
       </table>
       <p className="border-t border-line bg-ink-soft px-5 py-3 text-sm text-ink-muted">
-        No hidden fuel or environmental fees. {PRICING_TERMS.contractorNote}
+        {PRICING_TERMS.gasNote} No environmental fees. {PRICING_TERMS.contractorNote}
       </p>
     </div>
   );

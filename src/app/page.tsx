@@ -31,7 +31,7 @@ const HOME_FAQS = [
   },
   {
     q: "Do you offer flat-rate pricing?",
-    a: "Yes — every quote is a flat rate that includes delivery, pickup, a set rental window and an included tonnage allowance. No mystery fees, no per-pound surprises.",
+    a: "Yes — every quote is a flat rate that includes delivery, pickup, a set rental window and an included tonnage allowance. Dumpster rentals add a 5% gas surcharge, shown up front. No mystery fees, no per-pound surprises.",
   },
   {
     q: "Can the dumpster sit on my driveway?",

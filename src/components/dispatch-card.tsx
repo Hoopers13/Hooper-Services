@@ -65,7 +65,7 @@ export function DispatchCard({
           <FileText className="h-4 w-4" /> Get a written quote
         </Link>
         <p className="pt-1 text-center text-xs text-ink-muted">
-          {note ?? <>Extra days ${PRICING_TERMS.overagePerDay} · extra tons ${PRICING_TERMS.overagePerTon}</>}
+          {note ?? <>Extra days ${PRICING_TERMS.overagePerDay} · extra tons ${PRICING_TERMS.overagePerTon} · {PRICING_TERMS.gasSurchargePct}% gas surcharge</>}
         </p>
       </div>
     </div>

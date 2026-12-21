@@ -25,7 +25,7 @@ export function PriceChecker({ className }: { className?: string }) {
     <div className={cn("overflow-hidden rounded-2xl border border-line bg-white shadow-[var(--shadow-lift)]", className)}>
       <div className="flex items-center justify-between border-b border-line px-5 py-3">
         <p className="text-sm font-semibold text-ink">Check your price</p>
-        <p className="text-xs text-ink-muted">Flat rate · no hidden fees</p>
+        <p className="text-xs text-ink-muted">Flat rate + 5% gas surcharge</p>
       </div>
       <div role="tablist" aria-label="Dumpster size" className="grid grid-cols-3 gap-1.5 p-2 bg-ink-soft">
         {DUMPSTERS.map((x) => (
@@ -77,7 +77,7 @@ export function PriceChecker({ className }: { className?: string }) {
         </ul>
         <p className="mt-3 text-xs text-ink-muted">
           Best for: {d.bestFor.slice(0, 3).join(" · ")}. Extra days ${PRICING_TERMS.overagePerDay}
-          {d.tonsIncluded !== null ? `, extra tons $${PRICING_TERMS.overagePerTon}` : ""}.
+          {d.tonsIncluded !== null ? `, extra tons $${PRICING_TERMS.overagePerTon}` : ""}. Plus {PRICING_TERMS.gasSurchargePct}% gas surcharge.
         </p>
         <div className="mt-5 grid grid-cols-2 gap-2">
           {d.priceFrom !== null ? (

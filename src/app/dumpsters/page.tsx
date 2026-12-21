@@ -25,7 +25,7 @@ export const metadata: Metadata = {
 const FAQS = [
   {
     q: "What's included in the flat rate?",
-    a: "Delivery, pickup, your rental window and a set tonnage allowance. Overages are billed per ton at posted rates — no surprises.",
+    a: "Delivery, pickup, your rental window and a set tonnage allowance. A 5% gas surcharge applies to all dumpster rentals. Overages are billed per ton at posted rates — no surprises.",
   },
   {
     q: "How long can I keep the dumpster?",
@@ -62,6 +62,7 @@ export default function DumpstersPage() {
           { k: "30-yard", v: `$${thirty.priceFrom}` },
           { k: "Rental", v: `${twenty.residentialDays} / ${twenty.commercialDays} days` },
           { k: "Extra ton", v: `$${PRICING_TERMS.overagePerTon}` },
+          { k: "Gas surcharge", v: `${PRICING_TERMS.gasSurchargePct}%` },
         ]}
         image={{ src: "/images/work-30-yard-dumpsters-on-jobsite.jpg", alt: "Two branded Hoopers 30-yard roll-off dumpsters on a jobsite" }}
       >

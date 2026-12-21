@@ -32,6 +32,8 @@ export const PRICING_TERMS = {
   commercialDays: 30,
   rentalNote: "14 days for residential rentals, 30-day terms for commercial.",
   concreteNote: "Concrete dumpsters have no dump fee and no weight limit.",
+  gasSurchargePct: 5,
+  gasNote: "A 5% gas surcharge applies to all dumpster rentals.",
 } as const;
 
 export const DUMPSTERS: Dumpster[] = [

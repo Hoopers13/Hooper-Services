@@ -4,9 +4,9 @@ import { Button } from "@/components/ui/button";
 
 export default function NotFound() {
   return (
-    <Section tone="dark" className="pt-32 md:pt-40 min-h-[80vh]">
+    <Section tone="paper" className="min-h-[70vh]">
       <div className="max-w-2xl">
-        <p className="text-xs uppercase tracking-[0.2em] text-brand">404</p>
+        <p className="text-xs uppercase tracking-[0.2em] text-blue">404</p>
         <h1 className="h-display text-5xl md:text-7xl mt-4 text-foreground">
           We can&apos;t find that page.
         </h1>
@@ -16,7 +16,7 @@ export default function NotFound() {
         </p>
         <div className="mt-8 flex gap-3">
           <Button href="/" withArrow>Back home</Button>
-          <Link href="/contact" className="self-center text-brand hover:underline">
+          <Link href="/contact" className="self-center text-blue hover:underline">
             Get a quote
           </Link>
         </div>

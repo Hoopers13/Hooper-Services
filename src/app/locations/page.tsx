@@ -28,10 +28,10 @@ export const metadata: Metadata = {
 export default function LocationsHubPage() {
   return (
     <>
-      <Section tone="dark" className="pt-32 md:pt-40">
+      <Section tone="paper" className="border-b border-line">
         <Reveal>
           <div className="max-w-4xl">
-            <div className="mb-6 inline-flex items-center gap-2 text-xs font-mono uppercase tracking-[0.18em] text-brand">
+            <div className="mb-6 inline-flex items-center gap-2 text-xs font-mono uppercase tracking-[0.18em] text-blue">
               <span className="h-px w-8 bg-brand" /> Locations
             </div>
             <h1 className="h-display text-5xl md:text-7xl text-foreground">
@@ -59,14 +59,14 @@ export default function LocationsHubPage() {
                 >
                   <div className="flex flex-wrap items-end justify-between gap-4">
                     <div>
-                      <div className="inline-flex items-center gap-2 text-xs uppercase tracking-[0.18em] text-blue-300 font-mono">
+                      <div className="inline-flex items-center gap-2 text-xs uppercase tracking-[0.18em] text-ink-muted font-mono">
                         <MapPin className="h-3.5 w-3.5" />
                         {county.state} · County seat: {county.seat}
                       </div>
                       <h2 className="mt-2 h-display text-3xl md:text-4xl text-foreground">
                         <Link
                           href={`/locations/${county.slug}`}
-                          className="hover:text-brand transition-colors"
+                          className="hover:text-blue transition-colors"
                         >
                           {county.name}
                         </Link>
@@ -77,7 +77,7 @@ export default function LocationsHubPage() {
                     </div>
                     <Link
                       href={`/locations/${county.slug}`}
-                      className="inline-flex items-center gap-2 text-sm font-semibold text-brand hover:underline"
+                      className="inline-flex items-center gap-2 text-sm font-semibold text-blue hover:underline"
                     >
                       {county.name} hub <ArrowRight className="h-4 w-4" />
                     </Link>
@@ -88,7 +88,7 @@ export default function LocationsHubPage() {
                       <Link
                         key={p.slug}
                         href={`/locations/${county.slug}/${p.slug}`}
-                        className="text-sm text-foreground/80 hover:text-brand transition-colors py-1"
+                        className="text-sm text-foreground/80 hover:text-blue transition-colors py-1"
                       >
                         {p.name}
                       </Link>
@@ -103,7 +103,7 @@ export default function LocationsHubPage() {
         <Container className="mt-16 text-center">
           <p className="text-sm text-foreground/60">
             Don&apos;t see your town?{" "}
-            <Link href="/contact" className="text-brand hover:underline font-semibold">
+            <Link href="/contact" className="text-blue hover:underline font-semibold">
               Get in touch
             </Link>
             {" "}— we run statewide for demolition and most of Central Florida for roll-offs.
@@ -126,7 +126,7 @@ export default function LocationsHubPage() {
               <Link
                 key={c.slug}
                 href={`/service-areas/${c.slug}`}
-                className="text-sm text-foreground/80 hover:text-brand transition-colors py-1"
+                className="text-sm text-foreground/80 hover:text-blue transition-colors py-1"
               >
                 {c.name}
               </Link>
@@ -156,7 +156,7 @@ export default function LocationsHubPage() {
                   </h3>
                   <Link
                     href={s.pillarHref}
-                    className="inline-flex items-center gap-2 text-sm font-semibold text-brand hover:underline"
+                    className="inline-flex items-center gap-2 text-sm font-semibold text-blue hover:underline"
                   >
                     Service overview <ArrowRight className="h-4 w-4" />
                   </Link>
@@ -178,7 +178,7 @@ export default function LocationsHubPage() {
               <Link
                 key={p.href}
                 href={p.href}
-                className="text-sm text-foreground/80 hover:text-brand transition-colors py-1"
+                className="text-sm text-foreground/80 hover:text-blue transition-colors py-1"
               >
                 {p.label}
               </Link>

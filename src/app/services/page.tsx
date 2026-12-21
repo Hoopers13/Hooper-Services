@@ -21,7 +21,7 @@ export const metadata: Metadata = {
 export default function ServicesPage() {
   return (
     <>
-      <Section eyebrow="Services" tone="dark" className="pt-32 md:pt-40">
+      <Section eyebrow="Services" tone="paper" className="border-b border-line">
         <Reveal>
           <h1 className="h-display text-5xl md:text-7xl text-foreground max-w-4xl">
             One crew. Every phase of the haul.
@@ -55,7 +55,7 @@ export default function ServicesPage() {
               </div>
             </Reveal>
             <Reveal delay={0.1}>
-              <div className="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-[0.18em] text-brand mb-5">
+              <div className="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-[0.18em] text-blue mb-5">
                 <span className="h-px w-8 bg-brand" /> 0{i + 1}
               </div>
               <h2 className="h-display text-3xl md:text-5xl text-foreground">
@@ -67,7 +67,7 @@ export default function ServicesPage() {
               <ul className="mt-6 space-y-2.5">
                 {s.bullets.map((b) => (
                   <li key={b} className="flex gap-2 text-foreground/80">
-                    <Check className="h-5 w-5 text-brand mt-0.5 shrink-0" />
+                    <Check className="h-5 w-5 text-blue mt-0.5 shrink-0" />
                     <span>{b}</span>
                   </li>
                 ))}
@@ -109,7 +109,7 @@ export default function ServicesPage() {
             },
           ].map((b, i) => (
             <Reveal key={b.t} delay={i * 0.05}>
-              <div className="h-full rounded-2xl border border-line bg-ink-soft p-7">
+              <div className="h-full rounded-2xl border border-line bg-white p-7 shadow-[var(--shadow-card)]">
                 <h3 className="h-display text-2xl text-foreground">{b.t}</h3>
                 <p className="mt-3 text-foreground/70 leading-relaxed">{b.d}</p>
               </div>
@@ -129,7 +129,7 @@ export default function ServicesPage() {
           </p>
           <div className="mt-8 flex justify-center gap-3">
             <Button href="/contact" withArrow>Get a quote</Button>
-            <Link href="/service-areas" className="self-center text-sm text-brand hover:underline">
+            <Link href="/service-areas" className="self-center text-sm text-blue hover:underline">
               See where we work
             </Link>
           </div>

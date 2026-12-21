@@ -59,17 +59,17 @@ export default async function PlaceHubPage({
 
   return (
     <>
-      <Section tone="dark" className="pt-32 md:pt-40">
+      <Section tone="paper" className="border-b border-line">
         <Reveal>
           <div className="max-w-3xl">
             <div className="text-xs uppercase tracking-[0.18em] text-foreground/60">
-              <Link href="/locations" className="hover:text-brand">Locations</Link>
+              <Link href="/locations" className="hover:text-blue">Locations</Link>
               {" / "}
-              <Link href={`/locations/${c.slug}`} className="hover:text-brand">
+              <Link href={`/locations/${c.slug}`} className="hover:text-blue">
                 {c.name}
               </Link>
             </div>
-            <div className="mt-4 inline-flex items-center gap-2 text-xs uppercase tracking-[0.18em] text-blue-300 font-mono">
+            <div className="mt-4 inline-flex items-center gap-2 text-xs uppercase tracking-[0.18em] text-ink-muted font-mono">
               <MapPin className="h-3.5 w-3.5" />
               {p.type === "cdp"
                 ? "Census-designated place"
@@ -112,9 +112,9 @@ export default async function PlaceHubPage({
             <Link
               key={s.slug}
               href={isSurvivor(s.slug, p.slug) ? `/${s.slug}/${p.slug}` : `/${s.slug}`}
-              className="group rounded-2xl border border-line bg-ink-elevated p-6 hover:-translate-y-1 hover:border-brand/60 hover:shadow-[var(--shadow-lift)] transition-all duration-300"
+              className="group rounded-2xl border border-line bg-ink-elevated p-6 hover:-translate-y-1 hover:border-ink hover:shadow-[var(--shadow-lift)] transition-all duration-300"
             >
-              <div className="text-[10px] uppercase tracking-[0.18em] text-blue-300 font-mono">
+              <div className="text-[10px] uppercase tracking-[0.18em] text-ink-muted font-mono">
                 {s.category}
               </div>
               <h3 className="mt-2 text-lg font-semibold text-foreground">
@@ -123,7 +123,7 @@ export default async function PlaceHubPage({
               <p className="mt-2 text-sm text-foreground/70 leading-relaxed line-clamp-3">
                 {s.promise}
               </p>
-              <div className="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-brand">
+              <div className="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-blue">
                 Get pricing
                 <ArrowRight className="h-4 w-4 group-hover:translate-x-1 transition-transform" />
               </div>
@@ -155,7 +155,7 @@ export default async function PlaceHubPage({
             <Link
               key={n.slug}
               href={`/locations/${n.county}/${n.slug}`}
-              className="text-sm text-foreground/80 hover:text-brand transition-colors py-1.5"
+              className="text-sm text-foreground/80 hover:text-blue transition-colors py-1.5"
             >
               {n.name}
             </Link>

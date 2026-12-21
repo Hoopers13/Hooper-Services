@@ -31,7 +31,7 @@ const faqs = [
 export default function BlogPage() {
   return (
     <>
-      <Section eyebrow="Guide" tone="dark" className="pt-32 md:pt-40">
+      <Section eyebrow="Guide" tone="paper" className="border-b border-line">
         <div className="max-w-3xl">
           <h1 className="h-display text-5xl md:text-7xl text-foreground">
             Dumpster sizes and the prices we actually publish.
@@ -50,11 +50,11 @@ export default function BlogPage() {
             </p>
             <p>
               You load a rental. If the crew has to load it, that is junk removal, and it is not priced off this card. If the structure is coming down, that is demolition, and haul-off is part of that crew. Call {SITE.phone}. Trucks leave {SITE.address.street}, {SITE.address.city}. Read the{" "}
-              <Link className="text-brand font-semibold hover:underline" href="/dumpster-rental">dumpster rental</Link>
+              <Link className="text-blue font-semibold hover:underline" href="/dumpster-rental">dumpster rental</Link>
               {" "}page for the drop, the{" "}
-              <Link className="text-brand font-semibold hover:underline" href="/20-yard-dumpster">20-yard</Link>
+              <Link className="text-blue font-semibold hover:underline" href="/20-yard-dumpster">20-yard</Link>
               {" "}page for the smaller box, and the{" "}
-              <Link className="text-brand font-semibold hover:underline" href="/30-yard-dumpster">30-yard</Link>
+              <Link className="text-blue font-semibold hover:underline" href="/30-yard-dumpster">30-yard</Link>
               {" "}page for the longer one.
             </p>
           </article>

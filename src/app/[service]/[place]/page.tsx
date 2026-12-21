@@ -3,6 +3,8 @@ import { notFound } from "next/navigation";
 import Link from "next/link";
 import { Section } from "@/components/ui/section";
 import { Button } from "@/components/ui/button";
+import { PageHero } from "@/components/page-hero";
+import { DispatchCard } from "@/components/dispatch-card";
 import { JsonLd } from "@/components/json-ld";
 import { QuickFacts } from "@/components/quick-facts";
 import { LocalDossier } from "@/components/local-dossier";
@@ -109,57 +111,43 @@ export default async function ServicePlacePage({
     <>
       <PseoIconSprite />
       {/* Hero — compact for fast LCP on programmatic pages */}
-      <Section tone="dark" className="pt-32 md:pt-36 pb-12 md:pb-16 mesh-bg">
-        <div className="max-w-3xl">
-          <div className="text-xs uppercase tracking-[0.18em] text-foreground/60">
-            <Link href="/" className="hover:text-brand">Home</Link>
-            {" / "}
-            <Link href={`/${s.slug}`} className="hover:text-brand">
-              {s.longName}
-            </Link>
-            {" / "}
-            <span className="text-foreground/80">{p.name}</span>
-          </div>
-          <div className="mt-4 inline-flex items-center gap-2 text-xs uppercase tracking-[0.18em] text-blue-300 font-mono">
-            <Ico name="map-pin" className="h-3.5 w-3.5" />
-            {p.name}, FL · ~{miles} mi from Brooksville HQ
-          </div>
-          <h1 className="mt-3 h-display text-4xl md:text-6xl lg:text-7xl text-white">
-            {h1}
-          </h1>
-          <p className="mt-6 text-lg md:text-xl text-foreground/85 leading-relaxed" data-speakable>
-            {localAnswer}
-          </p>
-          <p className="mt-3 text-base text-foreground/70 leading-relaxed">
-            {s.promise}
-          </p>
-          <p className="mt-3 text-base md:text-lg text-foreground/70 leading-relaxed">
-            {subheadline}
-          </p>
-          <div className="mt-8 flex flex-wrap gap-3 items-center">
-            <Button href="/contact" variant="primary" withArrow>
-              Get a quote for {p.name}
-            </Button>
-            <Button href={SITE.phoneHref} variant="blue" withPhone>
-              {SITE.phone}
-            </Button>
-            {s.pricing && (
-              <div className="ml-1 rounded-lg border border-line-strong bg-background/50 backdrop-blur px-4 py-2 text-sm text-foreground/85">
-                <span className="font-semibold text-brand">{s.pricing}</span>
-              </div>
-            )}
-          </div>
-        </div>
-      </Section>
+      <PageHero
+        crumbs={[
+          { href: "/", label: "Home" },
+          { href: `/${s.slug}`, label: s.longName },
+          { label: p.name },
+        ]}
+        location={`${p.name}, FL · ~${miles} mi from Brooksville HQ`}
+        title={h1}
+        lead={
+          <>
+            <p>{localAnswer}</p>
+            <p className="mt-3 text-base md:text-lg text-ink/70">{s.promise} {subheadline}</p>
+          </>
+        }
+        facts={[
+          { k: "County", v: county?.name.replace(" County", "") ?? "Central FL" },
+          { k: "From HQ", v: `~${miles} mi` },
+          ...(s.pricing ? [{ k: "Pricing", v: s.pricing.split(" · ")[0].replace("From ", "From ") }] : []),
+          { k: "Dispatch", v: "Local" },
+        ]}
+      >
+        <Button href="/contact" variant="primary" withArrow>
+          Get a quote for {p.name}
+        </Button>
+        <Button href={SITE.phoneHref} variant="dark" withPhone>
+          {SITE.phone}
+        </Button>
+      </PageHero>
 
       {/* Body + proof */}
-      <Section tone="soft" className="py-16 md:py-24">
+      <Section className="py-12 md:py-16">
         <div className="grid gap-10 lg:grid-cols-12">
           <article className="lg:col-span-8">
             <LocalDossier sections={localSections} />
-            <div className="prose prose-invert max-w-none mt-10">
+            <div className="prose-clear mt-10">
               {paragraphs.map((para, i) => (
-                <p key={i} className="text-foreground/85 text-lg leading-relaxed mb-5" data-speakable={i === 0 ? "" : undefined}>
+                <p key={i} className="text-[17px]" data-speakable={i === 0 ? "" : undefined}>
                   {para}
                 </p>
               ))}
@@ -167,13 +155,13 @@ export default async function ServicePlacePage({
 
             {/* Pain points */}
             <div className="mt-10 rounded-2xl border border-line bg-ink-soft p-7">
-              <h2 className="text-xl font-semibold text-foreground">
+              <h2 className="font-display text-xl md:text-2xl font-extrabold tracking-tight text-ink">
                 Sound familiar in {p.name}?
               </h2>
               <ul className="mt-5 space-y-3">
                 {painPoints.map((item) => (
                   <li key={item} className="flex gap-3 items-start">
-                    <Ico name="alert" className="h-5 w-5 text-brand/80 shrink-0 mt-0.5" />
+                    <Ico name="alert" className="h-5 w-5 text-ink/60 shrink-0 mt-0.5" />
                     <span className="text-foreground/80">{item}</span>
                   </li>
                 ))}
@@ -181,14 +169,14 @@ export default async function ServicePlacePage({
             </div>
 
             {/* Benefits */}
-            <div className="mt-8 rounded-2xl border border-line bg-ink-elevated p-7">
-              <h2 className="text-xl font-semibold text-foreground">
+            <div className="mt-8 rounded-2xl border border-line bg-white p-7 shadow-[var(--shadow-card)]">
+              <h2 className="font-display text-xl md:text-2xl font-extrabold tracking-tight text-ink">
                 Why {p.name} books Hoopers
               </h2>
               <ul className="mt-5 space-y-3">
                 {benefits.map((item) => (
                   <li key={item} className="flex gap-3 items-start">
-                    <Ico name="check" className="h-5 w-5 text-brand shrink-0 mt-0.5" />
+                    <Ico name="check" className="h-5 w-5 text-blue shrink-0 mt-0.5" />
                     <span className="text-foreground/85">{item}</span>
                   </li>
                 ))}
@@ -197,13 +185,13 @@ export default async function ServicePlacePage({
 
             {/* How it works — ordered process pillar */}
             <div className="mt-8 rounded-2xl border border-line bg-ink-soft p-7">
-              <h2 className="text-xl font-semibold text-foreground">
+              <h2 className="font-display text-xl md:text-2xl font-extrabold tracking-tight text-ink">
                 How your {p.name} {s.name.toLowerCase()} job goes
               </h2>
               <ol className="mt-5 space-y-4">
                 {process.map((step, i) => (
                   <li key={step} className="flex gap-4 items-start">
-                    <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-brand/15 text-sm font-semibold text-brand">
+                    <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-brand text-sm font-bold text-ink">
                       {i + 1}
                     </span>
                     <span className="text-foreground/80 leading-relaxed">{step}</span>
@@ -213,14 +201,14 @@ export default async function ServicePlacePage({
             </div>
 
             {/* Use cases — entity-scoped projects pillar */}
-            <div className="mt-8 rounded-2xl border border-line bg-ink-elevated p-7">
-              <h2 className="text-xl font-semibold text-foreground">
+            <div className="mt-8 rounded-2xl border border-line bg-white p-7 shadow-[var(--shadow-card)]">
+              <h2 className="font-display text-xl md:text-2xl font-extrabold tracking-tight text-ink">
                 {s.name} projects we handle in {p.name}
               </h2>
               <ul className="mt-5 grid gap-3 sm:grid-cols-2">
                 {useCases.map((item) => (
                   <li key={item} className="flex gap-3 items-start">
-                    <Ico name="wrench" className="h-4 w-4 text-brand/80 shrink-0 mt-1" />
+                    <Ico name="wrench" className="h-4 w-4 text-blue shrink-0 mt-1" />
                     <span className="text-foreground/80">{item}</span>
                   </li>
                 ))}
@@ -228,8 +216,8 @@ export default async function ServicePlacePage({
             </div>
 
             {/* Geo relevance */}
-            <div className="mt-8 rounded-2xl border border-line bg-ink-elevated p-7">
-              <h2 className="text-xl font-semibold text-foreground">
+            <div className="mt-8 rounded-2xl border border-line bg-white p-7 shadow-[var(--shadow-card)]">
+              <h2 className="font-display text-xl md:text-2xl font-extrabold tracking-tight text-ink">
                 Serving {p.name}, {county?.name ?? "Central Florida"} County
               </h2>
               <div className="mt-4 space-y-3 text-foreground/80 leading-relaxed">
@@ -241,63 +229,47 @@ export default async function ServicePlacePage({
 
             {/* FAQ */}
             <div className="mt-10">
-              <h2 className="h-display text-3xl md:text-4xl text-foreground">
+              <h2 className="h-display text-3xl md:text-4xl text-ink">
                 {p.name} FAQs
               </h2>
               <dl className="mt-6 divide-y divide-line border-y border-line" data-speakable>
                 {faq.map((f, i) => (
                   <div key={i} className="py-5">
-                    <dt className="font-semibold text-foreground">{f.q}</dt>
-                    <dd className="mt-2 text-foreground/75 leading-relaxed">{f.a}</dd>
+                    <dt className="text-lg font-semibold text-ink">{f.q}</dt>
+                    <dd className="mt-2 text-[17px] text-ink/80 leading-relaxed">{f.a}</dd>
                   </div>
                 ))}
               </dl>
             </div>
 
             {/* Closing CTA copy */}
-            <p className="mt-10 text-lg text-foreground/85 leading-relaxed">
+            <p className="mt-10 rounded-2xl border-l-4 border-brand bg-brand-50 p-6 text-lg text-ink/85 leading-relaxed">
               {closing}
             </p>
           </article>
 
           {/* CTA rail */}
           <aside className="lg:col-span-4">
-            <div className="lg:sticky lg:top-28 space-y-6">
-              <div className="rounded-2xl border border-line-strong bg-ink-elevated p-6 shadow-[var(--shadow-lift)]">
-                <div className="text-xs uppercase tracking-[0.18em] text-brand font-mono">
-                  Talk to dispatch
-                </div>
-                <div className="mt-2 h-display text-4xl text-white">{SITE.phone}</div>
-                <p className="mt-3 text-sm text-foreground/70">
-                  Family-owned. Same-day delivery goal across {county?.name ?? "Central Florida"} County.
-                </p>
-                <div className="mt-5 flex flex-col gap-2">
-                  <Button href={SITE.phoneHref} variant="primary" withPhone>
-                    Call now
-                  </Button>
-                  <Button href="/contact" variant="blue" withArrow>
-                    Get a written quote
-                  </Button>
-                </div>
-              </div>
+            <div className="lg:sticky lg:top-24 space-y-6">
+              <DispatchCard note={<>Same-day delivery goal across {county?.name ?? "Central Florida"}.</>} />
 
               {/* Authority */}
-              <div className="rounded-2xl border border-line bg-ink-soft p-6">
-                <h3 className="text-sm font-semibold text-foreground">
+              <div className="rounded-2xl border border-line bg-white p-6">
+                <h3 className="text-sm font-semibold text-ink">
                   Why trust Hoopers
                 </h3>
                 <ul className="mt-4 space-y-2.5">
                   {authority.map((a) => (
                     <li key={a} className="flex gap-2.5 items-start text-sm text-foreground/75">
-                      <Ico name="shield" className="h-4 w-4 text-brand shrink-0 mt-0.5" />
+                      <Ico name="shield" className="h-4 w-4 text-blue shrink-0 mt-0.5" />
                       <span>{a}</span>
                     </li>
                   ))}
                 </ul>
               </div>
 
-              <div className="rounded-2xl border border-line bg-ink-soft p-6">
-                <h3 className="text-sm font-semibold text-foreground">
+              <div className="rounded-2xl border border-line bg-white p-6">
+                <h3 className="text-sm font-semibold text-ink">
                   Other services in {p.name}
                 </h3>
                 <ul className="mt-4 space-y-2">
@@ -305,9 +277,9 @@ export default async function ServicePlacePage({
                     <li key={os.slug}>
                       <Link
                         href={`/${os.slug}/${p.slug}`}
-                        className="text-sm text-foreground/75 hover:text-brand inline-flex items-center gap-1.5"
+                        className="text-sm text-ink/80 hover:text-blue inline-flex items-center gap-1.5"
                       >
-                        <Ico name="arrow-right" className="h-3.5 w-3.5 text-brand" />
+                        <Ico name="arrow-right" className="h-3.5 w-3.5 text-blue" />
                         {os.longName}
                       </Link>
                     </li>
@@ -320,18 +292,18 @@ export default async function ServicePlacePage({
       </Section>
 
       {nearby.length > 0 && (
-      <Section tone="dark" eyebrow="Nearby">
-        <h2 className="h-display text-3xl md:text-4xl text-foreground">
+      <Section tone="soft" eyebrow="Nearby">
+        <h2 className="h-display text-3xl md:text-4xl text-ink">
           {s.name} in places near {p.name}.
         </h2>
-        <div className="mt-8 grid gap-x-4 gap-y-2 grid-cols-2 sm:grid-cols-3 md:grid-cols-4">
+        <div className="mt-8 grid gap-2 grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
           {nearby.map((n) => (
             <Link
               key={n.slug}
               href={`/${s.slug}/${n.slug}`}
-              className="text-sm text-foreground/80 hover:text-brand transition-colors py-1.5 inline-flex items-center gap-1.5"
+              className="inline-flex items-center gap-1.5 rounded-lg border border-line bg-white px-3 py-2 text-sm text-ink/85 hover:border-ink"
             >
-              <Ico name="phone" className="h-3 w-3 text-brand/60" />
+              <Ico name="map-pin" className="h-3.5 w-3.5 text-blue" />
               {s.name} — {n.name}
             </Link>
           ))}

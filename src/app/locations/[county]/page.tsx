@@ -44,16 +44,16 @@ export default async function CountyPage({
 
   return (
     <>
-      <Section tone="dark" className="pt-32 md:pt-40">
+      <Section tone="paper" className="border-b border-line">
         <Reveal>
           <div className="max-w-3xl">
             <Link
               href="/locations"
-              className="inline-flex items-center gap-1.5 text-xs uppercase tracking-[0.18em] text-foreground/60 hover:text-brand"
+              className="inline-flex items-center gap-1.5 text-xs uppercase tracking-[0.18em] text-foreground/60 hover:text-blue"
             >
               ← All locations
             </Link>
-            <div className="mt-4 inline-flex items-center gap-2 text-xs uppercase tracking-[0.18em] text-blue-300 font-mono">
+            <div className="mt-4 inline-flex items-center gap-2 text-xs uppercase tracking-[0.18em] text-ink-muted font-mono">
               <MapPin className="h-3.5 w-3.5" />
               {c.state} · County seat: {c.seat}
             </div>
@@ -90,7 +90,7 @@ export default async function CountyPage({
             <Link
               key={p.slug}
               href={`/locations/${c.slug}/${p.slug}`}
-              className="text-foreground/80 hover:text-brand transition-colors py-1.5 text-[15px]"
+              className="text-foreground/80 hover:text-blue transition-colors py-1.5 text-[15px]"
             >
               {p.name}
             </Link>
@@ -109,9 +109,9 @@ export default async function CountyPage({
             <Link
               key={s.slug}
               href={s.pillarHref}
-              className="group rounded-2xl border border-line bg-ink-soft p-6 hover:-translate-y-1 hover:border-brand/60 transition-all duration-300"
+              className="group rounded-2xl border border-line bg-white p-6 shadow-[var(--shadow-card)] hover:-translate-y-1 hover:border-ink transition-all duration-300"
             >
-              <div className="text-xs uppercase tracking-[0.18em] text-blue-300 font-mono">
+              <div className="text-xs uppercase tracking-[0.18em] text-ink-muted font-mono">
                 {s.category}
               </div>
               <h3 className="mt-2 text-xl font-semibold text-foreground">
@@ -120,7 +120,7 @@ export default async function CountyPage({
               <p className="mt-2 text-sm text-foreground/70 leading-relaxed">
                 {s.promise}
               </p>
-              <div className="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-brand">
+              <div className="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-blue">
                 Learn more <ArrowRight className="h-4 w-4 group-hover:translate-x-1 transition-transform" />
               </div>
             </Link>

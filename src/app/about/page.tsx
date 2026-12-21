@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 export default function AboutPage() {
   return (
     <>
-      <Section eyebrow="About Hoopers" tone="dark" className="pt-32 md:pt-40">
+      <Section eyebrow="About Hoopers" tone="paper" className="border-b border-line">
         <div className="grid gap-12 lg:grid-cols-12 items-end">
           <Reveal className="lg:col-span-7">
             <h1 className="h-display text-5xl md:text-7xl text-foreground max-w-3xl">
@@ -58,9 +58,9 @@ export default function AboutPage() {
             { n: 0, suffix: "", l: "Goal on every drop: same-day delivery" },
           ].map((s, i) => (
             <Reveal key={s.l} delay={i * 0.05}>
-              <div className="relative overflow-hidden rounded-2xl border border-line bg-ink-soft p-7 h-full group hover:-translate-y-1 hover:border-brand/60 hover:shadow-[var(--shadow-lift)] transition-all duration-300">
+              <div className="relative overflow-hidden rounded-2xl border border-line bg-white p-7 shadow-[var(--shadow-card)] h-full group hover:-translate-y-1 hover:border-ink hover:shadow-[var(--shadow-lift)] transition-all duration-300">
                 <div className="absolute -top-12 -right-12 h-32 w-32 rounded-full conic-ring opacity-0 group-hover:opacity-60 transition-opacity duration-500" />
-                <div className="relative h-display text-5xl text-brand">
+                <div className="relative h-display text-5xl text-ink">
                   {s.n === 0 ? (
                     "Same-day"
                   ) : (
@@ -119,7 +119,7 @@ export default function AboutPage() {
               haul-off and the cleanup — all from one phone call.
             </p>
             <div className="mt-8 inline-flex items-center gap-4 rounded-2xl border border-brand/40 bg-brand/10 px-6 py-5">
-              <div className="h-display text-5xl text-brand">80%</div>
+              <div className="h-display text-5xl text-ink">80%</div>
               <div className="text-sm text-foreground/80 max-w-[18ch]">
                 of demolition debris recycled — because the landfill is the
                 last resort.
@@ -142,7 +142,7 @@ export default function AboutPage() {
               },
             ].map((b, i) => (
               <Reveal key={b.t} delay={i * 0.05}>
-                <div className="h-full rounded-2xl border border-line bg-ink-soft p-6">
+                <div className="h-full rounded-2xl border border-line bg-white p-6 shadow-[var(--shadow-card)]">
                   <h3 className="text-foreground font-semibold">{b.t}</h3>
                   <p className="mt-3 text-sm text-foreground/70 leading-relaxed">
                     {b.d}

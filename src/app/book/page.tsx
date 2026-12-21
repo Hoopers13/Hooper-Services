@@ -11,14 +11,14 @@ export const metadata: Metadata = {
 
 export default function BookingPage() {
   return (
-    <Section eyebrow="Online booking" className="pt-32 md:pt-40">
+    <Section eyebrow="Online booking" tone="paper" className="border-b border-line">
       <h1 className="h-display text-5xl md:text-6xl text-foreground">
         Book your dumpster.
       </h1>
       <p className="mt-5 mb-8 max-w-2xl text-lg text-foreground/75">
         Get started below to book a roll-off for your next project. Need help
         choosing a size? Call{" "}
-        <a href={SITE.phoneHref} className="text-brand hover:underline">{SITE.phone}</a>.
+        <a href={SITE.phoneHref} className="text-blue hover:underline">{SITE.phone}</a>.
       </p>
       <DocketShopEmbed />
     </Section>

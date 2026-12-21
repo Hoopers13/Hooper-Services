@@ -22,7 +22,7 @@ export default async function ContactPage({
   const sp = await searchParams;
   return (
     <>
-      <Section eyebrow="Get a quote" tone="dark" className="pt-32 md:pt-40">
+      <Section eyebrow="Get a quote" tone="paper" className="border-b border-line">
         <div className="grid gap-12 lg:grid-cols-12">
           <Reveal className="min-w-0 lg:col-span-5">
             <h1 className="h-display text-5xl md:text-6xl text-foreground">
@@ -35,30 +35,30 @@ export default async function ContactPage({
 
             <ul className="mt-10 space-y-5">
               <li className="flex gap-4">
-                <span className="inline-flex h-11 w-11 items-center justify-center rounded-lg bg-brand/15 border border-brand/30 shrink-0">
-                  <Phone className="h-5 w-5 text-brand" />
+                <span className="inline-flex h-11 w-11 items-center justify-center rounded-lg bg-brand border border-line-yellow shrink-0">
+                  <Phone className="h-5 w-5 text-ink" />
                 </span>
                 <div>
                   <p className="text-xs uppercase tracking-[0.18em] text-foreground/50">Call or text</p>
-                  <a href={SITE.phoneHref} className="text-xl font-semibold text-foreground hover:text-brand">
+                  <a href={SITE.phoneHref} className="text-xl font-semibold text-foreground hover:text-blue">
                     {SITE.phone}
                   </a>
                 </div>
               </li>
               <li className="flex gap-4">
-                <span className="inline-flex h-11 w-11 items-center justify-center rounded-lg bg-brand/15 border border-brand/30 shrink-0">
-                  <Mail className="h-5 w-5 text-brand" />
+                <span className="inline-flex h-11 w-11 items-center justify-center rounded-lg bg-brand border border-line-yellow shrink-0">
+                  <Mail className="h-5 w-5 text-ink" />
                 </span>
                 <div>
                   <p className="text-xs uppercase tracking-[0.18em] text-foreground/50">Email</p>
-                  <a href={`mailto:${SITE.email}`} className="text-lg text-foreground hover:text-brand [overflow-wrap:anywhere]">
+                  <a href={`mailto:${SITE.email}`} className="text-lg text-foreground hover:text-blue [overflow-wrap:anywhere]">
                     {SITE.email}
                   </a>
                 </div>
               </li>
               <li className="flex gap-4">
-                <span className="inline-flex h-11 w-11 items-center justify-center rounded-lg bg-brand/15 border border-brand/30 shrink-0">
-                  <MapPin className="h-5 w-5 text-brand" />
+                <span className="inline-flex h-11 w-11 items-center justify-center rounded-lg bg-brand border border-line-yellow shrink-0">
+                  <MapPin className="h-5 w-5 text-ink" />
                 </span>
                 <div>
                   <p className="text-xs uppercase tracking-[0.18em] text-foreground/50">Yard / HQ</p>
@@ -70,15 +70,15 @@ export default async function ContactPage({
                 </div>
               </li>
               <li className="flex gap-4">
-                <span className="inline-flex h-11 w-11 items-center justify-center rounded-lg bg-brand/15 border border-brand/30 shrink-0">
-                  <Clock className="h-5 w-5 text-brand" />
+                <span className="inline-flex h-11 w-11 items-center justify-center rounded-lg bg-brand border border-line-yellow shrink-0">
+                  <Clock className="h-5 w-5 text-ink" />
                 </span>
                 <div>
                   <p className="text-xs uppercase tracking-[0.18em] text-foreground/50">Hours</p>
                   <p className="text-foreground">
                     By appointment — call ahead
                     <br />
-                    <a href={SITE.phoneHref} className="text-brand hover:underline">
+                    <a href={SITE.phoneHref} className="text-blue hover:underline">
                       {SITE.phone}
                     </a>
                   </p>

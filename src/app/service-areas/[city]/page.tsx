@@ -1,8 +1,10 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import Image from "next/image";
 import Link from "next/link";
 import { Section } from "@/components/ui/section";
+import { PageHero } from "@/components/page-hero";
+import { DispatchCard } from "@/components/dispatch-card";
+import { DUMPSTERS } from "@/lib/dumpsters";
 import { Reveal } from "@/components/reveal";
 import { Button } from "@/components/ui/button";
 import { DumpstersGrid } from "@/components/dumpsters-grid";
@@ -16,8 +18,7 @@ import { breadcrumbSchema, faqSchema, serviceSchema } from "@/lib/schema";
 import { CITIES, getCity } from "@/lib/cities";
 import { SITE } from "@/lib/site";
 import { SERVICES } from "@/lib/services";
-import { asset } from "@/lib/media";
-import { Check, MapPin } from "lucide-react";
+import { Check } from "lucide-react";
 
 export function generateStaticParams() {
   return CITIES.map((c) => ({ city: c.slug }));
@@ -73,46 +74,56 @@ export default async function CityPage({
     },
   ];
 
+  const twenty = DUMPSTERS.find((d) => d.slug === "20-yard");
+  const thirty = DUMPSTERS.find((d) => d.slug === "30-yard");
+
   return (
     <>
-      <Section eyebrow={`${city.county} County · Florida`} tone="dark" className="pt-32 md:pt-40">
-        <Reveal>
-          <div className="inline-flex items-center gap-2 text-xs uppercase tracking-[0.18em] text-brand mb-4">
-            <MapPin className="h-4 w-4" /> {city.name}, FL
-          </div>
-          <h1 className="h-display text-5xl md:text-7xl text-foreground max-w-4xl">
-            Dumpster rental &amp; demolition in <span className="text-brand">{city.name}</span>.
-          </h1>
-          <p className="mt-6 max-w-2xl text-lg text-foreground/75">{city.intro}</p>
-          <div className="mt-8 flex gap-3 flex-wrap">
-            <Button href={`/contact?city=${city.slug}`} size="lg" withArrow>
-              Quote a {city.name} drop
-            </Button>
-            <Button href={SITE.phoneHref} variant="outline" size="lg" withPhone>
-              {SITE.phone}
-            </Button>
-          </div>
-        </Reveal>
-      </Section>
+      <PageHero
+        crumbs={[
+          { href: "/", label: "Home" },
+          { href: "/service-areas", label: "Service Areas" },
+          { label: city.name },
+        ]}
+        eyebrow={`${city.county} County · Florida`}
+        location={`${city.name}, FL`}
+        title={<>Dumpster rental &amp; demolition in {city.name}</>}
+        lead={city.intro}
+        facts={[
+          { k: "20-yard", v: twenty?.priceFrom ? `$${twenty.priceFrom}` : "Call" },
+          { k: "30-yard", v: thirty?.priceFrom ? `$${thirty.priceFrom}` : "Call" },
+          { k: "Rental", v: `${twenty?.residentialDays ?? 14} days` },
+          { k: "Delivery", v: "Same-day goal" },
+        ]}
+        image={{ src: "/images/citypages-15yd-hoopers-dumpster-driveway.jpg", alt: `Hoopers dumpster on a ${city.name} driveway` }}
+      >
+        <Button href={`/contact?city=${city.slug}`} size="lg" withArrow>
+          Quote a {city.name} drop
+        </Button>
+        <Button href={SITE.phoneHref} variant="dark" size="lg" withPhone>
+          {SITE.phone}
+        </Button>
+      </PageHero>
 
       <TrustBar />
 
-      <Section tone="dark">
-        <div className="grid gap-10 lg:grid-cols-12 items-center">
+      <Section>
+        <div className="grid gap-10 lg:grid-cols-12 lg:items-start">
           <Reveal className="lg:col-span-7">
-            <h2 className="h-display text-3xl md:text-5xl text-foreground">
-              What we do in {city.name}.
-            </h2>
-            <p className="mt-5 text-foreground/75 max-w-xl">
+            <h2 className="h-display text-3xl md:text-5xl text-ink">What we do in {city.name}.</h2>
+            <p className="mt-5 max-w-xl text-[17px] text-ink/75">
               Hoopers is the local crew {city.county} County contractors and
               homeowners call for clean, on-time service. Here&apos;s what we
               handle in {city.name}:
             </p>
             <ul className="mt-6 grid gap-2 sm:grid-cols-2">
               {SERVICES.map((s) => (
-                <li key={s.slug} className="flex gap-2 text-foreground/80">
-                  <Check className="h-5 w-5 text-brand mt-0.5 shrink-0" />
-                  <Link href={`/services#${s.slug}`} className="hover:text-brand">
+                <li key={s.slug}>
+                  <Link
+                    href={`/services#${s.slug}`}
+                    className="flex items-center gap-2 rounded-lg border border-line px-3 py-2.5 text-[15px] text-ink/85 hover:border-ink"
+                  >
+                    <Check className="h-4 w-4 shrink-0 text-blue" />
                     {s.title}
                   </Link>
                 </li>
@@ -121,38 +132,27 @@ export default async function CityPage({
 
             {city.neighborhoods.length > 0 && (
               <div className="mt-10">
-                <h3 className="text-sm uppercase tracking-[0.18em] text-brand mb-3">
+                <h3 className="text-xs font-semibold uppercase tracking-[0.12em] text-ink-muted mb-3">
                   Neighborhoods we serve
                 </h3>
-                <p className="text-foreground/70">
-                  {city.neighborhoods.join(" · ")}
-                </p>
+                <ul className="flex flex-wrap gap-2">
+                  {city.neighborhoods.map((n) => (
+                    <li key={n} className="rounded-full bg-ink-soft px-3 py-1.5 text-sm text-ink/85">{n}</li>
+                  ))}
+                </ul>
               </div>
             )}
           </Reveal>
 
-          <Reveal className="lg:col-span-5" delay={0.1}>
-            <div className="relative aspect-[4/5] overflow-hidden rounded-3xl border border-line-strong">
-              <Image
-                src={asset("/images/citypages-15yd-hoopers-dumpster-driveway.jpg")}
-                alt={`Hoopers dumpster on a ${city.name} driveway`}
-                fill
-                sizes="(min-width:1024px) 40vw, 100vw"
-                className="object-cover"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-ink/70 via-transparent to-transparent" />
-              <div className="absolute bottom-6 left-6 right-6 text-white">
-                <p className="text-xs uppercase tracking-[0.18em] text-brand">{city.county} County</p>
-                <p className="mt-1 text-lg font-semibold">{city.name}, FL</p>
-              </div>
-            </div>
-          </Reveal>
+          <aside className="lg:col-span-5 lg:sticky lg:top-24">
+            <DispatchCard note={<>Dispatching to {city.name} from our Brooksville yard.</>} />
+          </aside>
         </div>
       </Section>
 
-      <Section eyebrow="Sizes" tone="soft">
+      <Section eyebrow="Sizes & pricing" tone="soft">
         <Reveal>
-          <h2 className="h-display text-3xl md:text-5xl text-foreground">
+          <h2 className="h-display text-3xl md:text-5xl text-ink">
             Roll-off sizes available in {city.name}.
           </h2>
         </Reveal>
@@ -161,9 +161,9 @@ export default async function CityPage({
         </div>
       </Section>
 
-      <Section eyebrow="How it works" tone="dark">
+      <Section eyebrow="How it works">
         <Reveal>
-          <h2 className="h-display text-3xl md:text-5xl text-foreground">
+          <h2 className="h-display text-3xl md:text-5xl text-ink">
             Booking a dumpster in {city.name}.
           </h2>
         </Reveal>
@@ -175,7 +175,7 @@ export default async function CityPage({
       <Section eyebrow="FAQ" tone="soft">
         <div className="grid gap-12 md:grid-cols-12">
           <div className="md:col-span-4">
-            <h2 className="h-display text-3xl md:text-5xl text-foreground">
+            <h2 className="h-display text-3xl md:text-5xl text-ink">
               {city.name} questions, answered.
             </h2>
           </div>
@@ -185,19 +185,22 @@ export default async function CityPage({
         </div>
       </Section>
 
-      <Section eyebrow={`Get a ${city.name} quote`} tone="dark">
+      <Section eyebrow={`Get a ${city.name} quote`}>
         <div className="grid gap-12 lg:grid-cols-2">
           <div>
-            <h2 className="h-display text-3xl md:text-5xl text-foreground">
+            <h2 className="h-display text-3xl md:text-5xl text-ink">
               Ready to drop?
             </h2>
-            <p className="mt-4 text-foreground/75 max-w-md">
+            <p className="mt-4 text-ink/75 max-w-md">
               Tell us your {city.name} address and project. We&apos;ll quote in
               minutes and book your drop window.
             </p>
             <div className="mt-8 flex gap-3 flex-wrap">
-              <Button href={SITE.phoneHref} withPhone>
+              <Button href={SITE.phoneHref} variant="dark" withPhone>
                 {SITE.phone}
+              </Button>
+              <Button href="/book" withArrow>
+                Book online
               </Button>
             </div>
           </div>

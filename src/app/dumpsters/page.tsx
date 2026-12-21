@@ -1,6 +1,9 @@
 import type { Metadata } from "next";
-import { Section } from "@/components/ui/section";
-import { DumpstersGrid } from "@/components/dumpsters-grid";
+import { Section, SectionHead } from "@/components/ui/section";
+import { DumpstersGrid, FeesTable } from "@/components/dumpsters-grid";
+import { ItemsGuide, SizeHelper } from "@/components/items-guide";
+import { PageHero } from "@/components/page-hero";
+import { DispatchCard } from "@/components/dispatch-card";
 import { Reveal } from "@/components/reveal";
 import { Faq } from "@/components/faq";
 import { JsonLd } from "@/components/json-ld";
@@ -8,6 +11,9 @@ import { faqSchema, breadcrumbSchema } from "@/lib/schema";
 import { SITE } from "@/lib/site";
 import { DUMPSTERS, PRICING_TERMS } from "@/lib/dumpsters";
 import { Button } from "@/components/ui/button";
+
+const twenty = DUMPSTERS.find((d) => d.slug === "20-yard")!;
+const thirty = DUMPSTERS.find((d) => d.slug === "30-yard")!;
 
 export const metadata: Metadata = {
   title: "Roll-Off Dumpster Rental — 20 & 30 Yard | Sizes & Pricing",
@@ -38,81 +44,73 @@ const FAQS = [
 export default function DumpstersPage() {
   return (
     <>
-      <Section eyebrow="Roll-off dumpsters" tone="dark" className="pt-32 md:pt-40">
-        <Reveal>
-          <h1 className="h-display text-5xl md:text-7xl text-foreground max-w-4xl">
-            Pick a size. We&apos;ll do the rest.
-          </h1>
-          <p className="mt-6 max-w-2xl text-lg text-foreground/75">
-            Our 20 and 30-yard C&D roll-offs and heavy-duty concrete cans cover
-            everything from a single garage cleanout to a full apartment build.
-            Branded, clean, and placed by drivers who know how to land a box on
-            a tight drive.
-          </p>
-          <div className="mt-8">
-            <Button href="/book" withArrow>Book a dumpster online</Button>
-          </div>
-        </Reveal>
-      </Section>
+      <PageHero
+        crumbs={[{ href: "/", label: "Home" }, { label: "Sizes & Pricing" }]}
+        eyebrow="Roll-off dumpsters"
+        title="Dumpster sizes & flat-rate pricing"
+        lead={
+          <>
+            Our 20 and 30-yard roll-offs and heavy-duty concrete cans cover everything
+            from a single garage cleanout to a full apartment build. Every price below
+            includes delivery, pickup, dump fees, the rental window and a weight allowance.
+          </>
+        }
+        facts={[
+          { k: "20-yard", v: `$${twenty.priceFrom}` },
+          { k: "30-yard", v: `$${thirty.priceFrom}` },
+          { k: "Rental", v: `${twenty.residentialDays} days` },
+          { k: "Extra ton", v: `$${PRICING_TERMS.overagePerTon}` },
+        ]}
+        image={{ src: "/images/work-30-yard-dumpsters-on-jobsite.jpg", alt: "Two branded Hoopers 30-yard roll-off dumpsters on a jobsite" }}
+      >
+        <Button href="/book" withArrow>Book a dumpster online</Button>
+        <Button href={SITE.phoneHref} variant="dark" withPhone>{SITE.phone}</Button>
+      </PageHero>
 
-      <Section tone="soft" className="pt-0">
-        <DumpstersGrid />
-      </Section>
-
-      <Section eyebrow="Flat-rate pricing" tone="dark">
-        <div className="grid gap-10 lg:grid-cols-12 items-start">
-          <Reveal className="min-w-0 lg:col-span-5">
-            <h2 className="h-display text-3xl md:text-5xl text-foreground">
-              Honest pricing, posted on the page.
-            </h2>
-            <p className="mt-5 text-foreground/75 leading-relaxed max-w-md">
-              Every Hoopers roll-off is a flat rate that includes delivery,
-              pickup, your rental window and a set weight allowance. Overages
-              are billed at <span className="text-foreground font-semibold">${PRICING_TERMS.overagePerDay}/day</span>
-              {" "}past the rental and <span className="text-foreground font-semibold">${PRICING_TERMS.overagePerTon}/ton</span>
-              {" "}over the included weight — nothing else.
-            </p>
-            <p className="mt-4 text-sm text-foreground/55 max-w-md">
-              {PRICING_TERMS.contractorNote}
-            </p>
-          </Reveal>
-          <Reveal className="min-w-0 lg:col-span-7" delay={0.1}>
-            <div role="region" aria-label="Dumpster pricing" tabIndex={0} className="overflow-x-auto rounded-2xl border border-line">
-              <table className="w-full text-sm">
-                <thead className="bg-ink-soft text-foreground/70">
-                  <tr>
-                    <th className="text-left px-5 py-3 font-medium">Size</th>
-                    <th className="text-right px-5 py-3 font-medium">Flat rate</th>
-                    <th className="text-right px-5 py-3 font-medium">Tonnage</th>
-                    <th className="text-right px-5 py-3 font-medium">Rental</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {DUMPSTERS.map((d) => (
-                    <tr key={d.slug} className="border-t border-line">
-                      <td className="px-5 py-4 font-semibold text-foreground">{d.name}</td>
-                      <td className="px-5 py-4 text-right text-brand font-semibold">
-                        {d.priceFrom !== null ? `$${d.priceFrom}` : "Call"}
-                      </td>
-                      <td className="px-5 py-4 text-right text-foreground/80">{d.tonsIncluded} ton</td>
-                      <td className="px-5 py-4 text-right text-foreground/80">
-                        {d.residentialDays} days
-                      </td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-          </Reveal>
+      <Section id="sizes" eyebrow="Compare sizes">
+        <SectionHead title="Three containers. One flat price each." />
+        <div className="mt-10">
+          <DumpstersGrid />
         </div>
       </Section>
 
-      <Section eyebrow="FAQ" tone="dark">
+      <Section id="pricing" eyebrow="Pricing" tone="soft">
+        <div className="grid gap-10 lg:grid-cols-12 lg:items-start">
+          <div className="min-w-0 lg:col-span-8">
+            <SectionHead title="Honest pricing, posted on the page." />
+            <p className="mt-5 max-w-2xl text-[17px] leading-relaxed text-ink/80">
+              Overages are billed at <strong className="text-ink">${PRICING_TERMS.overagePerDay}/day</strong> past
+              the rental and <strong className="text-ink">${PRICING_TERMS.overagePerTon}/ton</strong> over the
+              included weight — nothing else.
+            </p>
+            <Reveal className="mt-8">
+              <FeesTable />
+            </Reveal>
+            <h3 className="mt-12 font-display text-2xl font-extrabold tracking-tight text-ink">Which size do I need?</h3>
+            <div className="mt-4">
+              <SizeHelper />
+            </div>
+          </div>
+          <aside className="lg:col-span-4 lg:sticky lg:top-24">
+            <DispatchCard />
+          </aside>
+        </div>
+      </Section>
+
+      <Section id="what-goes-in" eyebrow="What goes in">
+        <SectionHead
+          title="What you can toss — and what needs a heads-up."
+          intro="Pick the right can up front and the flat rate stays flat."
+        />
+        <div className="mt-10">
+          <ItemsGuide />
+        </div>
+      </Section>
+
+      <Section id="faq" eyebrow="FAQ" tone="soft">
         <div className="grid gap-12 md:grid-cols-12">
           <div className="md:col-span-4">
-            <h2 className="h-display text-3xl md:text-5xl text-foreground">
-              The fine print, plain English.
-            </h2>
+            <h2 className="h-display text-3xl md:text-5xl text-ink">The fine print, plain English.</h2>
           </div>
           <div className="md:col-span-8">
             <Faq items={FAQS} />

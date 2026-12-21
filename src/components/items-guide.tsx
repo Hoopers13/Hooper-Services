@@ -6,7 +6,7 @@ import { SITE } from "@/lib/site";
  * publishes (frozen service copy + dumpster data) — not a generic list:
  *  - C&D cans take mixed construction + household debris
  *  - concrete, block, brick and dirt go in the heavy-duty can
- *  - tires, paint and batteries must be called out before booking
+ *  - prohibited list + mattress/appliance surcharge note (dumpsters FAQ)
  *  - load stays below the rim so the tarp and road are legal
  */
 const COLUMNS = [
@@ -38,9 +38,15 @@ const COLUMNS = [
   {
     icon: AlertTriangle,
     tone: "ask" as const,
-    title: "Tell us before you book",
-    items: ["Tires", "Paint", "Batteries"],
-    note: "Called out up front, they don't contaminate the load or surprise you on the bill.",
+    title: "Not allowed in any can",
+    items: [
+      "Tires & batteries",
+      "Paint & oils",
+      "Asbestos",
+      "Refrigerants",
+      "Hazardous materials",
+    ],
+    note: "Mattresses & appliances may carry a small surcharge — call to confirm before you load them.",
   },
 ];
 

@@ -9,7 +9,7 @@ export const FROZEN_DEPTH: Record<string, FrozenSection[]> = {
         "Start with the can. A 20-yard is $512. A 30-yard is $617. That number already includes the first 14 days and the first 2 or 3 tons. Nothing else is added for fuel or an environmental line on the published card. The two ways the number moves are days and weight.",
         "Days: count from the morning the can is set. Day 15 is the first $15 day. A can that sits three weeks is 7 extra days, which is $105, not a new rental. Call before the window ends if the remodel slipped. Dispatch would rather extend the ticket than send a truck you did not expect.",
         "Weight: the landfill scale, not a guess from the rim. A 20-yard that weighs 2.7 tons is 0.7 tons over 2. At $75 a ton that overage is $52.50. A 30-yard that weighs 4.5 tons is 1.5 tons over 3, which is $112.50. Mixed household and remodel debris usually stays inside the allowance. Concrete, dirt, and roofing tile are what blow past it. If the pile is mostly those, say so and take the heavy-duty can instead of discovering the overage on the ticket.",
-        "The heavy-duty 20-yard is not on the $512 line, and it carries no dump fee and no weight limit. It is quoted by the load because a box of concrete can be legal on volume and illegal on the road by weight. Do not fill a standard can with a broken patio and hope the included tons cover it.",
+        "The heavy-duty 20-yard is its own $600 line, and it carries no dump fee and no weight limit. It exists because a box of concrete can be legal on volume and illegal on the road by weight. Do not fill a standard can with a broken patio and hope the included tons cover it.",
       ],
     },
     {
@@ -40,7 +40,7 @@ export const FROZEN_DEPTH: Record<string, FrozenSection[]> = {
     {
       heading: "Loading the 20-yard so the weight stays honest",
       paragraphs: [
-        "Heavy pieces go in first, toward the front, broken so they sit flat. Cabinets and drywall on top. Do not save the concrete chunks for the last hour. A standard 20-yard at $512 includes 2 tons. Tile and thinset from one bathroom rarely threaten that. A patio slab does. If you can hear the chunk hit the steel and the pile is still only knee-high, you are in concrete territory and you want the heavy-duty can, quoted by the load.",
+        "Heavy pieces go in first, toward the front, broken so they sit flat. Cabinets and drywall on top. Do not save the concrete chunks for the last hour. A standard 20-yard at $512 includes 2 tons. Tile and thinset from one bathroom rarely threaten that. A patio slab does. If you can hear the chunk hit the steel and the pile is still only knee-high, you are in concrete territory and you want the $600 heavy-duty can.",
         "Keep a lane down one side until the end so you are not climbing a mountain of drywall to throw the last bags. The walls are 5 feet, which is the reason homeowners pick this size over the 30-yard. You should not need a ladder. If you need a ladder, the can is already too full or you ordered the wrong height.",
         "Paint cans, tires, and batteries do not go in. A single set of them can get the load turned around at the facility, and then the can comes back to your driveway. Pull them before the pickup call.",
       ],
@@ -66,7 +66,7 @@ export const FROZEN_DEPTH: Record<string, FrozenSection[]> = {
     {
       heading: "Weight, swaps, and the 14-day clock",
       paragraphs: [
-        "3 tons is included in the $617. A cleanout of furniture and household trash is usually volume-limited, not weight-limited. A 30-yard of roofing tile, dirt, or block is weight-limited and will owe $75 for every ton past 3. Tell dispatch if the load is dense. The heavy-duty can exists so a dense load is quoted before it is on the scale.",
+        "3 tons is included in the $617. A cleanout of furniture and household trash is usually volume-limited, not weight-limited. A 30-yard of roofing tile, dirt, or block is weight-limited and will owe $75 for every ton past 3. Tell dispatch if the load is dense. The $600 heavy-duty can exists so a dense load is priced before it is on the scale.",
         "On a construction site the 30-yard is a swap can. When it is full, the same driver pulls it and sets another. Each can has its own rental window (14 days residential, 30 commercial) and its own 3 tons. Do not treat a swap as a free extension of the first ticket. If the site will need three cans across a month, say that when the account is opened so the board has the empties.",
         "Extra days are $15, the same as the 20-yard. A 30-yard that sits a month is 16 extra days, $240, on top of the $617. That is still cheaper than a second rental if the can is only half full and the job is slow. If it is full on day 6, swap it. Paying days on a full can does not create more room.",
       ],
@@ -85,7 +85,7 @@ export const FROZEN_DEPTH: Record<string, FrozenSection[]> = {
       paragraphs: [
         "A homeowner can is one drop and one pickup. A construction dumpster is a place in the schedule. The superintendent needs to know which gate, which side of the slab, and who signs the ticket. The debris changes by phase: packaging and forms early, drywall in the middle, flooring and punch-list trash at the end. One can size rarely fits every phase, which is why swaps exist.",
         "The published cans are still the 20-yard at $512 with 2 tons and the 30-yard at $617 with 3 tons, 14 days residential or 30 days on commercial terms, then $15 a day and $75 a ton. A builder running several addresses can be quoted an account rate. That rate is not printed because it depends on volume. Call (352) 238-3147 and say how many sites are live.",
-        "Concrete, block, and dirt do not belong in the mixed construction can. They burn the tonnage allowance while the box still looks empty, and the overage erases the point of a flat rate. The heavy-duty concrete can is a separate quote, with no dump fee and no weight limit. Roofing, lumber, drywall, and packaging are what the $512 and $617 cans are for.",
+        "Concrete, block, and dirt do not belong in the mixed construction can. They burn the tonnage allowance while the box still looks empty, and the overage erases the point of a flat rate. The heavy-duty concrete can is $600, with no dump fee and no weight limit. Roofing, lumber, drywall, and packaging are what the $512 and $617 cans are for.",
       ],
     },
     {
@@ -158,7 +158,7 @@ export const FROZEN_DEPTH: Record<string, FrozenSection[]> = {
       heading: "Full removal",
       paragraphs: [
         "The shell is broken and hauled. The hole is then a hole, and it has to be filled or the yard is not usable. Clean fill dirt makes up the mass. Crushed concrete is the layer that locks, when the next use needs a base. Both come from the Brooksville yard on tri-axles with tickets. Compaction is in lifts. A single dump of loose fill will settle after the first heavy rain, which is why the lifts are part of the published method.",
-        "The concrete from the shell does not go into a household 20-yard at $512. It is heavy long before the box looks full. If you are breaking the pool yourself, ask for the heavy-duty can and a quote. If you want the breakout, the haul, and the fill, this is the service.",
+        "The concrete from the shell does not go into a household 20-yard at $512. It is heavy long before the box looks full. If you are breaking the pool yourself, ask for the $600 heavy-duty can. If you want the breakout, the haul, and the fill, this is the service.",
         "The finish we publish is a grade ready for sod or hardscape. We do not lay the sod unless that was added to the quote. Tell us if a lanai, a deck, or a cage has to come off before the shell is reachable. That is extra structure, not part of the pool by default.",
       ],
     },

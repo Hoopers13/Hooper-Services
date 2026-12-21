@@ -80,7 +80,7 @@ export const DUMPSTERS: Dumpster[] = [
     image: "/images/dumpsters-20-yard-hoopers-branded.jpeg",
     dims: { length: "16 ft", width: "7.5 ft", height: "5 ft" },
     pickupTruckEquiv: "≈ 6–7 pickup loads",
-    priceFrom: null,
+    priceFrom: 600,
     tonsIncluded: null,
     noDumpFee: true,
     residentialDays: 14,

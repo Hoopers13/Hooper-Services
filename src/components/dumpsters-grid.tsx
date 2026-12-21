@@ -119,6 +119,7 @@ export function DumpstersGrid() {
 export function FeesTable({ className }: { className?: string }) {
   const twenty = DUMPSTERS.find((d) => d.slug === "20-yard")!;
   const thirty = DUMPSTERS.find((d) => d.slug === "30-yard")!;
+  const hd = DUMPSTERS.find((d) => d.slug === "20-yard-hd")!;
   const rows: { item: string; cost: string; note: string }[] = [
     { item: "20-yard flat rate", cost: `$${twenty.priceFrom}`, note: `Delivery, pickup, dump fees and ${twenty.tonsIncluded} tons` },
     { item: "30-yard flat rate", cost: `$${thirty.priceFrom}`, note: `Delivery, pickup, dump fees and ${thirty.tonsIncluded} tons` },
@@ -126,7 +127,7 @@ export function FeesTable({ className }: { className?: string }) {
     { item: "Commercial rental", cost: `${PRICING_TERMS.commercialDays} days`, note: "Included — 30-day terms for commercial accounts" },
     { item: "Extra day", cost: `$${PRICING_TERMS.overagePerDay}/day`, note: "Only if you keep it past the window" },
     { item: "Extra weight", cost: `$${PRICING_TERMS.overagePerTon}/ton`, note: "20 & 30-yard only — tons over the included allowance" },
-    { item: "Concrete (HD) can", cost: "Quoted", note: "No dump fee and no weight limit — priced by the load" },
+    { item: "Concrete (HD) flat rate", cost: hd.priceFrom !== null ? `$${hd.priceFrom}` : "Call", note: "Delivery & pickup — no dump fee and no weight limit" },
   ];
   return (
     <div className={cn("overflow-hidden rounded-2xl border border-line bg-white shadow-[var(--shadow-card)]", className)}>

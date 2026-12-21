@@ -22,7 +22,7 @@ export type FrozenServicePage = {
 const UPDATED = CONTENT_VERSION_DATE;
 
 const RATES =
-  "The published card at the Brooksville yard is $512 for a 20-yard roll-off with 2 tons included, and $617 for a 30-yard roll-off with 3 tons included. Both include 14 days for residential rentals and 30 days on commercial terms. A day past that window is $15. A ton past the allowance is $75. The heavy-duty concrete can is the same 20-yard box, quoted by the load, with no dump fee and no weight limit. Contractor and repeat-account pricing is quoted separately.";
+  "The published card at the Brooksville yard is $512 for a 20-yard roll-off with 2 tons included, and $617 for a 30-yard roll-off with 3 tons included. Both include 14 days for residential rentals and 30 days on commercial terms. A day past that window is $15. A ton past the allowance is $75. The heavy-duty concrete can is the same 20-yard box at $600, with no dump fee and no weight limit. Contractor and repeat-account pricing is quoted separately.";
 
 const YARD =
   "Every truck leaves 16297 Cortez Blvd, Brooksville, FL 34601. The dispatch number is (352) 238-3147. There is no second office in Spring Hill, Tampa, or anywhere else on the list. Same- or next-business-day is the scheduling goal once the street address is known. It is not a promise that ignores drive time or a full board.";
@@ -124,7 +124,7 @@ export const FROZEN_SERVICES: FrozenServicePage[] = [
         paragraphs: [
           "About six to seven pickup-truck loads. That is a kitchen and bath remodel, a deck tear-off, a single-layer roof on a modest house, or a garage cleanout with some furniture. The walls are low enough that a homeowner can throw debris over the side without a ladder. It is the can we drop most often because it fits a residential driveway and still takes a real remodel.",
           RATES,
-          "If the debris is concrete, block, or brick, do not use this standard 20-yard. Ask for the heavy-duty concrete can. It is the same outer size, but it is rated for dense loads, and it is priced by the load rather than the $512 mixed-debris rate, with no dump fee and no weight limit. A standard can full of concrete will exceed 2 tons long before it looks full, and the $75-per-ton overage will cost more than booking the right box.",
+          "If the debris is concrete, block, or brick, do not use this standard 20-yard. Ask for the heavy-duty concrete can. It is the same outer size, but it is rated for dense loads, and it is $600 flat instead of the $512 mixed-debris rate, with no dump fee and no weight limit. A standard can full of concrete will exceed 2 tons long before it looks full, and the $75-per-ton overage will cost more than booking the right box.",
         ],
       },
       {
@@ -147,7 +147,7 @@ export const FROZEN_SERVICES: FrozenServicePage[] = [
       },
       {
         q: "Can I put concrete in a 20-yard?",
-        a: "Only in the heavy-duty concrete can, which is quoted separately and has no dump fee and no weight limit. The $512 20-yard is for mixed construction and household debris.",
+        a: "Only in the $600 heavy-duty concrete can, which has no dump fee and no weight limit. The $512 20-yard is for mixed construction and household debris.",
       },
     ],
   }),
@@ -385,7 +385,7 @@ export const FROZEN_SERVICES: FrozenServicePage[] = [
         paragraphs: [
           "A full removal breaks the shell and takes it away. A partial fill, sometimes called an engineered abandonment, breaks the bottom so it cannot hold water, then fills what remains. Which one you need depends on the next use of the yard and on what that county accepts. We will not guess that on a web page. Send the address and say whether you want lawn, a pad, or an addition on top of the old pool.",
           "Backfill is clean fill dirt, crushed concrete, or a mix. Both materials are delivered from our yard, not bought from a random truck on the day. Compaction is done in lifts so the ground does not sink after the first rain. The published finish is a grade ready for sod or hardscape, not the sod itself.",
-          "The concrete from the shell is a heavy load. It does not go in a standard $512 household dumpster. If you are doing the breakout yourself and only need a can, ask for the heavy-duty concrete container and a quote. If you want the crew, this is the page.",
+          "The concrete from the shell is a heavy load. It does not go in a standard $512 household dumpster. If you are doing the breakout yourself and only need a can, ask for the $600 heavy-duty concrete container. If you want the crew, this is the page.",
           YARD,
         ],
       },

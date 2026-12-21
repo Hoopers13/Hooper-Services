@@ -4,6 +4,9 @@ import Link from "next/link";
 import { Section } from "@/components/ui/section";
 import { Reveal } from "@/components/reveal";
 import { Button } from "@/components/ui/button";
+import { PageHero } from "@/components/page-hero";
+import { DispatchCard } from "@/components/dispatch-card";
+import { DUMPSTERS } from "@/lib/dumpsters";
 import { JsonLd } from "@/components/json-ld";
 import { QuickFacts } from "@/components/quick-facts";
 import { localBusinessForPlaceSchema, breadcrumbSchema, faqSchema } from "@/lib/schema";
@@ -20,7 +23,7 @@ import { isSurvivor } from "@/lib/pseo-survivors";
 import { placeDossier } from "@/lib/local-facts";
 import { LocalDossier } from "@/components/local-dossier";
 import { SITE } from "@/lib/site";
-import { ArrowRight, MapPin } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 
 type Params = { county: string; place: string };
 
@@ -56,49 +59,52 @@ export default async function PlaceHubPage({
   const miles = Math.round(distanceFromHQ(p));
   const nearby = nearbyPlaces(p, 8);
   const local = placeDossier(p);
+  const twenty = DUMPSTERS.find((d) => d.slug === "20-yard");
+  const thirty = DUMPSTERS.find((d) => d.slug === "30-yard");
 
   return (
     <>
-      <Section tone="paper" className="border-b border-line">
-        <Reveal>
-          <div className="max-w-3xl">
-            <div className="text-xs uppercase tracking-[0.18em] text-foreground/60">
-              <Link href="/locations" className="hover:text-blue">Locations</Link>
-              {" / "}
-              <Link href={`/locations/${c.slug}`} className="hover:text-blue">
-                {c.name}
-              </Link>
-            </div>
-            <div className="mt-4 inline-flex items-center gap-2 text-xs uppercase tracking-[0.18em] text-ink-muted font-mono">
-              <MapPin className="h-3.5 w-3.5" />
-              {p.type === "cdp"
-                ? "Census-designated place"
-                : p.type === "community"
-                  ? "Unincorporated community"
-                  : `${p.type.charAt(0).toUpperCase() + p.type.slice(1)} in ${c.name}`}
-              {" · "}
-              ~{miles} mi from Brooksville HQ
-            </div>
-            <h1 className="mt-3 h-display text-5xl md:text-7xl text-foreground">
-              {p.name}, FL
-            </h1>
-            <p className="mt-6 text-lg md:text-xl text-foreground/85 leading-relaxed">
-              {local.lead}
-            </p>
-            <div className="mt-8 flex flex-wrap gap-3">
-              <Button href="/contact" variant="primary" withArrow>
-                Get a quote for {p.name}
-              </Button>
-              <Button href={SITE.phoneHref} variant="blue" withPhone>
-                {SITE.phone}
-              </Button>
-            </div>
-          </div>
-        </Reveal>
-      </Section>
+      <PageHero
+        crumbs={[
+          { href: "/", label: "Home" },
+          { href: "/locations", label: "Locations" },
+          { href: `/locations/${c.slug}`, label: c.name },
+          { label: p.name },
+        ]}
+        eyebrow={
+          p.type === "cdp"
+            ? "Census-designated place"
+            : p.type === "community"
+              ? "Unincorporated community"
+              : `${p.type.charAt(0).toUpperCase() + p.type.slice(1)} in ${c.name}`
+        }
+        location={`~${miles} mi from Brooksville HQ`}
+        title={<>{p.name}, FL</>}
+        lead={local.lead}
+        facts={[
+          { k: "County", v: c.name.replace(" County", "") },
+          { k: "From HQ", v: `~${miles} mi` },
+          { k: "20-yard", v: twenty?.priceFrom ? `$${twenty.priceFrom}` : "Call" },
+          { k: "30-yard", v: thirty?.priceFrom ? `$${thirty.priceFrom}` : "Call" },
+        ]}
+      >
+        <Button href="/contact" variant="primary" withArrow>
+          Get a quote for {p.name}
+        </Button>
+        <Button href={SITE.phoneHref} variant="dark" withPhone>
+          {SITE.phone}
+        </Button>
+      </PageHero>
 
-      <Section tone="soft">
-        <LocalDossier sections={local.sections} />
+      <Section>
+        <div className="grid gap-12 lg:grid-cols-12 lg:items-start">
+          <div className="min-w-0 lg:col-span-8 [&_h2]:font-display [&_h2]:text-2xl [&_h2]:font-extrabold [&_h2]:tracking-tight [&_h2]:text-ink [&_p]:text-[17px] [&_p]:text-ink/80">
+            <LocalDossier sections={local.sections} />
+          </div>
+          <aside className="lg:col-span-4 lg:sticky lg:top-24">
+            <DispatchCard note={<>Dispatching to {p.name} from our Brooksville yard.</>} />
+          </aside>
+        </div>
       </Section>
 
       <Section tone="soft" eyebrow={`Services in ${p.name}`}>
@@ -112,7 +118,7 @@ export default async function PlaceHubPage({
             <Link
               key={s.slug}
               href={isSurvivor(s.slug, p.slug) ? `/${s.slug}/${p.slug}` : `/${s.slug}`}
-              className="group rounded-2xl border border-line bg-ink-elevated p-6 hover:-translate-y-1 hover:border-ink hover:shadow-[var(--shadow-lift)] transition-all duration-300"
+              className="group rounded-2xl border border-line bg-white p-6 shadow-[var(--shadow-card)] hover:border-ink transition-colors duration-300"
             >
               <div className="text-[10px] uppercase tracking-[0.18em] text-ink-muted font-mono">
                 {s.category}
@@ -132,12 +138,12 @@ export default async function PlaceHubPage({
         </div>
       </Section>
 
-      <Section tone="dark" eyebrow="FAQ">
+      <Section eyebrow="FAQ">
         <h2 className="h-display text-3xl md:text-4xl text-foreground">{p.name} questions</h2>
         <dl className="mt-6 divide-y divide-line border-y border-line max-w-3xl">
           {local.faqs.map((f) => (
             <div key={f.q} className="py-5">
-              <dt className="font-semibold text-foreground">{f.q}</dt>
+              <dt className="text-lg font-semibold text-ink">{f.q}</dt>
               <dd className="mt-2 text-foreground/75 leading-relaxed">{f.a}</dd>
             </div>
           ))}

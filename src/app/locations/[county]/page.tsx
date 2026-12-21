@@ -4,12 +4,14 @@ import Link from "next/link";
 import { Section } from "@/components/ui/section";
 import { Reveal } from "@/components/reveal";
 import { Button } from "@/components/ui/button";
+import { PageHero } from "@/components/page-hero";
+import { DispatchCard } from "@/components/dispatch-card";
 import { COUNTIES, getCounty, placesByCounty } from "@/lib/places";
 import { countyDossier } from "@/lib/local-facts";
 import { LocalDossier } from "@/components/local-dossier";
 import { PSEO_SERVICES } from "@/lib/services-pseo";
 import { SITE } from "@/lib/site";
-import { ArrowRight, MapPin } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 
 type Params = { county: string };
 
@@ -44,39 +46,39 @@ export default async function CountyPage({
 
   return (
     <>
-      <Section tone="paper" className="border-b border-line">
-        <Reveal>
-          <div className="max-w-3xl">
-            <Link
-              href="/locations"
-              className="inline-flex items-center gap-1.5 text-xs uppercase tracking-[0.18em] text-foreground/60 hover:text-blue"
-            >
-              ← All locations
-            </Link>
-            <div className="mt-4 inline-flex items-center gap-2 text-xs uppercase tracking-[0.18em] text-ink-muted font-mono">
-              <MapPin className="h-3.5 w-3.5" />
-              {c.state} · County seat: {c.seat}
-            </div>
-            <h1 className="mt-3 h-display text-5xl md:text-7xl text-foreground">
-              {c.name}
-            </h1>
-            <p className="mt-6 text-lg md:text-xl text-foreground/85 leading-relaxed">
-              {c.blurb}
-            </p>
-            <div className="mt-8 flex flex-wrap gap-3">
-              <Button href="/contact" variant="primary" withArrow>
-                Get a quote
-              </Button>
-              <Button href={SITE.phoneHref} variant="blue" withPhone>
-                {SITE.phone}
-              </Button>
-            </div>
-          </div>
-        </Reveal>
-      </Section>
+      <PageHero
+        crumbs={[
+          { href: "/", label: "Home" },
+          { href: "/locations", label: "Locations" },
+          { label: c.name },
+        ]}
+        eyebrow={`${c.state} · County seat: ${c.seat}`}
+        title={c.name}
+        lead={c.blurb}
+        facts={[
+          { k: "Communities", v: String(places.length) },
+          { k: "County seat", v: c.seat },
+          { k: "Dispatch", v: "Brooksville" },
+          { k: "Delivery", v: "Same-day goal" },
+        ]}
+      >
+        <Button href="/contact" variant="primary" withArrow>
+          Get a quote
+        </Button>
+        <Button href={SITE.phoneHref} variant="dark" withPhone>
+          {SITE.phone}
+        </Button>
+      </PageHero>
 
-      <Section tone="soft">
-        <LocalDossier sections={countyDossier(c)} />
+      <Section>
+        <div className="grid gap-12 lg:grid-cols-12 lg:items-start">
+          <div className="min-w-0 lg:col-span-8 [&_h2]:font-display [&_h2]:text-2xl [&_h2]:font-extrabold [&_h2]:tracking-tight [&_h2]:text-ink [&_p]:text-[17px] [&_p]:text-ink/80">
+            <LocalDossier sections={countyDossier(c)} />
+          </div>
+          <aside className="lg:col-span-4 lg:sticky lg:top-24">
+            <DispatchCard />
+          </aside>
+        </div>
       </Section>
 
       <Section tone="soft" eyebrow="Communities">
@@ -85,12 +87,12 @@ export default async function CountyPage({
             {places.length} cities & communities in {c.name}.
           </h2>
         </Reveal>
-        <div className="mt-10 grid gap-x-4 gap-y-2 grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5">
+        <div className="mt-10 grid gap-2 grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5">
           {places.map((p) => (
             <Link
               key={p.slug}
               href={`/locations/${c.slug}/${p.slug}`}
-              className="text-foreground/80 hover:text-blue transition-colors py-1.5 text-[15px]"
+              className="rounded-lg border border-line bg-white px-3 py-2 text-[15px] text-ink/85 hover:border-ink"
             >
               {p.name}
             </Link>
@@ -98,7 +100,7 @@ export default async function CountyPage({
         </div>
       </Section>
 
-      <Section tone="dark" eyebrow="Services">
+      <Section eyebrow="Services">
         <Reveal>
           <h2 className="h-display text-3xl md:text-5xl text-foreground max-w-3xl">
             Services available across {c.name}.

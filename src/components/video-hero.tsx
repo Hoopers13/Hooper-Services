@@ -47,7 +47,7 @@ export function VideoHero({
       )}
     >
       <div className="absolute inset-0 -z-20 md:hidden" aria-hidden="true">
-        <Image src={poster} alt="" fill priority sizes="100vw" className="object-cover opacity-60" />
+        <Image src={asset(poster)} alt="" fill priority sizes="100vw" className="object-cover opacity-60" />
       </div>
       <video
         className="absolute inset-0 -z-20 hidden h-full w-full object-cover opacity-60 md:block"

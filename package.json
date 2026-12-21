@@ -4,11 +4,13 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "node scripts/upload-blob.mjs src/lib/media.generated.ts images videos && next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "media": "node scripts/upload-blob.mjs src/lib/media.generated.ts images videos"
   },
   "dependencies": {
+    "@vercel/blob": "^3.0.1",
     "clsx": "^2.1.1",
     "framer-motion": "^12.40.0",
     "lucide-react": "^1.16.0",

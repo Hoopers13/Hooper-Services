@@ -21,7 +21,7 @@ export function DispatchCard({
     <div className={cn("overflow-hidden rounded-2xl border border-line bg-white shadow-[var(--shadow-lift)]", className)}>
       <div className="on-dark px-6 py-5">
         <p className="label-tick text-white/70">{heading}</p>
-        <a href={SITE.phoneHref} className="mt-2 block font-display text-3xl font-black tracking-tight text-white hover:text-brand">
+        <a href={SITE.phoneHref} className="mt-2 block font-display text-3xl font-black tracking-tight text-white hover:text-brand-300">
           {SITE.phone}
         </a>
         <p className="mt-2 flex items-center gap-2 text-sm text-white/70">
@@ -54,7 +54,7 @@ export function DispatchCard({
         </a>
         <Link
           href="/book"
-          className="inline-flex h-12 items-center justify-center gap-2 rounded-lg bg-brand text-[15px] font-semibold text-ink hover:bg-brand-300"
+          className="inline-flex h-12 items-center justify-center gap-2 rounded-lg bg-brand text-[15px] font-semibold text-white hover:bg-brand-600"
         >
           <CalendarDays className="h-4 w-4" /> Book online
         </Link>

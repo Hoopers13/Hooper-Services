@@ -53,7 +53,7 @@ const COLUMNS = [
 const toneCls = {
   ok: "bg-white border-line [--icon:var(--brand-blue)]",
   heavy: "bg-white border-line [--icon:var(--ink)]",
-  ask: "bg-brand-50 border-line-yellow [--icon:#9A6B00]",
+  ask: "bg-brand-50 border-line-yellow [--icon:var(--ink)]",
 };
 
 export function ItemsGuide() {
@@ -121,7 +121,7 @@ export function SizeHelper() {
                 <span className="mt-0.5 block text-sm font-normal text-ink-muted md:hidden">{r.why}</span>
               </th>
               <td className="px-5 py-3.5">
-                <span className="inline-flex whitespace-nowrap rounded-md bg-brand px-2.5 py-1 text-sm font-bold text-ink">{r.size}</span>
+                <span className="inline-flex whitespace-nowrap rounded-md bg-brand px-2.5 py-1 text-sm font-bold text-white">{r.size}</span>
               </td>
               <td className="hidden px-5 py-3.5 text-ink-muted md:table-cell">{r.why}</td>
             </tr>

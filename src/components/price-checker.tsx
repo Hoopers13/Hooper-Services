@@ -83,14 +83,14 @@ export function PriceChecker({ className }: { className?: string }) {
           {d.priceFrom !== null ? (
             <Link
               href="/book"
-              className="inline-flex h-12 items-center justify-center gap-2 rounded-lg bg-brand text-[15px] font-semibold text-ink hover:bg-brand-300"
+              className="inline-flex h-12 items-center justify-center gap-2 rounded-lg bg-brand text-[15px] font-semibold text-white hover:bg-brand-600"
             >
               <CalendarDays className="h-4 w-4" /> Book it
             </Link>
           ) : (
             <Link
               href="/contact"
-              className="inline-flex h-12 items-center justify-center gap-2 rounded-lg bg-brand text-[15px] font-semibold text-ink hover:bg-brand-300"
+              className="inline-flex h-12 items-center justify-center gap-2 rounded-lg bg-brand text-[15px] font-semibold text-white hover:bg-brand-600"
             >
               Get a quote
             </Link>

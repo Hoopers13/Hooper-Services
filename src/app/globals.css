@@ -8,40 +8,41 @@
    ============================================================ */
 
 :root {
-  /* Primary brand — signal yellow (Hoopers logo). Fills only, never text on white. */
-  --brand-yellow: #FFC400;
-  --brand-yellow-600: #E5AF00;
-  --brand-yellow-300: #FFD95C;
-  --brand-yellow-50: #FFF6D6;
+  /* v5 palette — grey, white & royal blue.
+     Token names keep their historical "yellow" spelling so existing markup
+     works unchanged; the values are now royal blue. */
+  --brand-yellow: #2451D6;      /* royal blue — buttons, badges, highlights (white text AA) */
+  --brand-yellow-600: #1B3FAE;  /* hover / pressed */
+  --brand-yellow-300: #A9C0FF;  /* light royal — accents on dark grey bands */
+  --brand-yellow-50: #EDF2FF;   /* tint panels */
 
-  /* Link / secondary accent — steel blue, AA on white */
-  --brand-blue: #2450D8;
-  --brand-blue-600: #1C3FB0;
-  --brand-blue-300: #9DB4F5;
+  /* Link accent — same royal family, a touch deeper for body links */
+  --brand-blue: #1F47C4;
+  --brand-blue-600: #183A9F;
+  --brand-blue-300: #A9C0FF;
 
-  /* Dark bands (top bar, hero accents, CTA, footer) */
-  --ink: #14161A;
-  --ink-2: #1D2025;
+  /* Dark bands — slate grey (top bar, CTA band, footer, dispatch card head) */
+  --ink: #2A2F36;
+  --ink-2: #353B43;
 
-  /* Light surfaces. ink-soft / ink-elevated keep their old names so legacy
-     markup becomes light cards: soft = tinted panel, elevated = white card. */
-  --ink-soft: #F6F5F1;
+  /* Light surfaces — cool greys */
+  --ink-soft: #F3F4F6;
   --ink-elevated: #FFFFFF;
-  --ink-muted: #5F646C;
+  --ink-muted: #5E6570;
 
   /* Lines (on light) */
-  --line: rgba(20, 22, 26, 0.10);
-  --line-strong: rgba(20, 22, 26, 0.18);
-  --line-blue: rgba(36, 80, 216, 0.35);
-  --line-yellow: rgba(229, 175, 0, 0.55);
+  --line: rgba(42, 47, 54, 0.11);
+  --line-strong: rgba(42, 47, 54, 0.2);
+  --line-blue: rgba(36, 81, 214, 0.35);
+  --line-yellow: rgba(36, 81, 214, 0.35);
 
-  /* Paper — alternate section background */
-  --paper: #F4F2EC;
-  --paper-line: rgba(20, 22, 26, 0.12);
+  /* Paper — alternate section background (light grey) */
+  --paper: #EEF0F3;
+  --paper-line: rgba(42, 47, 54, 0.12);
 
   /* Base */
   --background: #FFFFFF;
-  --foreground: #14161A;
+  --foreground: #1F2329;
 
   /* Motion */
   --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
@@ -102,7 +103,7 @@ body {
 
 ::selection {
   background: var(--brand-yellow);
-  color: var(--ink);
+  color: #FFFFFF;
 }
 
 :focus-visible {
@@ -152,15 +153,13 @@ body {
 
 /* H1 accent — a yellow marker stroke behind the words. Reads on light and dark. */
 .text-gradient-brand {
-  color: inherit;
-  background-image: linear-gradient(transparent 58%, var(--brand-yellow) 58%, var(--brand-yellow) 92%, transparent 92%);
-  -webkit-box-decoration-break: clone;
-  box-decoration-break: clone;
+  color: var(--brand-yellow);
 }
 
 /* Dark band helper: flips the line tokens for content placed on --ink */
 .on-dark {
   --foreground: #F5F6F8;
+  --brand-blue: #A9C0FF;
   --ink-muted: #A3A8B0;
   --line: rgba(255, 255, 255, 0.10);
   --line-strong: rgba(255, 255, 255, 0.18);

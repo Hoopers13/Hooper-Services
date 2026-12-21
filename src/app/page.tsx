@@ -86,7 +86,7 @@ export default function HomePage() {
             <div className="mt-8 flex flex-wrap gap-3">
               <Link
                 href="/book"
-                className="inline-flex h-14 items-center gap-2 rounded-lg bg-brand px-7 text-base font-semibold text-ink hover:bg-brand-300"
+                className="inline-flex h-14 items-center gap-2 rounded-lg bg-brand px-7 text-base font-semibold text-white hover:bg-brand-600"
               >
                 <CalendarDays className="h-5 w-5" /> Book a dumpster
               </Link>
@@ -250,13 +250,13 @@ export default function HomePage() {
           <div className="flex flex-wrap gap-3 lg:col-span-5 lg:justify-end">
             <Link
               href="/book"
-              className="inline-flex h-14 items-center gap-2 rounded-lg bg-brand px-7 text-base font-semibold text-ink hover:bg-brand-300"
+              className="inline-flex h-14 items-center gap-2 rounded-lg bg-brand px-7 text-base font-semibold text-white hover:bg-brand-600"
             >
               <CalendarDays className="h-5 w-5" /> Book online
             </Link>
             <a
               href={SITE.phoneHref}
-              className="inline-flex h-14 items-center gap-2 rounded-lg border border-white/25 px-7 text-base font-semibold text-white hover:border-brand hover:text-brand"
+              className="inline-flex h-14 items-center gap-2 rounded-lg border border-white/25 px-7 text-base font-semibold text-white hover:border-brand-300 hover:text-brand-300"
             >
               <Phone className="h-5 w-5" /> {SITE.phone}
             </a>

@@ -25,7 +25,7 @@ export function ServicesGrid() {
                   className="object-cover transition duration-700 group-hover:scale-105"
                 />
                 
-                <span className="absolute top-0 left-0 font-mono text-xs font-semibold text-ink bg-brand px-2.5 py-1.5">
+                <span className="absolute top-0 left-0 font-mono text-xs font-semibold text-white bg-brand px-2.5 py-1.5">
                   {String(i + 1).padStart(2, "0")}
                 </span>
               </div>
@@ -46,14 +46,14 @@ export function ServicesGrid() {
       {/* Fill tile: with 8 services the 3-col grid leaves one gap — use it as a CTA */}
       <Link
         href="/contact"
-        className="group hidden lg:flex flex-col justify-between bg-brand p-7 text-ink transition-colors hover:bg-brand-300"
+        className="group hidden lg:flex flex-col justify-between bg-brand p-7 text-white transition-colors hover:bg-brand-600"
       >
-        <span className="text-xs font-semibold uppercase tracking-[0.16em] text-ink/70">Not on the list?</span>
+        <span className="text-xs font-semibold uppercase tracking-[0.16em] text-white/75">Not on the list?</span>
         <span>
           <span className="block font-display text-3xl font-black leading-tight tracking-tight">
             Not sure what you need?
           </span>
-          <span className="mt-3 block text-sm text-ink/75">
+          <span className="mt-3 block text-sm text-white/85">
             Tell us about the job. We&apos;ll size the dumpster, scope the demo,
             or quote the load.
           </span>

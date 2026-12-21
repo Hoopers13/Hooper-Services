@@ -23,7 +23,7 @@ export function AnnouncementBar() {
           <div className="flex md:hidden whitespace-nowrap animate-marquee gap-10 w-max font-medium">
             {[...items, ...items].map(({ Icon, label }, i) => (
               <span key={i} className="inline-flex items-center gap-2">
-                <Icon className="h-3.5 w-3.5 text-brand" />
+                <Icon className="h-3.5 w-3.5 text-brand-300" />
                 {label}
               </span>
             ))}
@@ -35,7 +35,7 @@ export function AnnouncementBar() {
                 key={i}
                 className={wide ? "hidden xl:inline-flex items-center gap-2" : "inline-flex items-center gap-2"}
               >
-                <Icon className="h-3.5 w-3.5 text-brand" />
+                <Icon className="h-3.5 w-3.5 text-brand-300" />
                 {label}
               </span>
             ))}
@@ -48,11 +48,11 @@ export function AnnouncementBar() {
             href={SISTER_SITE.url}
             target="_blank"
             rel="noopener"
-            className="group hidden md:inline-flex items-center gap-1.5 whitespace-nowrap text-white/85 hover:text-brand transition-colors"
+            className="group hidden md:inline-flex items-center gap-1.5 whitespace-nowrap text-white/85 hover:text-brand-300 transition-colors"
           >
             <span className="hidden lg:inline">Looking for {SISTER_SITE.prompt}?</span>
             <span className="lg:hidden">Concrete work?</span>
-            <span className="font-semibold underline decoration-white/30 underline-offset-2 transition-colors group-hover:decoration-brand">
+            <span className="font-semibold underline decoration-white/30 underline-offset-2 transition-colors group-hover:decoration-brand-300">
               Visit {SISTER_SITE.name}
             </span>
             <ArrowUpRight className="h-3 w-3 shrink-0 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
@@ -60,7 +60,7 @@ export function AnnouncementBar() {
           <span aria-hidden="true" className="hidden md:inline h-3.5 w-px bg-white/25" />
           <a
             href={SITE.phoneHref}
-            className="inline-flex items-center gap-2 font-semibold tracking-tight text-brand hover:text-brand-300 transition-colors"
+            className="inline-flex items-center gap-2 font-semibold tracking-tight text-brand-300 hover:text-brand-300 transition-colors"
           >
             <Phone className="h-3.5 w-3.5" />
             {SITE.phone}

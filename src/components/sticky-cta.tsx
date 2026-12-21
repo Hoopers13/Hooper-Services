@@ -23,7 +23,7 @@ export function StickyCta() {
         </a>
         <Link
           href="/book"
-          className="flex-1 inline-flex items-center justify-center gap-2 h-12 rounded-lg bg-brand text-ink font-semibold text-sm"
+          className="flex-1 inline-flex items-center justify-center gap-2 h-12 rounded-lg bg-brand text-white font-semibold text-sm"
         >
           <CalendarDays className="h-4 w-4" /> Book online
         </Link>

@@ -89,7 +89,7 @@ export function Header() {
           </a>
           <Link
             href="/book"
-            className="inline-flex h-10 items-center gap-2 rounded-lg bg-brand px-4 text-sm font-semibold text-ink hover:bg-brand-300"
+            className="inline-flex h-10 items-center gap-2 rounded-lg bg-brand px-4 text-sm font-semibold text-white hover:bg-brand-600"
           >
             <CalendarDays className="h-4 w-4" /> Book online
           </Link>
@@ -154,7 +154,7 @@ export function Header() {
               <a href={SITE.phoneHref} className="inline-flex h-14 items-center justify-center gap-2 rounded-lg bg-ink text-base font-semibold text-white">
                 <Phone className="h-4 w-4" /> Call {SITE.phone}
               </a>
-              <Link href="/book" onClick={() => setOpen(false)} className="inline-flex h-14 items-center justify-center gap-2 rounded-lg bg-brand text-base font-semibold text-ink">
+              <Link href="/book" onClick={() => setOpen(false)} className="inline-flex h-14 items-center justify-center gap-2 rounded-lg bg-brand text-base font-semibold text-white">
                 <CalendarDays className="h-4 w-4" /> Book a dumpster online
               </Link>
               <a

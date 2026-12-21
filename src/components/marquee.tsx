@@ -19,7 +19,7 @@ export function ServiceAreaMarquee() {
           {items.map((c, i) => (
             <span
               key={`a-${c.slug}-${i}`}
-              className="inline-flex items-center gap-3 font-display text-3xl md:text-5xl font-black uppercase tracking-tight text-white hover:text-brand transition-colors"
+              className="inline-flex items-center gap-3 font-display text-3xl md:text-5xl font-black uppercase tracking-tight text-white hover:text-brand-300 transition-colors"
             >
               {c.name}
               <span className="h-2.5 w-2.5 rotate-45 bg-brand" />

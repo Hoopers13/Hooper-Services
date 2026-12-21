@@ -25,11 +25,11 @@ type Props = {
 };
 
 const variants: Record<Variant, string> = {
-  primary: "bg-brand text-ink hover:bg-brand-300",
+  primary: "bg-brand text-white hover:bg-brand-600",
   secondary:
-    "bg-white/[0.06] border border-line-strong text-white backdrop-blur hover:border-brand hover:text-brand",
+    "bg-white/[0.06] border border-line-strong text-white backdrop-blur hover:border-brand-300 hover:text-brand-300",
   outline:
-    "border border-line-strong text-foreground hover:border-brand hover:text-brand bg-transparent",
+    "border border-line-strong text-foreground hover:border-brand-300 hover:text-brand-300 bg-transparent",
 };
 
 /**

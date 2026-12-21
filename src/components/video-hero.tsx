@@ -141,7 +141,7 @@ export function VideoHero({
               {secondaryCta && (
                 <Link
                   href={secondaryCta.href}
-                  className="ml-1 inline-flex items-center gap-2 px-3 py-3 text-sm font-semibold text-white/80 underline decoration-white/25 underline-offset-4 hover:text-brand hover:decoration-brand"
+                  className="ml-1 inline-flex items-center gap-2 px-3 py-3 text-sm font-semibold text-white/80 underline decoration-white/25 underline-offset-4 hover:text-brand-300 hover:decoration-brand-300"
                 >
                   {secondaryCta.label} <ArrowRight className="h-4 w-4" />
                 </Link>
@@ -159,7 +159,7 @@ export function VideoHero({
             >
               {["Same-day delivery goal", "Flat-rate pricing", "Family-owned in Brooksville"].map((t) => (
                 <li key={t} className="inline-flex items-center gap-2">
-                  <Check className="h-4 w-4 text-brand" aria-hidden />
+                  <Check className="h-4 w-4 text-brand-300" aria-hidden />
                   {t}
                 </li>
               ))}
@@ -189,13 +189,13 @@ export function VideoHero({
                           <p className="text-sm font-semibold text-white">{r.size}</p>
                           <p className="text-xs text-white/55">{r.use}</p>
                         </div>
-                        <span className="font-display text-lg font-extrabold text-brand">{r.price}</span>
+                        <span className="font-display text-lg font-extrabold text-brand-300">{r.price}</span>
                       </li>
                     ))}
                   </ul>
                   <Link
                     href="/dumpsters"
-                    className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-white/80 hover:text-brand"
+                    className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-white/80 hover:text-brand-300"
                   >
                     Compare sizes <ArrowRight className="h-4 w-4" />
                   </Link>

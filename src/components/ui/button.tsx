@@ -15,7 +15,7 @@ const sizes = {
 
 const variants: Record<Variant, string> = {
   // Yellow fill + ink text: the one "do it" action per view
-  primary: "bg-brand text-ink hover:bg-brand-300 shadow-[0_1px_0_rgba(20,22,26,0.15)]",
+  primary: "bg-brand text-white hover:bg-brand-600 shadow-[0_1px_0_rgba(20,22,26,0.15)]",
   // "blue" is kept as a name for older markup; it now renders the dark ink button
   blue: "bg-ink text-white hover:bg-ink-2",
   dark: "bg-ink text-white hover:bg-ink-2",
@@ -23,7 +23,7 @@ const variants: Record<Variant, string> = {
   outline: "border border-line-strong text-foreground hover:border-ink bg-white",
   ghost: "text-foreground hover:text-blue bg-transparent",
   // For use on dark bands
-  onDark: "border border-white/25 text-white hover:border-brand hover:text-brand bg-white/5",
+  onDark: "border border-white/25 text-white hover:border-brand-300 hover:text-brand-300 bg-white/5",
 };
 
 type Props = {

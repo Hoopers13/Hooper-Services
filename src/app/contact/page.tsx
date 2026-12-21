@@ -36,7 +36,7 @@ export default async function ContactPage({
             <ul className="mt-10 space-y-5">
               <li className="flex gap-4">
                 <span className="inline-flex h-11 w-11 items-center justify-center rounded-lg bg-brand border border-line-yellow shrink-0">
-                  <Phone className="h-5 w-5 text-ink" />
+                  <Phone className="h-5 w-5 text-white" />
                 </span>
                 <div>
                   <p className="text-xs uppercase tracking-[0.18em] text-foreground/50">Call or text</p>
@@ -47,7 +47,7 @@ export default async function ContactPage({
               </li>
               <li className="flex gap-4">
                 <span className="inline-flex h-11 w-11 items-center justify-center rounded-lg bg-brand border border-line-yellow shrink-0">
-                  <Mail className="h-5 w-5 text-ink" />
+                  <Mail className="h-5 w-5 text-white" />
                 </span>
                 <div>
                   <p className="text-xs uppercase tracking-[0.18em] text-foreground/50">Email</p>
@@ -58,7 +58,7 @@ export default async function ContactPage({
               </li>
               <li className="flex gap-4">
                 <span className="inline-flex h-11 w-11 items-center justify-center rounded-lg bg-brand border border-line-yellow shrink-0">
-                  <MapPin className="h-5 w-5 text-ink" />
+                  <MapPin className="h-5 w-5 text-white" />
                 </span>
                 <div>
                   <p className="text-xs uppercase tracking-[0.18em] text-foreground/50">Yard / HQ</p>
@@ -71,7 +71,7 @@ export default async function ContactPage({
               </li>
               <li className="flex gap-4">
                 <span className="inline-flex h-11 w-11 items-center justify-center rounded-lg bg-brand border border-line-yellow shrink-0">
-                  <Clock className="h-5 w-5 text-ink" />
+                  <Clock className="h-5 w-5 text-white" />
                 </span>
                 <div>
                   <p className="text-xs uppercase tracking-[0.18em] text-foreground/50">Hours</p>

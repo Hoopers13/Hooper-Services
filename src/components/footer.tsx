@@ -13,18 +13,18 @@ export function Footer() {
       <Container className="pt-16 md:pt-20">
         <div className="flex flex-col gap-6 border-b border-line pb-12 md:flex-row md:items-end md:justify-between">
           <p className="h-display text-4xl md:text-6xl text-white max-w-2xl">
-            Heavy work, <span className="text-brand">done right.</span>
+            Heavy work, <span className="text-brand-300">done right.</span>
           </p>
           <div className="flex flex-wrap gap-3">
             <Link
               href="/book"
-              className="inline-flex h-12 items-center justify-center rounded-lg bg-brand px-6 text-[15px] font-semibold text-ink hover:bg-brand-300"
+              className="inline-flex h-12 items-center justify-center rounded-lg bg-brand px-6 text-[15px] font-semibold text-white hover:bg-brand-600"
             >
               Book a dumpster
             </Link>
             <a
               href={SITE.phoneHref}
-              className="inline-flex h-12 items-center justify-center gap-2 rounded-lg border border-line-strong px-6 text-[15px] font-semibold text-white hover:border-brand hover:text-brand"
+              className="inline-flex h-12 items-center justify-center gap-2 rounded-lg border border-line-strong px-6 text-[15px] font-semibold text-white hover:border-brand-300 hover:text-brand-300"
             >
               <Phone className="h-4 w-4" /> {SITE.phone}
             </a>
@@ -46,26 +46,26 @@ export function Footer() {
             </p>
             <ul className="mt-6 space-y-3 text-sm">
               <li className="flex gap-3">
-                <MapPin className="h-4 w-4 text-brand mt-0.5 shrink-0" />
+                <MapPin className="h-4 w-4 text-brand-300 mt-0.5 shrink-0" />
                 <a
                   href={`https://maps.google.com/?q=${encodeURIComponent(
                     `${SITE.address.street}, ${SITE.address.city}, ${SITE.address.region} ${SITE.address.postalCode}`
                   )}`}
-                  className="hover:text-brand"
+                  className="hover:text-brand-300"
                 >
                   {SITE.address.street}, {SITE.address.city}, {SITE.address.region}{" "}
                   {SITE.address.postalCode}
                 </a>
               </li>
               <li className="flex gap-3">
-                <Phone className="h-4 w-4 text-brand mt-0.5 shrink-0" />
-                <a href={SITE.phoneHref} className="hover:text-brand font-semibold">
+                <Phone className="h-4 w-4 text-brand-300 mt-0.5 shrink-0" />
+                <a href={SITE.phoneHref} className="hover:text-brand-300 font-semibold">
                   {SITE.phone}
                 </a>
               </li>
               <li className="flex gap-3">
-                <Mail className="h-4 w-4 text-brand mt-0.5 shrink-0" />
-                <a href={`mailto:${SITE.email}`} className="hover:text-brand">
+                <Mail className="h-4 w-4 text-brand-300 mt-0.5 shrink-0" />
+                <a href={`mailto:${SITE.email}`} className="hover:text-brand-300">
                   {SITE.email}
                 </a>
               </li>
@@ -79,7 +79,7 @@ export function Footer() {
                 <li key={s.slug}>
                   <Link
                     href={`/services#${s.slug}`}
-                    className="text-foreground/80 hover:text-brand"
+                    className="text-foreground/80 hover:text-brand-300"
                   >
                     {s.title}
                   </Link>
@@ -97,19 +97,19 @@ export function Footer() {
                 <li key={c.slug}>
                   <Link
                     href={`/service-areas/${c.slug}`}
-                    className="text-foreground/80 hover:text-brand"
+                    className="text-foreground/80 hover:text-brand-300"
                   >
                     {c.name}
                   </Link>
                 </li>
               ))}
               <li className="col-span-2 pt-1">
-                <Link href="/service-areas" className="text-brand hover:underline">
+                <Link href="/service-areas" className="text-brand-300 hover:underline">
                   View all 23 areas →
                 </Link>
               </li>
               <li className="col-span-2">
-                <Link href="/locations" className="text-brand hover:underline">
+                <Link href="/locations" className="text-brand-300 hover:underline">
                   Browse 100+ cities & communities A–Z →
                 </Link>
               </li>
@@ -119,22 +119,22 @@ export function Footer() {
           <div className="md:col-span-2">
             <h4 className="label-tick text-white/70">Company</h4>
             <ul className="mt-5 space-y-2 text-sm">
-              <li><Link href="/about" className="text-foreground/80 hover:text-brand">About</Link></li>
-              <li><Link href="/blog" className="text-foreground/80 hover:text-brand">Blog</Link></li>
-              <li><Link href="/contact" className="text-foreground/80 hover:text-brand">Contact</Link></li>
-              <li><Link href="/book" className="text-foreground/80 hover:text-brand">Book a Dumpster</Link></li>
+              <li><Link href="/about" className="text-foreground/80 hover:text-brand-300">About</Link></li>
+              <li><Link href="/blog" className="text-foreground/80 hover:text-brand-300">Blog</Link></li>
+              <li><Link href="/contact" className="text-foreground/80 hover:text-brand-300">Contact</Link></li>
+              <li><Link href="/book" className="text-foreground/80 hover:text-brand-300">Book a Dumpster</Link></li>
               <li className="pt-3">
-                <Link href="/sitemap.xml" className="text-foreground/60 hover:text-brand">
+                <Link href="/sitemap.xml" className="text-foreground/60 hover:text-brand-300">
                   Sitemap
                 </Link>
               </li>
               <li>
-                <Link href="/robots.txt" className="text-foreground/60 hover:text-brand">
+                <Link href="/robots.txt" className="text-foreground/60 hover:text-brand-300">
                   Robots
                 </Link>
               </li>
               <li>
-                <Link href="/llms.txt" className="text-foreground/60 hover:text-brand">
+                <Link href="/llms.txt" className="text-foreground/60 hover:text-brand-300">
                   llms.txt
                 </Link>
               </li>
@@ -153,7 +153,7 @@ export function Footer() {
                 href="https://lessermedia.com"
                 target="_blank"
                 rel="noopener"
-                className="font-semibold text-foreground/80 hover:text-brand"
+                className="font-semibold text-foreground/80 hover:text-brand-300"
               >
                 Lesser Media
               </a>

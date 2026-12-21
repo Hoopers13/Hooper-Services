@@ -15,7 +15,7 @@ export function ProcessSteps() {
                 <span className="font-display text-6xl font-black leading-none text-ink/15 transition-colors group-hover:text-ink">
                   {p.step}
                 </span>
-                <span className="inline-flex h-11 w-11 items-center justify-center rounded-lg bg-brand text-ink">
+                <span className="inline-flex h-11 w-11 items-center justify-center rounded-lg bg-brand text-white">
                   <Icon className="h-5 w-5" aria-hidden />
                 </span>
               </div>

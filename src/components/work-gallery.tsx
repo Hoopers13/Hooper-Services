@@ -65,7 +65,7 @@ export function WorkGallery() {
             />
             <div className="absolute inset-0 bg-gradient-to-t from-ink/85 via-ink/10 to-transparent" />
             <figcaption className="absolute bottom-0 left-0 right-0 p-5">
-              <span className="inline-block bg-brand px-2 py-1 text-[11px] font-semibold uppercase tracking-[0.14em] text-ink">
+              <span className="inline-block bg-brand px-2 py-1 text-[11px] font-semibold uppercase tracking-[0.14em] text-white">
                 {s.tag}
               </span>
               <span className="mt-2 block text-sm font-medium text-white/90">{s.caption}</span>

@@ -34,7 +34,7 @@ export function DumpstersGrid() {
               )}
             >
               {popular && (
-                <div className="bg-ink px-5 py-2 text-center text-xs font-semibold uppercase tracking-[0.14em] text-brand">
+                <div className="bg-ink px-5 py-2 text-center text-xs font-semibold uppercase tracking-[0.14em] text-brand-300">
                   Most requested
                 </div>
               )}
@@ -93,7 +93,7 @@ export function DumpstersGrid() {
                   {d.priceFrom !== null ? (
                     <Link
                       href="/book"
-                      className="inline-flex h-12 items-center justify-center rounded-lg bg-brand text-[15px] font-semibold text-ink hover:bg-brand-300"
+                      className="inline-flex h-12 items-center justify-center rounded-lg bg-brand text-[15px] font-semibold text-white hover:bg-brand-600"
                     >
                       {d.slug === "20-yard-hd" ? "Book the concrete can" : `Book the ${d.size}-yard`}
                     </Link>

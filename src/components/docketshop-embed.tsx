@@ -6,7 +6,7 @@ export function DocketShopEmbed() {
     <div>
       <p className="mb-4 text-sm text-foreground/75">
         Having trouble with the booking tool?{" "}
-        <a href={EMBED_SRC} target="_blank" rel="noopener noreferrer" className="text-brand underline underline-offset-4">
+        <a href={EMBED_SRC} target="_blank" rel="noopener noreferrer" className="text-blue underline underline-offset-4">
           Open booking in a new tab
         </a>.
       </p>

@@ -48,9 +48,9 @@ export function QuoteForm({
       <motion.div
         initial={{ opacity: 0, y: 8 }}
         animate={{ opacity: 1, y: 0 }}
-        className="rounded-2xl border border-line-strong bg-ink-soft p-8 md:p-10 text-center"
+        className="rounded-2xl border border-line-strong bg-white p-8 md:p-10 text-center shadow-[var(--shadow-card)]"
       >
-        <CheckCircle2 className="mx-auto h-10 w-10 text-brand" />
+        <CheckCircle2 className="mx-auto h-10 w-10 text-blue" />
         <h3 className="mt-4 text-2xl font-semibold text-foreground">
           Got it — we&apos;re on it.
         </h3>
@@ -65,7 +65,7 @@ export function QuoteForm({
   return (
     <form
       onSubmit={onSubmit}
-      className="rounded-2xl border border-line bg-ink-soft p-6 md:p-8 space-y-5"
+      className="rounded-2xl border border-line bg-white p-6 md:p-8 space-y-5 shadow-[var(--shadow-lift)]"
     >
       {/* Honeypot */}
       <input
@@ -128,7 +128,7 @@ export function QuoteForm({
           name="message"
           rows={4}
           placeholder="Address, drop date, debris type, anything we should know…"
-          className="w-full rounded-xl border border-line-strong bg-background/60 px-4 py-3 text-foreground placeholder:text-foreground/40 focus:border-brand focus:outline-none"
+          className="w-full rounded-lg border border-line-strong bg-white px-4 py-3 text-foreground placeholder:text-ink-muted focus:border-blue focus:outline-none"
         />
       </div>
 
@@ -169,14 +169,14 @@ function Field({
   return (
     <div>
       <label htmlFor={name} className="block text-xs uppercase tracking-[0.18em] text-foreground/60 mb-2">
-        {label} {required && <span className="text-brand">*</span>}
+        {label} {required && <span className="text-red-600">*</span>}
       </label>
       <input
         id={name}
         name={name}
         type={type}
         required={required}
-        className="w-full rounded-xl border border-line-strong bg-background/60 px-4 py-3 text-foreground placeholder:text-foreground/40 focus:border-brand focus:outline-none"
+        className="w-full rounded-lg border border-line-strong bg-white px-4 py-3 text-foreground placeholder:text-ink-muted focus:border-blue focus:outline-none"
       />
     </div>
   );
@@ -198,14 +198,14 @@ function Select({
   return (
     <div>
       <label htmlFor={name} className="block text-xs uppercase tracking-[0.18em] text-foreground/60 mb-2">
-        {label} {required && <span className="text-brand">*</span>}
+        {label} {required && <span className="text-red-600">*</span>}
       </label>
       <select
         id={name}
         name={name}
         defaultValue={defaultValue ?? ""}
         required={required}
-        className="w-full rounded-xl border border-line-strong bg-background/60 px-4 py-3 text-foreground focus:border-brand focus:outline-none"
+        className="w-full rounded-lg border border-line-strong bg-white px-4 py-3 text-foreground focus:border-blue focus:outline-none"
       >
         {options.map((o) => (
           <option key={o.value} value={o.value}>

@@ -42,10 +42,12 @@ export const SISTER_SITE = {
 } as const;
 
 // Header nav only. Blog is intentionally omitted here and lives in the footer.
+// v4: task-first labels, modeled on how the leading roll-off sites organize
+// their menus (sizes & pricing first, then what goes in, services, areas).
 export const NAV = [
-  { href: "/", label: "Home" },
+  { href: "/dumpsters", label: "Sizes & Pricing" },
+  { href: "/dumpsters#what-goes-in", label: "What Goes In" },
   { href: "/services", label: "Services" },
-  { href: "/dumpsters", label: "Dumpsters" },
   { href: "/service-areas", label: "Service Areas" },
   { href: "/about", label: "About" },
   { href: "/contact", label: "Contact" },

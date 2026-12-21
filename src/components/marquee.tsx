@@ -7,12 +7,12 @@ export function ServiceAreaMarquee() {
   // Reverse direction marquee underneath for kinetic balance
   return (
     <div
-      className="relative overflow-hidden border-y border-line bg-ink-soft"
+      className="on-dark relative overflow-hidden bg-ink"
       aria-label="Service areas"
     >
       {/* gradient mask edges */}
-      <div className="pointer-events-none absolute inset-y-0 left-0 w-24 z-10 bg-gradient-to-r from-ink-soft to-transparent" />
-      <div className="pointer-events-none absolute inset-y-0 right-0 w-24 z-10 bg-gradient-to-l from-ink-soft to-transparent" />
+      <div className="pointer-events-none absolute inset-y-0 left-0 w-24 z-10 bg-gradient-to-r from-ink to-transparent" />
+      <div className="pointer-events-none absolute inset-y-0 right-0 w-24 z-10 bg-gradient-to-l from-ink to-transparent" />
 
       <div className="py-5 group">
         <div className="flex w-max gap-12 animate-marquee pauseable whitespace-nowrap will-change-transform">

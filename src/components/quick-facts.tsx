@@ -22,7 +22,7 @@ export function QuickFacts({ place, serviceLabel }: QuickFactsProps) {
     <section
       aria-labelledby="quick-facts-heading"
       data-speakable
-      className="speakable my-12 rounded-xl border border-line border-l-4 border-l-brand bg-ink-elevated p-6 md:p-8 text-foreground"
+      className="speakable my-12 rounded-xl border border-line border-l-4 border-l-brand bg-white p-6 md:p-8 text-foreground shadow-[var(--shadow-card)]"
     >
       <h2
         id="quick-facts-heading"
@@ -36,14 +36,14 @@ export function QuickFacts({ place, serviceLabel }: QuickFactsProps) {
 
         <dt className="font-medium uppercase tracking-[0.12em] text-[11px] text-foreground/55">Phone</dt>
         <dd className="text-foreground/90">
-          <a href={SITE.phoneHref} className="text-brand hover:underline">
+          <a href={SITE.phoneHref} className="font-semibold text-blue hover:underline">
             {SITE.phone}
           </a>
         </dd>
 
         <dt className="font-medium uppercase tracking-[0.12em] text-[11px] text-foreground/55">Email</dt>
         <dd className="text-foreground/90">
-          <a href={`mailto:${SITE.email}`} className="text-brand hover:underline break-all">
+          <a href={`mailto:${SITE.email}`} className="text-blue hover:underline break-all">
             {SITE.email}
           </a>
         </dd>

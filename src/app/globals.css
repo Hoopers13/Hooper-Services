@@ -1,42 +1,47 @@
 @import "tailwindcss";
 
 /* ============================================================
-   Hoopers Construction Services — design tokens v3 ("Done right")
-   Industrial editorial: warm charcoal canvas, signal-yellow as the
-   single hot accent, steel blue as a quiet secondary. Crisp edges,
-   no neon glows, light "paper" bands for rhythm.
+   Hoopers Construction Services — design tokens v4 ("Clear")
+   Light, high-contrast, built for scanning prices and sizes.
+   White + warm paper surfaces, charcoal ink for text and dark bands,
+   signal yellow for actions, steel blue for text links.
    ============================================================ */
 
 :root {
-  /* Primary brand — signal yellow (Hoopers logo) */
+  /* Primary brand — signal yellow (Hoopers logo). Fills only, never text on white. */
   --brand-yellow: #FFC400;
   --brand-yellow-600: #E5AF00;
   --brand-yellow-300: #FFD95C;
+  --brand-yellow-50: #FFF6D6;
 
-  /* Secondary — steel blue, used sparingly */
-  --brand-blue: #2F5BEA;
-  --brand-blue-600: #2449C4;
-  --brand-blue-300: #8FA8F5;
+  /* Link / secondary accent — steel blue, AA on white */
+  --brand-blue: #2450D8;
+  --brand-blue-600: #1C3FB0;
+  --brand-blue-300: #9DB4F5;
 
-  /* Ink palette — warm charcoal, reads like asphalt not neon */
-  --ink: #0F1012;
-  --ink-soft: #17191C;
-  --ink-elevated: #1F2226;
-  --ink-muted: #8C9096;
+  /* Dark bands (top bar, hero accents, CTA, footer) */
+  --ink: #14161A;
+  --ink-2: #1D2025;
 
-  /* Lines */
-  --line: rgba(255, 255, 255, 0.08);
-  --line-strong: rgba(255, 255, 255, 0.16);
-  --line-blue: rgba(47, 91, 234, 0.4);
-  --line-yellow: rgba(255, 196, 0, 0.45);
+  /* Light surfaces. ink-soft / ink-elevated keep their old names so legacy
+     markup becomes light cards: soft = tinted panel, elevated = white card. */
+  --ink-soft: #F6F5F1;
+  --ink-elevated: #FFFFFF;
+  --ink-muted: #5F646C;
 
-  /* Paper / light surfaces */
+  /* Lines (on light) */
+  --line: rgba(20, 22, 26, 0.10);
+  --line-strong: rgba(20, 22, 26, 0.18);
+  --line-blue: rgba(36, 80, 216, 0.35);
+  --line-yellow: rgba(229, 175, 0, 0.55);
+
+  /* Paper — alternate section background */
   --paper: #F4F2EC;
-  --paper-line: rgba(15, 16, 18, 0.12);
+  --paper-line: rgba(20, 22, 26, 0.12);
 
-  /* Surfaces */
-  --background: var(--ink);
-  --foreground: #F5F6FA;
+  /* Base */
+  --background: #FFFFFF;
+  --foreground: #14161A;
 
   /* Motion */
   --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
@@ -49,10 +54,12 @@
   --color-brand: var(--brand-yellow);
   --color-brand-600: var(--brand-yellow-600);
   --color-brand-300: var(--brand-yellow-300);
+  --color-brand-50: var(--brand-yellow-50);
   --color-blue: var(--brand-blue);
   --color-blue-600: var(--brand-blue-600);
   --color-blue-300: var(--brand-blue-300);
   --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
   --color-ink-soft: var(--ink-soft);
   --color-ink-elevated: var(--ink-elevated);
   --color-ink-muted: var(--ink-muted);
@@ -75,9 +82,10 @@
   --radius-xl: 12px;
   --radius-3xl: 18px;
 
-  --shadow-glow-yellow: 0 10px 30px -14px rgba(255, 196, 0, 0.45);
-  --shadow-glow-blue: 0 10px 30px -14px rgba(47, 91, 234, 0.45);
-  --shadow-lift: 0 24px 60px -28px rgba(0, 0, 0, 0.75);
+  --shadow-glow-yellow: 0 10px 30px -14px rgba(229, 175, 0, 0.5);
+  --shadow-glow-blue: 0 10px 30px -14px rgba(36, 80, 216, 0.4);
+  --shadow-lift: 0 20px 50px -24px rgba(20, 22, 26, 0.28);
+  --shadow-card: 0 1px 2px rgba(20, 22, 26, 0.06), 0 8px 24px -16px rgba(20, 22, 26, 0.18);
 }
 
 html,
@@ -98,7 +106,7 @@ body {
 }
 
 :focus-visible {
-  outline: 2px solid var(--brand-yellow);
+  outline: 2px solid var(--brand-blue);
   outline-offset: 3px;
   border-radius: 4px;
 }
@@ -126,10 +134,10 @@ body {
 
 /* Blueprint grid — quiet structural texture behind hero + dark bands */
 .mesh-bg {
-  background-color: var(--ink);
+  background-color: var(--paper);
   background-image:
-    linear-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+    linear-gradient(rgba(20, 22, 26, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(20, 22, 26, 0.045) 1px, transparent 1px);
   background-size: 64px 64px;
   background-position: -1px -1px;
 }
@@ -137,15 +145,32 @@ body {
 .mesh-bg-soft {
   background-color: var(--ink-soft);
   background-image:
-    linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+    linear-gradient(rgba(20, 22, 26, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(20, 22, 26, 0.04) 1px, transparent 1px);
   background-size: 64px 64px;
 }
 
-/* H1 accent — solid signal yellow (the old animated rainbow is retired) */
+/* H1 accent — a yellow marker stroke behind the words. Reads on light and dark. */
 .text-gradient-brand {
-  color: var(--brand-yellow);
+  color: inherit;
+  background-image: linear-gradient(transparent 58%, var(--brand-yellow) 58%, var(--brand-yellow) 92%, transparent 92%);
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
 }
+
+/* Dark band helper: flips the line tokens for content placed on --ink */
+.on-dark {
+  --foreground: #F5F6F8;
+  --ink-muted: #A3A8B0;
+  --line: rgba(255, 255, 255, 0.10);
+  --line-strong: rgba(255, 255, 255, 0.18);
+  background-color: var(--ink);
+  color: var(--foreground);
+}
+
+/* Readable long-form copy on city/service pages */
+.prose-clear p { margin-top: 1.1rem; line-height: 1.75; color: rgba(20, 22, 26, 0.82); }
+.prose-clear p:first-child { margin-top: 0; }
 
 .h-display {
   font-family: var(--font-display);

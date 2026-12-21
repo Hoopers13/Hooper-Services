@@ -16,7 +16,7 @@ const items = [
  */
 export function AnnouncementBar() {
   return (
-    <div className="relative z-[60] bg-ink-elevated text-white/85 border-b border-line text-[12px] md:text-[13px]">
+    <div className="relative z-[60] bg-ink text-white/85 text-[12px] md:text-[13px]">
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-5 md:px-8 h-9">
         <div className="flex-1 min-w-0 overflow-hidden">
           {/* mobile: marquee single line */}

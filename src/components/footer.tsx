@@ -8,7 +8,7 @@ import { MapPin, Phone, Mail } from "lucide-react";
 
 export function Footer() {
   return (
-    <footer className="bg-ink text-foreground">
+    <footer className="on-dark bg-ink text-foreground">
       <div className="h-2 hazard" aria-hidden />
       <Container className="pt-16 md:pt-20">
         <div className="flex flex-col gap-6 border-b border-line pb-12 md:flex-row md:items-end md:justify-between">

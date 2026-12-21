@@ -95,7 +95,7 @@ export function DumpstersGrid() {
                       href="/book"
                       className="inline-flex h-12 items-center justify-center rounded-lg bg-brand text-[15px] font-semibold text-ink hover:bg-brand-300"
                     >
-                      Book the {d.size}-yard
+                      {d.slug === "20-yard-hd" ? "Book the concrete can" : `Book the ${d.size}-yard`}
                     </Link>
                   ) : (
                     <a

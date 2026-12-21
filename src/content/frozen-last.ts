@@ -5,7 +5,7 @@ export const FROZEN_LAST: Record<string, FrozenSection[]> = {
     {
       heading: "After the 20-yard is set",
       paragraphs: [
-        "Load it below the rim, keep prohibited items out, and call for the pull inside the 14 days if you can. The office number does not change when the can is already in the driveway. Extra days are $10. The scale at the facility, not the look of the pile, decides the tons.",
+        "Load it below the rim, keep prohibited items out, and call for the pull inside the 14 days if you can. The office number does not change when the can is already in the driveway. Extra days are $15. The scale at the facility, not the look of the pile, decides the tons.",
       ],
     },
   ],

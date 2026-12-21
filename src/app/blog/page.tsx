@@ -16,7 +16,7 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: "How much is a roll-off dumpster from Hoopers?",
-    a: "The published flat rates are $512 for a 20-yard with 2 tons included and $617 for a 30-yard with 3 tons included. The heavy-duty concrete can is quoted by the load. Extra days are $10. Extra weight is $75 per ton.",
+    a: "The published flat rates are $512 for a 20-yard with 2 tons included and $617 for a 30-yard with 3 tons included. The heavy-duty concrete can is quoted by the load. Extra days are $15. Extra weight is $75 per ton.",
   },
   {
     q: "How long can the dumpster stay?",

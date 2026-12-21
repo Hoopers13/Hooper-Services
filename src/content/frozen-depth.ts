@@ -68,7 +68,7 @@ export const FROZEN_DEPTH: Record<string, FrozenSection[]> = {
       paragraphs: [
         "3 tons is included in the $617. A cleanout of furniture and household trash is usually volume-limited, not weight-limited. A 30-yard of roofing tile, dirt, or block is weight-limited and will owe $75 for every ton past 3. Tell dispatch if the load is dense. The heavy-duty can exists so a dense load is quoted before it is on the scale.",
         "On a construction site the 30-yard is a swap can. When it is full, the same driver pulls it and sets another. Each can has its own 14 days and its own 3 tons. Do not treat a swap as a free extension of the first ticket. If the site will need three cans across a month, say that when the account is opened so the board has the empties.",
-        "Extra days are $10, the same as the 20-yard. A 30-yard that sits a month is 16 extra days, $240, on top of the $617. That is still cheaper than a second rental if the can is only half full and the job is slow. If it is full on day 6, swap it. Paying days on a full can does not create more room.",
+        "Extra days are $15, the same as the 20-yard. A 30-yard that sits a month is 16 extra days, $240, on top of the $617. That is still cheaper than a second rental if the can is only half full and the job is slow. If it is full on day 6, swap it. Paying days on a full can does not create more room.",
       ],
     },
     {

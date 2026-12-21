@@ -22,7 +22,7 @@ export type FrozenServicePage = {
 const UPDATED = CONTENT_VERSION_DATE;
 
 const RATES =
-  "The published card at the Brooksville yard is $512 for a 20-yard roll-off with 2 tons included, and $617 for a 30-yard roll-off with 3 tons included. Both include 14 days. A day past that window is $10. A ton past the allowance is $75. The heavy-duty concrete can is the same 20-yard box, quoted by the load because concrete hits the tonnage limit before it fills the rim. Contractor and repeat-account pricing is quoted separately.";
+  "The published card at the Brooksville yard is $512 for a 20-yard roll-off with 2 tons included, and $617 for a 30-yard roll-off with 3 tons included. Both include 14 days. A day past that window is $15. A ton past the allowance is $75. The heavy-duty concrete can is the same 20-yard box, quoted by the load because concrete hits the tonnage limit before it fills the rim. Contractor and repeat-account pricing is quoted separately.";
 
 const YARD =
   "Every truck leaves 16297 Cortez Blvd, Brooksville, FL 34601. The dispatch number is (352) 238-3147. There is no second office in Spring Hill, Tampa, or anywhere else on the list. Same- or next-business-day is the scheduling goal once the street address is known. It is not a promise that ignores drive time or a full board.";
@@ -63,7 +63,7 @@ export const FROZEN_SERVICES: FrozenServicePage[] = [
         heading: "How the drop works",
         paragraphs: [
           "Call or send the quote form with the street address, the kind of debris, and the day you want the can. Dispatch looks at the drive from Cortez Boulevard and the trucks already on the board, then gives you a window. The driver needs a place to set the box that is clear overhead and firm under the wheels. Tell us if the driveway is new concrete, pavers, or a tight side yard.",
-          "You load it. We do not climb in the can on a standard rental. Keep the debris below the rim so the tarp and the road are legal. When you are done, call for the pickup. If the job is still going on day 14, say so before the window ends. The extra-day rate is $10, which is cheaper than a surprise if you wait until the truck is already routed.",
+          "You load it. We do not climb in the can on a standard rental. Keep the debris below the rim so the tarp and the road are legal. When you are done, call for the pickup. If the job is still going on day 14, say so before the window ends. The extra-day rate is $15, which is cheaper than a surprise if you wait until the truck is already routed.",
           "A swap is a pickup plus a fresh can on the same visit. Active construction sites use swaps so the crew does not stop. Homeowners usually need one drop and one pickup. If you are a builder with more than one address, ask for an account. One office, one phone number, the same trucks.",
         ],
       },
@@ -84,7 +84,7 @@ export const FROZEN_SERVICES: FrozenServicePage[] = [
     faqs: [
       {
         q: "How much is a dumpster rental from Hoopers?",
-        a: "The published rates are $512 for a 20-yard with 2 tons and $617 for a 30-yard with 3 tons. Both include 14 days. Extra days are $10. Extra tons are $75 each.",
+        a: "The published rates are $512 for a 20-yard with 2 tons and $617 for a 30-yard with 3 tons. Both include 14 days. Extra days are $15. Extra tons are $75 each.",
       },
       {
         q: "How long can the dumpster stay?",
@@ -139,7 +139,7 @@ export const FROZEN_SERVICES: FrozenServicePage[] = [
     faqs: [
       {
         q: "How much is a 20 yard dumpster?",
-        a: "$512 flat from Hoopers, with 2 tons and 14 days. Extra days are $10. Extra weight is $75 per ton.",
+        a: "$512 flat from Hoopers, with 2 tons and 14 days. Extra days are $15. Extra weight is $75 per ton.",
       },
       {
         q: "How big is a 20-yard dumpster?",
@@ -185,7 +185,7 @@ export const FROZEN_SERVICES: FrozenServicePage[] = [
     faqs: [
       {
         q: "How much is a 30 yard dumpster?",
-        a: "$617 flat from Hoopers, with 3 tons and 14 days. Extra days are $10. Extra weight is $75 per ton.",
+        a: "$617 flat from Hoopers, with 3 tons and 14 days. Extra days are $15. Extra weight is $75 per ton.",
       },
       {
         q: "How big is a 30-yard dumpster?",

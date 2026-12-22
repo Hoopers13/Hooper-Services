@@ -99,18 +99,18 @@ export default function HomePage() {
             </div>
           </div>
 
-          <div className="relative lg:col-span-6">
-            <div className="relative aspect-[4/3] overflow-hidden rounded-2xl border border-line bg-ink-soft shadow-[var(--shadow-lift)]">
+          <div className="flex flex-col gap-5 lg:col-span-6">
+            <PriceChecker className="w-full" />
+            <div className="relative aspect-[16/9] overflow-hidden rounded-2xl border border-line bg-ink-soft shadow-[var(--shadow-lift)]">
               <Image
                 src={asset("/images/hero-white-truck.jpg")}
                 alt="Hoopers new white roll-off truck setting a dumpster"
                 fill
                 priority
                 sizes="(min-width:1024px) 50vw, 100vw"
-                className="object-cover object-[60%_50%]"
+                className="object-cover object-[60%_55%]"
               />
             </div>
-            <PriceChecker className="relative -mt-24 mx-3 sm:mx-8 lg:-mt-28 lg:-ml-10 lg:mr-0 lg:w-[340px]" />
           </div>
         </Container>
       </section>

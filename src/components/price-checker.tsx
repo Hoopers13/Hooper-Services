@@ -1,10 +1,8 @@
 "use client";
 
 import { useState } from "react";
-import Link from "next/link";
-import { CalendarDays, Phone, Check } from "lucide-react";
+import { Check } from "lucide-react";
 import { DUMPSTERS, PRICING_TERMS } from "@/lib/dumpsters";
-import { SITE } from "@/lib/site";
 import { cn } from "@/lib/utils";
 
 const LABEL: Record<string, string> = {
@@ -79,29 +77,6 @@ export function PriceChecker({ className }: { className?: string }) {
           Best for: {d.bestFor.slice(0, 3).join(" · ")}. Extra days ${PRICING_TERMS.overagePerDay}
           {d.tonsIncluded !== null ? `, extra tons $${PRICING_TERMS.overagePerTon}` : ""}. Plus {PRICING_TERMS.gasSurchargePct}% gas surcharge.
         </p>
-        <div className="mt-5 grid grid-cols-2 gap-2">
-          {d.priceFrom !== null ? (
-            <Link
-              href="/book"
-              className="inline-flex h-12 items-center justify-center gap-2 rounded-lg bg-brand text-[15px] font-semibold text-white hover:bg-brand-600"
-            >
-              <CalendarDays className="h-4 w-4" /> Book it
-            </Link>
-          ) : (
-            <Link
-              href="/contact"
-              className="inline-flex h-12 items-center justify-center gap-2 rounded-lg bg-brand text-[15px] font-semibold text-white hover:bg-brand-600"
-            >
-              Get a quote
-            </Link>
-          )}
-          <a
-            href={SITE.phoneHref}
-            className="inline-flex h-12 items-center justify-center gap-2 rounded-lg bg-ink text-[15px] font-semibold text-white hover:bg-ink-2"
-          >
-            <Phone className="h-4 w-4" /> Call
-          </a>
-        </div>
       </div>
     </div>
   );

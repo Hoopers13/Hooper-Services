@@ -5,7 +5,7 @@ import { SITE } from "@/lib/site";
  * "What goes in" guide. Every line is drawn from rules the site already
  * publishes (frozen service copy + dumpster data) — not a generic list:
  *  - C&D cans take mixed construction + household debris
- *  - concrete, block, brick and dirt go in the heavy-duty can
+ *  - concrete and block go in the heavy-duty can
  *  - prohibited list + mattress/appliance surcharge note (dumpsters FAQ)
  *  - load stays below the rim so the tarp and road are legal
  */
@@ -29,8 +29,7 @@ const COLUMNS = [
     title: "Heavy stuff — order the concrete (HD) can",
     items: [
       "Concrete slabs & chunks",
-      "Block & brick",
-      "Dirt",
+      "Block",
       "Foundation & footing waste",
     ],
     note: "The concrete can has no dump fee and no weight limit. In a standard can, these hit the weight allowance long before the box looks full.",
@@ -100,7 +99,7 @@ export function SizeHelper() {
     { project: "Mid-size roof tear-off", size: "20-yard", why: "Shingles are heavy — 2 tons included" },
     { project: "New construction, additions", size: "30-yard", why: "About 9–10 pickup loads, higher walls for bulky items" },
     { project: "Whole-home demo debris, estate cleanout", size: "30-yard", why: "3 tons included, 22 ft box" },
-    { project: "Concrete, block, brick or dirt", size: "20-yard HD", why: "$600 flat — no dump fee, no weight limit" },
+    { project: "Concrete or block", size: "20-yard HD", why: "$600 flat — no dump fee, no weight limit" },
   ];
   return (
     <div className="overflow-hidden rounded-2xl border border-line bg-white shadow-[var(--shadow-card)]">

@@ -70,7 +70,7 @@ export const FROZEN_SERVICES: FrozenServicePage[] = [
       {
         heading: "Which can to ask for",
         paragraphs: [
-          "Count the debris in pickup loads before you call. Around six loads of mixed remodel trash is the 20-yard. Roofing plus household junk, or a full house cleanout, is the 30-yard. A pile that is mostly concrete, block, or brick is the heavy-duty 20-yard even when the pile looks small. Dense material reaches 2 tons while the box still looks half empty.",
+          "Count the debris in pickup loads before you call. Around six loads of mixed remodel trash is the 20-yard. Roofing plus household junk, or a full house cleanout, is the 30-yard. A pile that is mostly concrete or block is the heavy-duty 20-yard even when the pile looks small. Dense material reaches 2 tons while the box still looks half empty.",
           "Do not order a 10-yard from this yard. We do not publish a 10-yard can. The sizes on the card are 20, 30, and the heavy-duty concrete 20. If a smaller pile is all you have, the 20-yard is still the can we drop, at the $512 rate, and you simply will not fill it.",
         ],
       },
@@ -124,7 +124,7 @@ export const FROZEN_SERVICES: FrozenServicePage[] = [
         paragraphs: [
           "About six to seven pickup-truck loads. That is a kitchen and bath remodel, a deck tear-off, a single-layer roof on a modest house, or a garage cleanout with some furniture. The walls are low enough that a homeowner can throw debris over the side without a ladder. It is the can we drop most often because it fits a residential driveway and still takes a real remodel.",
           RATES,
-          "If the debris is concrete, block, or brick, do not use this standard 20-yard. Ask for the heavy-duty concrete can. It is the same outer size, but it is rated for dense loads, and it is $600 flat instead of the $512 mixed-debris rate, with no dump fee and no weight limit. A standard can full of concrete will exceed 2 tons long before it looks full, and the $75-per-ton overage will cost more than booking the right box.",
+          "If the debris is concrete or block, do not use this standard 20-yard. Ask for the heavy-duty concrete can. It is the same outer size, but it is rated for dense loads, and it is $600 flat instead of the $512 mixed-debris rate, with no dump fee and no weight limit. A standard can full of concrete will exceed 2 tons long before it looks full, and the $75-per-ton overage will cost more than booking the right box.",
         ],
       },
       {

@@ -89,7 +89,6 @@ export const DUMPSTERS: Dumpster[] = [
     commercialDays: 30,
     bestFor: [
       "Concrete slabs & block",
-      "Brick and masonry",
       "Heavy demolition debris",
       "Foundation & footing waste",
     ],

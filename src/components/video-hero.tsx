@@ -32,7 +32,7 @@ const EASE = [0.16, 1, 0.3, 1] as const;
 const USE: Record<string, string> = {
   "20-yard": "Cleanouts · remodels · roofs",
   "30-yard": "New builds · big demo",
-  "20-yard-hd": "Concrete · dirt · block",
+  "20-yard-hd": "Concrete · block",
 };
 const RATES = DUMPSTERS.map((d) => ({
   size: d.slug === "20-yard-hd" ? "20-yard HD" : `${d.size}-yard`,

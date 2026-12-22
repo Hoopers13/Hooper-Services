@@ -85,7 +85,7 @@ export const FROZEN_DEPTH: Record<string, FrozenSection[]> = {
       paragraphs: [
         "A homeowner can is one drop and one pickup. A construction dumpster is a place in the schedule. The superintendent needs to know which gate, which side of the slab, and who signs the ticket. The debris changes by phase: packaging and forms early, drywall in the middle, flooring and punch-list trash at the end. One can size rarely fits every phase, which is why swaps exist.",
         "The published cans are still the 20-yard at $512 with 2 tons and the 30-yard at $617 with 3 tons, 14 days residential or 30 days on commercial terms, then $15 a day and $75 a ton. A builder running several addresses can be quoted an account rate. That rate is not printed because it depends on volume. Call (352) 238-3147 and say how many sites are live.",
-        "Concrete, block, and dirt do not belong in the mixed construction can. They burn the tonnage allowance while the box still looks empty, and the overage erases the point of a flat rate. The heavy-duty concrete can is $600, with no dump fee and no weight limit. Roofing, lumber, drywall, and packaging are what the $512 and $617 cans are for.",
+        "Concrete and block do not belong in the mixed construction can. They burn the tonnage allowance while the box still looks empty, and the overage erases the point of a flat rate. The heavy-duty concrete can is $600, with no dump fee and no weight limit. Roofing, lumber, drywall, and packaging are what the $512 and $617 cans are for.",
       ],
     },
     {

@@ -24,7 +24,7 @@ const faqs = [
   },
   {
     q: "Which size should I order?",
-    a: "The 20-yard is the usual remodel and mid-size cleanout. The 30-yard is for new construction, whole-home debris, and estate cleanouts. Dense concrete, brick, and foundation waste go in the heavy-duty 20-yard, not a standard can.",
+    a: "The 20-yard is the usual remodel and mid-size cleanout. The 30-yard is for new construction, whole-home debris, and estate cleanouts. Dense concrete, block, and foundation waste go in the heavy-duty 20-yard, not a standard can.",
   },
 ];
 

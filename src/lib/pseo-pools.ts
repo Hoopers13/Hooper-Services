@@ -861,7 +861,7 @@ export const USE_CASES_CATEGORY: Record<ServiceCategory, string[]> = {
     "Deck, fence, and shed tear-downs",
     "New-construction and addition debris on {place} builds",
     "Flooring, drywall, and interior renovation waste",
-    "Concrete, brick, and masonry removal (heavy-duty can)",
+    "Concrete and block removal (heavy-duty can)",
     "Yard-waste and landscaping overhaul haul-off",
     "Estate and foreclosure cleanouts across {place}",
     "Commercial and retail build-out debris in {county} County",

@@ -136,14 +136,14 @@ export default function HomePage() {
       <Section id="sizes" eyebrow="Sizes & pricing">
         <SectionHead
           title="Pick a size. See the price. Book it."
-          intro="Three containers, flat rates, and every fee printed below — so you can compare before you call anyone."
+          intro="Three dumpster sizes with flat prices. All costs are listed below, so you know the total before you call."
         />
         <div className="mt-10">
           <DumpstersGrid />
         </div>
         <div className="mt-14 grid gap-8 lg:grid-cols-2">
           <Reveal>
-            <h3 className="font-display text-2xl font-extrabold tracking-tight text-ink">Every fee, in plain English</h3>
+            <h3 className="font-display text-2xl font-extrabold tracking-tight text-ink">What you'll pay</h3>
             <FeesTable className="mt-4" />
           </Reveal>
           <Reveal delay={0.08}>

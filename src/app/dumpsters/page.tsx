@@ -113,7 +113,7 @@ export default function DumpstersPage() {
       <Section id="faq" eyebrow="FAQ" tone="soft">
         <div className="grid gap-12 md:grid-cols-12">
           <div className="md:col-span-4">
-            <h2 className="h-display text-3xl md:text-5xl text-ink">The fine print, plain English.</h2>
+            <h2 className="h-display text-3xl md:text-5xl text-ink">Good to know before you book.</h2>
           </div>
           <div className="md:col-span-8">
             <Faq items={FAQS} />

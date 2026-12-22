@@ -92,7 +92,7 @@ export const FROZEN_DEPTH: Record<string, FrozenSection[]> = {
       heading: "What dispatch needs from the site",
       paragraphs: [
         "A site address that a driver can use, not a lot number with no street. The superintendent's name and a phone that is answered during the drop window. Gate codes. Whether the can sits inside the fence or on the public street. Overhead power. A firm surface. If the set is on the street, say which city so the permit question is asked before the truck rolls.",
-        "Call for the swap when the can is full, not the next morning when the crew is standing around. Same- or next-business-day is the goal from the Brooksville yard. A site in Pinellas or Polk is a longer haul than a site in Spring Hill, and the board reflects that. There is no second yard staging cans overnight in Tampa.",
+        "Call for the swap when the can is full, not the next morning when the crew is standing around. Dispatch sets the swap window from the Brooksville yard. A site in Pinellas or Polk is a longer haul than a site in Spring Hill, and the board reflects that. There is no second yard staging cans overnight in Tampa.",
         "If the building is being torn down by our crew, you do not also need to invent a dumpster plan. Demolition includes haul-off. This page is for jobs where your crew is building or gutting and only the container is ours.",
       ],
     },
@@ -219,7 +219,7 @@ export const FROZEN_DEPTH: Record<string, FrozenSection[]> = {
     {
       heading: "How a cleanout is scheduled",
       paragraphs: [
-        "Same-day is the goal when the board has a gap and the address is close to Brooksville. It is not a guarantee for a full house in Pinellas booked at 4 p.m. Call (352) 238-3147 with the address, the number of rooms, and whether there are stairs. The truck leaves 16297 Cortez Blvd.",
+        "Timing depends on the board and how far the address is from Brooksville. Call (352) 238-3147 with the address, the number of rooms, and whether there are stairs. The truck leaves 16297 Cortez Blvd.",
         "There is no flat junk-removal price on the site. Volume, stairs, and carry distance change the labor. The dumpster prices are published because the cans are standard. A cleanout is not a can. If you can load, rent the can and skip the crew. If you cannot, the crew is the cheaper way to get the house empty, because you will not also spend a weekend and then still need a second can.",
         "Tenant turnovers are usually one unit, one day, if the unit is a normal apartment or house and not a hoarding situation. Say which it is. A turnover that is actually a full estate will not fit the turnover slot.",
       ],

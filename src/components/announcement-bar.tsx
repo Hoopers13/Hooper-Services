@@ -4,7 +4,7 @@ import { ArrowUpRight, Phone, Truck, Sparkles } from "lucide-react";
 import { SITE, SISTER_SITE } from "@/lib/site";
 
 const items = [
-  { Icon: Truck, label: "Same-day delivery goal" },
+  { Icon: Truck, label: "Local delivery from Brooksville" },
   { Icon: Sparkles, label: "Flat-rate roll-offs from $512" },
   // wide: only shown once there is room beside the cross-site referral link
   { Icon: Phone, label: "Family-owned · Brooksville, FL", wide: true },

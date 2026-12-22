@@ -25,8 +25,8 @@ const FAQS: { q: string; a: string }[] = [
     a: "Residential rentals include a 14-day window; commercial rentals are on 30-day terms. Extensions and swaps are available — call the office and we'll schedule it.",
   },
   {
-    q: "Do you deliver dumpsters the same day?",
-    a: "We aim for same- or next-business-day delivery from the Brooksville yard once the address is known. It depends on the board and the drive. It is not a separate guarantee by county.",
+    q: "How soon can you deliver a dumpster?",
+    a: "Dispatch confirms the delivery window when you call with the address. It depends on the schedule and the drive from the Brooksville yard.",
   },
   {
     q: "What can't go in the dumpster?",

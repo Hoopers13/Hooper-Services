@@ -157,7 +157,7 @@ export function VideoHero({
                 align === "center" && "justify-center"
               )}
             >
-              {["Same-day delivery goal", "Flat-rate pricing", "Family-owned in Brooksville"].map((t) => (
+              {["Local delivery from Brooksville", "Flat-rate pricing", "Family-owned in Brooksville"].map((t) => (
                 <li key={t} className="inline-flex items-center gap-2">
                   <Check className="h-4 w-4 text-brand-300" aria-hidden />
                   {t}

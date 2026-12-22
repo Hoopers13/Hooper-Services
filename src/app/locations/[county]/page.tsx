@@ -29,7 +29,7 @@ export async function generateMetadata({
   if (!c) return {};
   return {
     title: `${c.name}, FL — Roll-Off Dumpsters, Demolition & Materials`,
-    description: `${c.blurb} Same-day delivery goal, flat-rate pricing, family-owned out of Brooksville.`,
+    description: `${c.blurb} Flat-rate pricing, family-owned out of Brooksville.`,
     alternates: { canonical: `/locations/${c.slug}` },
   };
 }
@@ -59,7 +59,7 @@ export default async function CountyPage({
           { k: "Communities", v: String(places.length) },
           { k: "County seat", v: c.seat },
           { k: "Dispatch", v: "Brooksville" },
-          { k: "Delivery", v: "Same-day goal" },
+          { k: "Delivery", v: "From Brooksville" },
         ]}
       >
         <Button href="/contact" variant="primary" withArrow>

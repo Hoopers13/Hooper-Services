@@ -23,7 +23,7 @@ import { CITIES } from "@/lib/cities";
 const HOME_FAQS = [
   {
     q: "How fast can you drop a dumpster?",
-    a: "Most orders are scheduled for same- or next-business-day delivery across Hernando, Pasco, Citrus, Hillsborough and Pinellas counties. Call before 11am for the best chance of same-day service.",
+    a: "We deliver across Hernando, Pasco, Citrus, Hillsborough and Pinellas counties from our Brooksville yard. Call and dispatch will confirm your delivery window.",
   },
   {
     q: "What size dumpster do I need?",
@@ -74,7 +74,7 @@ export default function HomePage() {
             <ul className="mt-6 grid max-w-xl gap-2 sm:grid-cols-2">
               {[
                 "Delivery, pickup & dump fees included",
-                "Same-day delivery goal",
+                "Local Brooksville dispatch",
                 "14 days residential · 30 commercial",
                 "Local dispatch — a person answers",
               ].map((t) => (

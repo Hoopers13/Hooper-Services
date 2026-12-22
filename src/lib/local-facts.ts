@@ -112,7 +112,7 @@ export function placeDossier(place: Place, service?: PseoService) {
         service.promise,
         proof,
         price,
-        `The truck still leaves ${SITE.address.city} and drives about ${miles} miles ${direction} before it reaches ${place.name}. Same- or next-business-day is the scheduling goal across that haul, not a guarantee that ignores the address.`,
+        `The truck still leaves ${SITE.address.city} and drives about ${miles} miles ${direction} before it reaches ${place.name}. Dispatch confirms the delivery window for that haul when you call.`,
       ],
     });
   }

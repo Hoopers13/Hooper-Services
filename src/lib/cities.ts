@@ -28,7 +28,7 @@ export const CITIES: City[] = [
     name: "Spring Hill",
     county: "Hernando",
     intro:
-      "Same-day roll-off rentals across Spring Hill — from Mariner to Deltona, Pinehurst to Linden.",
+      "Roll-off rentals across Spring Hill — from Mariner to Deltona, Pinehurst to Linden.",
     neighborhoods: ["Timber Pines", "Pinehurst", "Glen Lakes", "Wellington"],
     zip: ["34606", "34608", "34609", "34610"],
   },
@@ -85,7 +85,7 @@ export const CITIES: City[] = [
     name: "New Port Richey",
     county: "Pasco",
     intro:
-      "Same- and next-day roll-off service across New Port Richey, Trinity and Jasmine Estates.",
+      "Roll-off service across New Port Richey, Trinity and Jasmine Estates.",
     neighborhoods: ["Trinity", "Jasmine Estates", "Downtown NPR"],
   },
   {

@@ -224,8 +224,8 @@ export const FROZEN_SERVICES: FrozenServicePage[] = [
     ],
     faqs: [
       {
-        q: "Do you swap construction dumpsters the same day?",
-        a: "Same- or next-business-day is the goal from the Brooksville yard once dispatch has the address. It depends on the board and the drive.",
+        q: "How fast can you swap a construction dumpster?",
+        a: "Dispatch sets the swap window once it has the address. It depends on the board and the drive from the Brooksville yard.",
       },
       {
         q: "Is builder pricing the same as the $512 and $617 card?",
@@ -491,7 +491,7 @@ export const FROZEN_SERVICES: FrozenServicePage[] = [
         paragraphs: [
           "It is a loaded cleanout. Furniture, appliances, yard debris, and the contents of a garage or a vacant rental. The crew does the lifting. That is the difference from a dumpster rental, where you load the can yourself for $512 or $617. If you can load, rent the can. If you cannot, or the house is full, book the crew.",
           "Estate, foreclosure, and heavy cleanouts are accepted. A house packed wall to wall is a walkthrough, not a guess from one photo of the driveway. Appliances and electronics are recycled, donated, or disposed of properly. The published rule is that nothing is dumped on a roadside.",
-          "Same-day hauling is the goal on most cleanouts when the board allows it. It is the same Brooksville dispatch as the dumpsters. A cleanout in Pinellas or Polk is a longer slot than a garage in Spring Hill.",
+          "Cleanout hauling is scheduled around the board. It is the same Brooksville dispatch as the dumpsters. A cleanout in Pinellas or Polk is a longer slot than a garage in Spring Hill.",
           YARD,
           "There is no flat junk-removal price on this website. The dumpster card is published because the cans are standard. A cleanout depends on volume, stairs, and how far the crew carries each piece. Call (352) 238-3147 with the address and photos.",
         ],

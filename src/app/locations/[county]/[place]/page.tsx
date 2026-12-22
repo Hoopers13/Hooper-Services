@@ -42,7 +42,7 @@ export async function generateMetadata({
   if (!p || !c || p.county !== c.slug) return {};
   return {
     title: `${p.name}, FL — Roll-Off Dumpsters, Demolition & More`,
-    description: `All services Hoopers offers in ${p.name}, ${c.name}: roll-off dumpsters, demolition, junk removal, fill dirt and crushed concrete. Same-day delivery goal.`,
+    description: `All services Hoopers offers in ${p.name}, ${c.name}: roll-off dumpsters, demolition, junk removal, fill dirt and crushed concrete. Flat-rate pricing, family-owned out of Brooksville.`,
     alternates: { canonical: `/locations/${c.slug}/${p.slug}` },
   };
 }

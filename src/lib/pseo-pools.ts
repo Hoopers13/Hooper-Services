@@ -20,7 +20,7 @@ export const TITLE_PATTERNS: string[] = [
   "{place} {name} Company",
   "{Svc} Serving {place}, FL",
   "{place}, FL — {Svc}",
-  "Same-Day {Svc} in {place}, FL",
+  "Local {Svc} in {place}, FL",
   "{Svc} in {place} | Hoopers Services",
   "Affordable {Svc} in {place}, FL",
   "{place} {name} — Flat-Rate Pricing",
@@ -35,13 +35,13 @@ export const TITLE_PATTERNS: string[] = [
 
 export const META_PATTERNS: string[] = [
   "{promise} Serving {place} and the rest of {county} County from our Brooksville yard. Call (352) 238-3147.",
-  "{place}, FL {svc} — {promise} Same-day delivery goal across {county} County.",
+  "{place}, FL {svc} — {promise} Local delivery across {county} County.",
   "Need {svc} in {place}? {promise} Family-owned {county} County locals — call (352) 238-3147.",
-  "{Svc} in {place}, FL. {promise} Flat-rate, no hidden fees, same-day goal.",
+  "{Svc} in {place}, FL. {promise} Flat-rate, no hidden fees, local dispatch.",
   "Book {svc} in {place}, FL. {promise} Owned trucks, local crews, straight pricing.",
   "{place} {svc} by Hoopers. {promise} About {miles} miles from our Brooksville HQ.",
   "Looking for {svc} in {place}, {county} County? {promise} Call and talk to a real person.",
-  "{promise} We serve {place} and all of {county} County, FL — same-day is the goal.",
+  "{promise} We serve {place} and all of {county} County, FL from Brooksville.",
   "{svc} in {place}, FL done right. {promise} Locally owned, ~{miles} mi from your job.",
   "Hoopers handles {svc} across {place}. {promise} One flat price, no runaround.",
   "{place} {svc} you can trust. {promise} Call (352) 238-3147 for a same-day quote.",
@@ -49,17 +49,17 @@ export const META_PATTERNS: string[] = [
   "{promise} {place} sits inside our core {county} County route — book {svc} today.",
   "{svc} for {place} homeowners and contractors. {promise} Owned iron, local crews.",
   "Get {svc} in {place}, FL from a real local company. {promise} Straight pricing.",
-  "{place}, FL {svc} — {promise} About {miles} miles out, same-day is the goal.",
+  "{place}, FL {svc} — {promise} About {miles} miles from our Brooksville yard.",
   "Reliable {svc} in {place}. {promise} Family-owned since day one in {county} County.",
   "Skip the chains — {svc} in {place} from Hoopers. {promise} Call and talk to us.",
   "{Svc} in {place}, {county} County, FL. {promise} Upfront pricing, no surprise fees.",
-  "Same-day {svc} is the goal in {place}. {promise} Book online or by phone today.",
+  "Local {svc} in {place}. {promise} Book online or by phone today.",
 ];
 
 export const SUBHEADLINES: string[] = [
   "Family-owned out of Brooksville, dispatching to {place} every working day.",
   "Flat-rate pricing, owned trucks, and a crew that actually shows up in {place}.",
-  "Same-day delivery is the goal — {place} sits right inside our {county} County route.",
+  "{place} sits right inside our {county} County route.",
   "No call centers. Book with the same people who route your {place} driver.",
   "About {miles} miles from our yard, so {place} service happens fast.",
   "The price we quote is the price you pay — no surprise fees in {place}.",
@@ -90,26 +90,26 @@ export const SUBHEADLINES: string[] = [
  * ------------------------------------------------------------------ */
 
 export const INTRO_BLOCKS: string[] = [
-  "Hoopers delivers {svc} to {place} every working day. We're about {miles} miles away in Brooksville, the county seat of Hernando, and {place} sits inside our core {county} County route — same-day drops are the goal, never an upcharge.",
+  "Hoopers delivers {svc} to {place} every working day. We're about {miles} miles away in Brooksville, the county seat of Hernando, and {place} sits inside our core {county} County route — no long-haul upcharge.",
   "If you're booking {svc} in {place}, you're booking the same family-owned crew that's been hauling out of Brooksville for years. {place} is about {miles} miles from our yard, well inside our {county} County dispatch radius.",
   "{place} homeowners and contractors lean on Hoopers for {svc} because we're close — about {miles} miles up the road — and we answer the phone ourselves. {county} County is our backyard.",
   "When {place} needs {svc}, Hoopers is the local call. Our Brooksville yard is roughly {miles} miles out, so trucks reach {place} fast and pickups don't drag on.",
   "Hoopers has run {svc} across {county} County for years, and {place} is squarely on our daily route — about {miles} miles from the yard. You get a local crew, not a call center.",
   "For {svc} in {place}, you want a company that knows the area. We're a family-owned outfit about {miles} miles away in Brooksville, and {place} is part of our core {county} County service map.",
   "{place} sits well within Hoopers' {county} County coverage — about {miles} miles from our Brooksville base — so {svc} is quick to schedule and quick to complete.",
-  "Need {svc} in {place}? Hoopers dispatches owned trucks from Brooksville, roughly {miles} miles away, keeping {place} service same-day whenever the schedule allows.",
+  "Need {svc} in {place}? Hoopers dispatches owned trucks from Brooksville, roughly {miles} miles away, keeping {place} service quick and local.",
   "Hoopers is the {county} County crew {place} calls for {svc}. We're local, we're about {miles} miles out, and we run our own equipment start to finish.",
-  "From our Brooksville yard about {miles} miles from {place}, Hoopers handles {svc} with flat pricing and a same-day delivery goal across {county} County.",
+  "From our Brooksville yard about {miles} miles from {place}, Hoopers handles {svc} with flat pricing and local delivery across {county} County.",
   "{place} is one of the {county} County communities we serve daily. For {svc}, our crew rolls out of Brooksville — around {miles} miles away — and keeps you posted the whole way.",
   "Booking {svc} in {place} should be simple. With Hoopers you reach a real person in Brooksville, about {miles} miles up the road, and a truck that shows when promised.",
   "Hoopers built its name on {svc} across {county} County, and {place} has been part of the route from the start. We're about {miles} miles out in Brooksville, so scheduling is quick and pickups don't linger.",
   "There's no middleman when you book {svc} in {place} with Hoopers. You talk to the office, the office talks to the driver, and the driver rolls out of Brooksville about {miles} miles away — all under one roof.",
   "For {place} property owners, {svc} shouldn't be a guessing game. Hoopers quotes a flat number, dispatches owned trucks from our Brooksville yard {miles} miles off, and sticks to the window we promise.",
   "{place} contractors and homeowners call Hoopers for {svc} because we're close, we're local, and we pick up the phone. Our {county} County base is roughly {miles} miles from your job.",
-  "When the job in {place} calls for {svc}, Hoopers brings owned equipment and a crew that knows the area. Brooksville is about {miles} miles away, keeping {county} County service same-day whenever we can.",
+  "When the job in {place} calls for {svc}, Hoopers brings owned equipment and a crew that knows the area. Brooksville is about {miles} miles away, keeping {county} County service quick and local.",
   "Hoopers has spent years handling {svc} for {county} County, and {place} is squarely on the map. From our Brooksville yard about {miles} miles out, you get straight pricing and a real local crew.",
   "Getting {svc} in {place} is as simple as one phone call to Hoopers. We're a family-owned outfit about {miles} miles up the road, and {place} is a regular stop on our {county} County route.",
-  "{place} sits comfortably inside Hoopers' daily coverage. For {svc}, our Brooksville crew is roughly {miles} miles away — close enough for same-day, local enough to know your streets.",
+  "{place} sits comfortably inside Hoopers' daily coverage. For {svc}, our Brooksville crew is roughly {miles} miles away — close enough to be quick, local enough to know your streets.",
   "Need {svc} handled in {place} without the runaround? Hoopers runs its own trucks and iron out of Brooksville, about {miles} miles from you, and answers to you directly across {county} County.",
   "Hoopers is the {county} County name {place} trusts for {svc}. Owned trucks, owned equipment, and a Brooksville yard about {miles} miles out mean fast scheduling and no subcontractors.",
 ];
@@ -153,7 +153,7 @@ export const BODY_CATEGORY: Record<ServiceCategory, string[]> = {
     "Our flat rate includes delivery, pickup, dump fees, and a generous tonnage allowance, so most {place} homeowners never see an overage.",
     "The 14-day residential window (30 days on commercial terms) gives {place} projects room to breathe, and swaps or extensions are a quick phone call away.",
     "For heavier loads like concrete and masonry, we bring a heavy-duty can rated for dense material.",
-    "Contractors running multiple {place} sites get standing-account pricing and same-day swap-outs to keep crews productive.",
+    "Contractors running multiple {place} sites get standing-account pricing and quick swap-outs to keep crews productive.",
     "We flag whether your {place} placement needs a right-of-way permit before the truck ever rolls.",
     "The 20-yard's low-profile walls make hand-loading heavy debris easy on any {place} driveway.",
     "Roofing tear-offs, remodels, and whole-house cleanouts all fit our {place} container lineup.",
@@ -221,7 +221,7 @@ export const BODY_CATEGORY: Record<ServiceCategory, string[]> = {
   junk: [
     "Our {place} junk crew does the lifting — you point, we carry it out, load the truck, and haul it away.",
     "Furniture, appliances, e-waste, and yard debris from a {place} cleanout all go in one trip.",
-    "Same-day and next-day pickups keep {place} rental turnovers and estate cleanouts on schedule.",
+    "Quick pickups keep {place} rental turnovers and estate cleanouts on schedule.",
     "We divert donatable and recyclable items whenever possible instead of sending everything to the landfill.",
     "No cherry-picking — we take the whole {place} load, not just the valuable pieces.",
     "Pricing is flat and upfront by the load, so {place} customers know the number before we start.",
@@ -362,7 +362,7 @@ export const BENEFITS_SHARED: string[] = [
   "One flat rate that includes delivery, pickup, and dump fees — the number quoted is the number you pay.",
   "A family-owned crew out of Brooksville that answers the phone and shows up when we say.",
   "Owned trucks and owned equipment — no subcontractors, no finger-pointing.",
-  "Same-day service is the goal when you call before mid-morning.",
+  "Dispatch confirms your delivery window when you call.",
   "The same person who books your job is the one routing your driver.",
   "Clean, branded equipment you're not embarrassed to have on the property.",
   "Straight answers on sizing, timing, and price — no runaround.",
@@ -388,14 +388,14 @@ export const BENEFITS_CATEGORY: Record<ServiceCategory, string[]> = {
     "Generous included tonnage, so most homeowners never hit an overage.",
     "14-day residential / 30-day commercial rental window, with easy swaps and extensions.",
     "Mixed C&D debris welcome — no three-way sorting required.",
-    "Same-day swap-outs to keep active job sites moving.",
+    "Quick swap-outs to keep active job sites moving.",
     "Flat pricing from $512 with the tonnage built in.",
     "Fast, no-drama pickup the day you call it done.",
     "Right-sized recommendations so you don't pay for a second haul.",
     "Low-profile walls on the 20-yard make loading by hand easy.",
     "Driveway boards on every drop to protect concrete and pavers.",
     "Clear guidance on right-of-way permits before the can arrives.",
-    "Standing-account pricing and same-day swaps for busy {place} contractors.",
+    "Standing-account pricing and quick swaps for busy {place} contractors.",
     "Weekend drops and next-day pickups to fit your project timeline.",
     "Honest sizing advice — we won't upsell you into a can you don't need.",
     "Mixed C&D, roofing, household, and yard waste all welcome in one can.",
@@ -457,7 +457,7 @@ export const BENEFITS_CATEGORY: Record<ServiceCategory, string[]> = {
   junk: [
     "Full-service loading — you point, we carry it out.",
     "Furniture, appliances, and estate cleanouts hauled in one trip.",
-    "Same-day and next-day pickups across the service area.",
+    "Quick pickups across the service area.",
     "Donatable and recyclable items diverted whenever possible.",
     "No cherry-picking — we take the whole load.",
     "Flat, upfront pricing by the load, not by the guilt trip.",
@@ -481,7 +481,7 @@ export const BENEFITS_CATEGORY: Record<ServiceCategory, string[]> = {
 export const GEO_BLOCKS: string[] = [
   "{place} is one of the communities we serve across {county} County, FL.",
   "We're about {miles} miles from {place}, so response times stay short.",
-  "Our Brooksville base keeps {place} well inside same-day range.",
+  "Our Brooksville base keeps {place} well inside our daily route.",
   "From {place} to the rest of {county} County, it's the same crew and the same pricing.",
   "We know {place}'s neighborhoods, HOAs, and permit desks firsthand.",
   "Serving {place} alongside the surrounding {county} County towns and communities.",
@@ -541,7 +541,7 @@ export const AUTHORITY_BLOCKS: string[] = [
 export const CTA_BLOCKS: string[] = [
   "Ready to schedule {svc}? Call or send a quick note with the {place} address — we'll confirm pricing and a window before you hang up.",
   "Have {svc} on the calendar this week? Get us on the phone — we'll lock the {place} date and the price together.",
-  "Need {svc} fast? Same-day is the goal. Call the office or submit the quote form and we'll get back to you within the hour.",
+  "Need {svc} fast? Call the office or submit the quote form and we'll get back to you within the hour.",
   "Let's get your {place} {name} handled. Call (352) 238-3147 or request a written quote online.",
   "One call books it. Tell us about your {place} project and we'll quote it on the spot.",
   "Skip the runaround — reach a real person in Brooksville and get your {place} job on the schedule today.",
@@ -557,7 +557,7 @@ export const CTA_BLOCKS: string[] = [
   "Reach a real person in Brooksville and get your {place} job on this week's schedule.",
   "Call now or request a written quote — {svc} in {place} is easier than you think.",
   "From quote to completion, Hoopers keeps your {place} {name} simple and on schedule.",
-  "Same-day is the goal — get us on the phone and let's lock your {place} slot.",
+  "Get us on the phone and let's lock your {place} slot.",
   "Don't let the job sit another week. Book {svc} for {place} with one quick call.",
 ];
 
@@ -570,7 +570,7 @@ export type FaqEntry = { q: string; a: string };
 export const FAQ_SHARED: FaqEntry[] = [
   {
     q: "How soon can you deliver in {place}?",
-    a: "Our goal is same-day in {place} when the truck is loaded by mid-morning. Next-day is almost always possible — we'll confirm the window when you call.",
+    a: "We'll confirm the delivery window for {place} when you call — it depends on the schedule and the drive from Brooksville.",
   },
   {
     q: "Do you charge fuel or environmental fees?",
@@ -609,8 +609,8 @@ export const FAQ_SHARED: FaqEntry[] = [
     a: "We serve {place} and the surrounding communities across {county} County, plus the wider Tampa Bay and Nature Coast region from our Brooksville yard.",
   },
   {
-    q: "Do you offer same-day service in {place}?",
-    a: "Same-day is the goal in {place} when you call before mid-morning and the truck is loaded. Otherwise next-business-day is almost always available.",
+    q: "How soon can you get to {place}?",
+    a: "Dispatch confirms the window when you call. {place} is on our regular route out of Brooksville.",
   },
   {
     q: "How do I pay?",
@@ -662,7 +662,7 @@ export const FAQ_CATEGORY: Record<ServiceCategory, FaqEntry[]> = {
     },
     {
       q: "Can you swap or add a container mid-project in {place}?",
-      a: "Yes — same-day swap-outs and extra cans are a quick call away, which keeps active {place} job sites moving.",
+      a: "Yes — swap-outs and extra cans are a quick call away, which keeps active {place} job sites moving.",
     },
     {
       q: "Will a dumpster damage my driveway in {place}?",
@@ -802,7 +802,7 @@ export const FAQ_CATEGORY: Record<ServiceCategory, FaqEntry[]> = {
     },
     {
       q: "How soon can you do a junk pickup in {place}?",
-      a: "Same-day and next-day pickups are usually available in {place} — great for rental turnovers and estate cleanouts on a deadline.",
+      a: "Quick pickups are usually available in {place} — great for rental turnovers and estate cleanouts on a deadline.",
     },
     {
       q: "Do you handle estate and hoarder cleanouts in {place}?",
@@ -829,7 +829,7 @@ export const PROCESS_BLOCKS: string[] = [
   "Call the Brooksville office or send the quote form with your {place} address and a quick description of the job — you'll talk to a real person, not a call center.",
   "We size the job right the first time, walking you through the options so the {place} truck or crew shows up matched to the work — no wasted trips.",
   "You get a flat, itemized number before anything rolls. The price we quote for your {place} job is the price on the invoice, dump fees and tonnage included.",
-  "We lock a delivery window that fits your {place} schedule — same-day is the goal when you call before mid-morning, next-business-day almost always.",
+  "We lock a delivery window that fits your {place} schedule — dispatch confirms it when you call.",
   "The driver calls ahead with an ETA so you know exactly when we'll reach {place}, and we place equipment on boards to protect your driveway.",
   "When the {place} job is done, one call books pickup or the next phase — swaps, extensions, and add-ons are handled on the same ticket.",
   "We confirm placement and access up front — gate codes, HOA rules, and permit windows are sorted before the {place} truck leaves the yard.",

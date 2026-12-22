@@ -29,8 +29,8 @@ export default function AboutPage() {
             <p className="mt-6 text-lg text-foreground/75 max-w-2xl">
               Hoopers Construction Services, LLC is a professional Construction,
               Demolition and Roll-Off company based in Brooksville, Florida. We
-              own our trucks, our containers and our schedule — which is why our
-              goal stays the same on every job: same-day delivery.
+              own our trucks, our containers and our schedule — which is why we
+              can keep every job on schedule.
             </p>
           </Reveal>
           <Reveal className="lg:col-span-5" delay={0.1}>
@@ -55,14 +55,14 @@ export default function AboutPage() {
             { n: CITIES.length, suffix: "", l: "Service areas across Central Florida" },
             { n: DUMPSTERS.length, suffix: "", l: "Roll-off sizes in stock (15 / 20 / 30 yd)" },
             { n: 80, suffix: "%", l: "Demolition debris recycled" },
-            { n: 0, suffix: "", l: "Goal on every drop: same-day delivery" },
+            { n: 0, suffix: "", l: "Trucks, containers and crews — all our own" },
           ].map((s, i) => (
             <Reveal key={s.l} delay={i * 0.05}>
               <div className="relative overflow-hidden rounded-2xl border border-line bg-white p-7 shadow-[var(--shadow-card)] h-full group hover:-translate-y-1 hover:border-ink hover:shadow-[var(--shadow-lift)] transition-all duration-300">
                 <div className="absolute -top-12 -right-12 h-32 w-32 rounded-full conic-ring opacity-0 group-hover:opacity-60 transition-opacity duration-500" />
                 <div className="relative h-display text-5xl text-ink">
                   {s.n === 0 ? (
-                    "Same-day"
+                    "In-house"
                   ) : (
                     <CountUp to={s.n} suffix={s.suffix} />
                   )}

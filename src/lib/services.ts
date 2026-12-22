@@ -26,11 +26,11 @@ export const SERVICES: Service[] = [
     title: "Roll-Off Dumpster Rental",
     short: "20- and 30-yard roll-off containers delivered fast.",
     description:
-      "Clean, branded roll-off dumpsters for residential cleanouts, renovations, roofing, and commercial construction. Flat-rate pricing, same- or next-day drop-off.",
+      "Clean, branded roll-off dumpsters for residential cleanouts, renovations, roofing, and commercial construction. Flat-rate pricing, local drop-off from Brooksville.",
     icon: Truck,
     image: "/images/dumpsters-fleet-loaded-on-trailer.jpg",
     bullets: [
-      "Same- or next-day delivery across the Nature Coast & Tampa Bay",
+      "Local delivery across the Nature Coast & Tampa Bay",
       "Flat-rate pricing — no per-pound surprises",
       "Driveway-safe drop, contractor-friendly turnaround",
     ],
@@ -146,7 +146,7 @@ export const PROCESS: { step: string; title: string; body: string; icon: LucideI
   {
     step: "02",
     title: "We drop it where you want it",
-    body: "Driveway-safe placement, same- or next-day. We work around tight lots and active sites.",
+    body: "Driveway-safe placement on your schedule. We work around tight lots and active sites.",
     icon: Truck,
   },
   {

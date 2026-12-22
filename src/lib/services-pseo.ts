@@ -24,7 +24,7 @@ export const PSEO_SERVICES: PseoService[] = [
     category: "dumpster",
     intent: "transactional",
     promise:
-      "Flat-rate 20 and 30-yard roll-off containers with same-day delivery goal and clean, branded trucks.",
+      "Flat-rate 20 and 30-yard roll-off containers with local delivery and clean, branded trucks.",
     proof: [
       "Two sizes in stock — 20 and 30 cubic yard, plus a heavy-duty concrete can",
       "Flat-rate pricing from $512, plus a 5% gas surcharge",
@@ -79,7 +79,7 @@ export const PSEO_SERVICES: PseoService[] = [
     proof: [
       "Builder pricing on standing accounts — one PO, all sites",
       "Direct line to dispatch, not a national call center",
-      "Same-day swap-outs to keep crews productive",
+      "Quick swap-outs to keep crews productive",
       "30-day commercial rental terms standard",
     ],
     pillarHref: "/dumpsters",
@@ -188,7 +188,7 @@ export const PSEO_SERVICES: PseoService[] = [
     promise:
       "Full-service hauling for cluttered garages, estate cleanouts, and post-tenant turnovers — we load, you point.",
     proof: [
-      "Same-day hauling on most cleanouts",
+      "Cleanout hauling scheduled around your day",
       "Furniture, appliances, e-waste, and yard debris all handled",
       "Recycled, donated, or properly disposed — never roadside dumped",
       "Estate, foreclosure, and hoarder cleanouts welcomed",

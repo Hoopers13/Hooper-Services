@@ -4,12 +4,11 @@ import { motion, useReducedMotion } from "framer-motion";
 import { Clock, Hammer, Recycle, MapPin } from "lucide-react";
 
 // Every claim here is sourced from the live hoopers site:
-//  - "our goal is to maintain Same Day Delivery"
 //  - "Construction-Based, Demolition and Roll-Off Service"
 //  - "We recycle more than 80% of all our destruction debris"
 //  - "Cover a Large Area to All Corners of the State of Florida"
 const items = [
-  { icon: Clock, k: "Same day", label: "Delivery goal on roll-offs" },
+  { icon: Clock, k: "Local", label: "Owned trucks out of Brooksville" },
   { icon: Hammer, k: "One crew", label: "Construction · demolition · roll-off" },
   { icon: Recycle, k: "80%+", label: "Of demolition debris recycled" },
   { icon: MapPin, k: "Statewide", label: "Demolition reach across Florida" },

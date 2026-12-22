@@ -56,7 +56,7 @@ export const COUNTIES: County[] = [
     state: "FL",
     seat: "Brooksville",
     blurb:
-      "Our home county. Same-day roll-off delivery, demolition, and material hauling across every community from the Gulf coast to the I-75 corridor.",
+      "Our home county. Roll-off delivery, demolition, and material hauling across every community from the Gulf coast to the I-75 corridor.",
   },
   {
     slug: "pasco",
@@ -129,7 +129,7 @@ export const PLACES: Place[] = [
   { slug: "brooksville",      name: "Brooksville",         county: "hernando", type: "city",     lat: 28.5556, lng: -82.3879, zip: ["34601","34602","34604","34605"], legacySlug: "brooksville",   published: true,
     blurb: "Our home base. Roll-off dumpsters and demolition crews dispatched daily from our yard on Cortez Boulevard." },
   { slug: "spring-hill",      name: "Spring Hill",         county: "hernando", type: "cdp",      lat: 28.4769, lng: -82.5232, zip: ["34606","34607","34608","34609","34610"], legacySlug: "spring-hill", published: true,
-    blurb: "Florida's largest CDP — same-day roll-off rentals from Mariner to Deltona, Pinehurst to Linden." },
+    blurb: "Florida's largest CDP — roll-off rentals from Mariner to Deltona, Pinehurst to Linden." },
   { slug: "spring-lake",      name: "Spring Lake",         county: "hernando", type: "cdp",      lat: 28.4794, lng: -82.2331, legacySlug: "spring-lake", published: true },
   { slug: "weeki-wachee",     name: "Weeki Wachee",        county: "hernando", type: "city",     lat: 28.5172, lng: -82.5723, legacySlug: "weeki-wachee", published: true },
   { slug: "weeki-wachee-gardens", name: "Weeki Wachee Gardens", county: "hernando", type: "cdp", lat: 28.5306, lng: -82.6448, published: true },
@@ -196,7 +196,7 @@ export const PLACES: Place[] = [
   { slug: "center-hill",      name: "Center Hill",         county: "sumter", type: "city",     lat: 28.6486, lng: -81.9954, published: true },
   { slug: "coleman",          name: "Coleman",             county: "sumter", type: "city",     lat: 28.8033, lng: -82.0735, published: true },
   { slug: "the-villages",     name: "The Villages",        county: "sumter", type: "cdp",      lat: 28.9342, lng: -81.9598, published: true,
-    blurb: "Florida's largest active-adult community spans Sumter, Lake, and Marion counties — we deliver same-day to all three." },
+    blurb: "Florida's largest active-adult community spans Sumter, Lake, and Marion counties — we deliver to all three." },
 
   // ── Hillsborough ────────────────────────────────────────────────────────
   { slug: "tampa",            name: "Tampa",               county: "hillsborough", type: "city", lat: 27.9506, lng: -82.4572, legacySlug: "tampa",      published: true },

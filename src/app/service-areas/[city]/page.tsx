@@ -33,7 +33,7 @@ export async function generateMetadata({
   const city = getCity(slug);
   if (!city) return {};
   const title = `Dumpster Rental in ${city.name}, FL | Roll-Off, Demolition & Hauling`;
-  const description = `Same- or next-day roll-off dumpster rental, demolition and site work in ${city.name}, ${city.county} County. Flat-rate pricing from Hoopers Construction Services — call ${SITE.phone}.`;
+  const description = `Roll-off dumpster rental, demolition and site work in ${city.name}, ${city.county} County. Flat-rate pricing from Hoopers Construction Services — call ${SITE.phone}.`;
   return {
     title,
     description,
@@ -58,7 +58,7 @@ export default async function CityPage({
   const cityFaqs = [
     {
       q: `How fast can I get a dumpster in ${city.name}?`,
-      a: `Most ${city.name} drops are scheduled same- or next-business-day from our Brooksville yard. Call before 11am for the best chance of same-day service.`,
+      a: `${city.name} drops come from our Brooksville yard. Call and dispatch will confirm your delivery window.`,
     },
     {
       q: `What size dumpster is best for a ${city.name} project?`,
@@ -93,7 +93,7 @@ export default async function CityPage({
           { k: "20-yard", v: twenty?.priceFrom ? `$${twenty.priceFrom}` : "Call" },
           { k: "30-yard", v: thirty?.priceFrom ? `$${thirty.priceFrom}` : "Call" },
           { k: "Rental", v: `${twenty?.residentialDays ?? 14} / ${twenty?.commercialDays ?? 30} days` },
-          { k: "Delivery", v: "Same-day goal" },
+          { k: "Delivery", v: "From Brooksville" },
         ]}
         image={{ src: "/images/citypages-15yd-hoopers-dumpster-driveway.jpg", alt: `Hoopers dumpster on a ${city.name} driveway` }}
       >
@@ -224,7 +224,7 @@ export default async function CityPage({
           ]),
           serviceSchema({
             name: `Roll-Off Dumpster Rental in ${city.name}, FL`,
-            description: `Same- or next-day roll-off dumpster rental, demolition and site work in ${city.name}, ${city.county} County, Florida.`,
+            description: `Roll-off dumpster rental, demolition and site work in ${city.name}, ${city.county} County, Florida.`,
             url: `${SITE.url}/service-areas/${city.slug}`,
             areaServed: `${city.name}, FL`,
           }),

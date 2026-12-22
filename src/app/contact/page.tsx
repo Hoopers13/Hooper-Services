@@ -29,8 +29,8 @@ export default async function ContactPage({
               Tell us what you&apos;re tackling.
             </h1>
             <p className="mt-5 text-foreground/75 max-w-md">
-              Flat-rate quotes in minutes. Drops scheduled same- or
-              next-business-day across Central Florida.
+              Flat-rate quotes in minutes. Local drops across
+              Central Florida from our Brooksville yard.
             </p>
 
             <ul className="mt-10 space-y-5">

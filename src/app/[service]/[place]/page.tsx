@@ -251,7 +251,7 @@ export default async function ServicePlacePage({
           {/* CTA rail */}
           <aside className="lg:col-span-4">
             <div className="lg:sticky lg:top-24 space-y-6">
-              <DispatchCard note={<>Same-day delivery goal across {county?.name ?? "Central Florida"}.</>} />
+              <DispatchCard note={<>Local delivery across {county?.name ?? "Central Florida"} from Brooksville.</>} />
 
               {/* Authority */}
               <div className="rounded-2xl border border-line bg-white p-6">

@@ -46,7 +46,7 @@ export default function HomePage() {
     <>
       <VideoHero
         eyebrow="Brooksville · Spring Hill · Tampa Bay"
-        title="Heavy work, done light."
+        title="Heavy work, done right."
         highlight={[2, 4]}
         subtitle="Roll-off dumpsters, demolition and site work delivered by a family-owned crew that actually shows up. Same-day drops, flat-rate pricing, no runaround."
         primaryCta={{ href: "/book", label: "Book a dumpster" }}

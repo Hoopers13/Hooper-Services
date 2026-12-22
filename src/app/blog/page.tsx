@@ -101,7 +101,7 @@ export default function BlogPage() {
             <p className="mt-3 text-foreground/80 leading-relaxed">
               Count the debris in pickup-truck loads. Around six loads is the 20-yard.
               Around nine or ten, or anything with roofing plus household junk, is the
-              30-yard. If the pile is mostly concrete, block, or brick, ask for the
+              30-yard. If the pile is mostly concrete or block, ask for the
               heavy-duty 20-yard even if the pile looks small — dense material hits the
               tonnage limit before it hits the rim. Have the street address ready. The
               truck leaves Brooksville, and the drop window is set from that drive.

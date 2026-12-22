@@ -102,12 +102,12 @@ export default function HomePage() {
           <div className="relative lg:col-span-6">
             <div className="relative aspect-[4/3] overflow-hidden rounded-2xl border border-line bg-ink-soft shadow-[var(--shadow-lift)]">
               <Image
-                src={asset("/images/work-rolloff-truck-setting-dumpster.jpg")}
-                alt="Hoopers roll-off truck setting a dumpster"
+                src={asset("/images/hero-white-truck.jpg")}
+                alt="Hoopers new white roll-off truck setting a dumpster"
                 fill
                 priority
                 sizes="(min-width:1024px) 50vw, 100vw"
-                className="object-cover"
+                className="object-cover object-[70%_50%]"
               />
             </div>
             <PriceChecker className="relative -mt-24 mx-3 sm:mx-8 lg:absolute lg:-bottom-10 lg:-left-8 lg:mx-0 lg:mt-0 lg:w-[360px]" />

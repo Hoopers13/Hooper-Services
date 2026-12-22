@@ -107,10 +107,10 @@ export default function HomePage() {
                 fill
                 priority
                 sizes="(min-width:1024px) 50vw, 100vw"
-                className="object-cover object-[70%_50%]"
+                className="object-cover object-[60%_50%]"
               />
             </div>
-            <PriceChecker className="relative -mt-24 mx-3 sm:mx-8 lg:absolute lg:-bottom-10 lg:-left-8 lg:mx-0 lg:mt-0 lg:w-[360px]" />
+            <PriceChecker className="relative -mt-24 mx-3 sm:mx-8 lg:-mt-28 lg:-ml-10 lg:mr-0 lg:w-[340px]" />
           </div>
         </Container>
       </section>

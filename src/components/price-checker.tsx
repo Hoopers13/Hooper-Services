@@ -57,7 +57,6 @@ export function PriceChecker({ className }: { className?: string }) {
           {(d.tonsIncluded !== null
             ? [
                 "Delivery & pickup",
-                "Dump fees",
                 `${d.tonsIncluded} tons included`,
                 `${d.residentialDays} days residential · ${d.commercialDays} commercial`,
               ]

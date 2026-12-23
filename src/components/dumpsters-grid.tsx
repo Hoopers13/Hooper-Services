@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { Check, Ruler, Truck, Weight, CalendarDays } from "lucide-react";
+import { ArrowRight, Ruler, Truck, Weight } from "lucide-react";
 import { DUMPSTERS, PRICING_TERMS } from "@/lib/dumpsters";
 import { SITE } from "@/lib/site";
 import { asset } from "@/lib/media";
@@ -14,93 +14,93 @@ import { cn } from "@/lib/utils";
  */
 export function DumpstersGrid() {
   return (
-    <div className="grid gap-5 lg:grid-cols-3">
+    <div className="grid gap-6 lg:grid-cols-3">
       {DUMPSTERS.map((d, i) => {
         const popular = d.slug === "20-yard";
         const specs = [
-          { icon: Ruler, k: "Size", v: `${d.dims.length} × ${d.dims.width} × ${d.dims.height}` },
-          { icon: Truck, k: "Holds", v: d.pickupTruckEquiv.replace("≈ ", "about ") },
+          { icon: Ruler, v: `${d.dims.length.replace(" ft", "")} × ${d.dims.width.replace(" ft", "")} × ${d.dims.height}` },
+          { icon: Truck, v: d.pickupTruckEquiv.replace("≈ ", "About ") },
           d.tonsIncluded !== null
-            ? { icon: Weight, k: "Weight included", v: `${d.tonsIncluded} tons` }
-            : { icon: Weight, k: "Weight & dump fee", v: "No limit · no dump fee" },
-          { icon: CalendarDays, k: "Rental", v: `${d.residentialDays} days res. · ${d.commercialDays} comm.` },
+            ? { icon: Weight, v: `${d.tonsIncluded} tons included` }
+            : { icon: Weight, v: "No weight limit · no dump fee" },
         ];
         return (
           <Reveal key={d.slug} delay={i * 0.06} className="h-full">
             <article
               className={cn(
-                "relative flex h-full flex-col overflow-hidden rounded-2xl border bg-white shadow-[var(--shadow-card)]",
-                popular ? "border-ink ring-1 ring-ink" : "border-line"
+                "group relative flex h-full flex-col overflow-hidden rounded-3xl bg-white transition-shadow duration-300",
+                popular
+                  ? "ring-2 ring-brand shadow-[var(--shadow-lift)]"
+                  : "ring-1 ring-line shadow-[var(--shadow-card)] hover:shadow-[var(--shadow-lift)]"
               )}
             >
-              {popular && (
-                <div className="bg-ink px-5 py-2 text-center text-xs font-semibold uppercase tracking-[0.14em] text-brand-300">
-                  Most requested
-                </div>
-              )}
-              <div className="relative aspect-[16/9] bg-ink-soft">
+              <div className="relative aspect-[16/10] overflow-hidden bg-ink-soft">
                 <Image
                   src={asset(d.image)}
                   alt={`${d.name} roll-off dumpster`}
                   fill
                   sizes="(min-width:1024px) 33vw, 100vw"
-                  className="object-cover"
+                  className="object-cover transition-transform duration-500 group-hover:scale-[1.03]"
                 />
+                {popular && (
+                  <span className="absolute left-4 top-4 rounded-full bg-brand px-3 py-1 text-xs font-semibold text-white shadow">
+                    Most requested
+                  </span>
+                )}
               </div>
-              <div className="flex flex-1 flex-col p-6">
-                <div className="flex items-start justify-between gap-4">
-                  <div>
-                    <h3 className="font-display text-2xl font-extrabold tracking-tight text-ink">{d.name}</h3>
-                    <p className="mt-1 text-sm text-ink-muted">{d.examples[0]}</p>
-                  </div>
-                  <div className="text-right shrink-0">
-                    {d.priceFrom !== null ? (
-                      <>
-                        <p className="font-display text-4xl font-black leading-none text-ink">${d.priceFrom}</p>
-                        <p className="mt-1 text-[11px] font-semibold uppercase tracking-[0.12em] text-ink-muted">flat rate</p>
-                      </>
-                    ) : (
-                      <>
-                        <p className="font-display text-3xl font-black leading-none text-ink">Call</p>
-                        <p className="mt-1 text-[11px] font-semibold uppercase tracking-[0.12em] text-ink-muted">quoted by load</p>
-                      </>
-                    )}
-                  </div>
+
+              <div className="flex flex-1 flex-col p-6 md:p-7">
+                <p className="text-xs font-semibold uppercase tracking-[0.14em] text-blue">
+                  {d.slug === "20-yard-hd" ? "Concrete & block" : "Construction & household"}
+                </p>
+                <h3 className="mt-1.5 font-display text-2xl font-extrabold tracking-tight text-ink">{d.name}</h3>
+
+                <div className="mt-4 flex items-baseline gap-2">
+                  {d.priceFrom !== null ? (
+                    <>
+                      <span className="font-display text-5xl font-black leading-none tracking-tight text-ink">${d.priceFrom}</span>
+                      <span className="text-sm text-ink-muted">flat rate</span>
+                    </>
+                  ) : (
+                    <span className="font-display text-4xl font-black leading-none text-ink">Call for price</span>
+                  )}
                 </div>
 
-                <dl className="mt-5 grid grid-cols-2 gap-px overflow-hidden rounded-lg border border-line bg-line">
-                  {specs.map(({ icon: Icon, k, v }) => (
-                    <div key={k} className="bg-white p-3">
-                      <dt className="flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-[0.1em] text-ink-muted">
-                        <Icon className="h-3.5 w-3.5" aria-hidden /> {k}
-                      </dt>
-                      <dd className="mt-1 text-sm font-semibold text-ink">{v}</dd>
-                    </div>
-                  ))}
-                </dl>
-
-                <p className="mt-5 text-xs font-semibold uppercase tracking-[0.12em] text-ink-muted">Best for</p>
-                <ul className="mt-2 space-y-1.5">
-                  {d.bestFor.map((b) => (
-                    <li key={b} className="flex items-start gap-2 text-[15px] text-ink/85">
-                      <Check className="mt-0.5 h-4 w-4 shrink-0 text-blue" aria-hidden />
-                      {b}
+                <ul className="mt-6 space-y-2.5 border-t border-line pt-5">
+                  {specs.map(({ icon: Icon, v }) => (
+                    <li key={v} className="flex items-center gap-3 text-[15px] text-ink">
+                      <span className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-brand-50">
+                        <Icon className="h-4 w-4 text-blue" aria-hidden />
+                      </span>
+                      {v}
                     </li>
                   ))}
                 </ul>
 
-                <div className="mt-auto pt-6 grid gap-2">
+                <div className="mt-5 flex flex-wrap gap-1.5">
+                  {d.bestFor.map((b) => (
+                    <span key={b} className="rounded-full bg-ink-soft px-3 py-1 text-[13px] text-ink/80">
+                      {b}
+                    </span>
+                  ))}
+                </div>
+
+                <div className="mt-auto pt-7">
                   {d.priceFrom !== null ? (
                     <Link
                       href="/book"
-                      className="inline-flex h-12 items-center justify-center rounded-lg bg-brand text-[15px] font-semibold text-white hover:bg-brand-600"
+                      className={cn(
+                        "inline-flex h-12 w-full items-center justify-center gap-2 rounded-xl text-[15px] font-semibold transition-colors",
+                        popular ? "bg-brand text-white hover:bg-brand-600" : "bg-ink text-white hover:bg-ink-2"
+                      )}
                     >
                       {d.slug === "20-yard-hd" ? "Book the concrete can" : `Book the ${d.size}-yard`}
+                      <ArrowRight className="h-4 w-4" aria-hidden />
                     </Link>
                   ) : (
                     <a
                       href={SITE.phoneHref}
-                      className="inline-flex h-12 items-center justify-center rounded-lg bg-ink text-[15px] font-semibold text-white hover:bg-ink-2"
+                      className="inline-flex h-12 w-full items-center justify-center rounded-xl bg-ink text-[15px] font-semibold text-white hover:bg-ink-2"
                     >
                       Call for a concrete quote
                     </a>

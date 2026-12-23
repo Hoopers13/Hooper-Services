@@ -1,19 +1,19 @@
 import type { Metadata } from "next";
 import { Section, SectionHead } from "@/components/ui/section";
-import { DumpstersGrid, FeesTable } from "@/components/dumpsters-grid";
-import { ItemsGuide, SizeHelper } from "@/components/items-guide";
+import { DumpstersGrid } from "@/components/dumpsters-grid";
+import { ItemsGuide } from "@/components/items-guide";
+import { PricingBreakdown, SizeMatcher, BookingBand } from "@/components/pricing-sections";
 import { PageHero } from "@/components/page-hero";
-import { DispatchCard } from "@/components/dispatch-card";
-import { Reveal } from "@/components/reveal";
 import { Faq } from "@/components/faq";
 import { JsonLd } from "@/components/json-ld";
 import { faqSchema, breadcrumbSchema } from "@/lib/schema";
 import { SITE } from "@/lib/site";
-import { DUMPSTERS, PRICING_TERMS } from "@/lib/dumpsters";
+import { DUMPSTERS } from "@/lib/dumpsters";
 import { Button } from "@/components/ui/button";
 
 const twenty = DUMPSTERS.find((d) => d.slug === "20-yard")!;
 const thirty = DUMPSTERS.find((d) => d.slug === "30-yard")!;
+const hd = DUMPSTERS.find((d) => d.slug === "20-yard-hd")!;
 
 export const metadata: Metadata = {
   title: "Roll-Off Dumpster Rental — 20 & 30 Yard | Sizes & Pricing",
@@ -50,19 +50,14 @@ export default function DumpstersPage() {
         title="Dumpster sizes & flat-rate pricing"
         lead={
           <>
-            Our 20 and 30-yard roll-offs and heavy-duty concrete cans cover everything
-            from a single garage cleanout to a full apartment build. Every price below
-            includes delivery, pickup, dump fees, the rental window and a weight allowance —
-            14 days for residential, 30 days for commercial. Concrete cans have no dump fee
-            and no weight limit.
+            Three sizes, one flat price each. Delivery, pickup, dump fees and your rental
+            window are included — no quote form, no guessing.
           </>
         }
         facts={[
           { k: "20-yard", v: `$${twenty.priceFrom}` },
           { k: "30-yard", v: `$${thirty.priceFrom}` },
-          { k: "Rental", v: `${twenty.residentialDays} / ${twenty.commercialDays} days` },
-          { k: "Extra ton", v: `$${PRICING_TERMS.overagePerTon}` },
-          { k: "Gas surcharge", v: `${PRICING_TERMS.gasSurchargePct}%` },
+          { k: "Concrete can", v: `$${hd.priceFrom}` },
         ]}
         image={{ src: "/images/work-30-yard-dumpsters-on-jobsite.jpg", alt: "Two branded Hoopers 30-yard roll-off dumpsters on a jobsite" }}
       >
@@ -71,36 +66,27 @@ export default function DumpstersPage() {
       </PageHero>
 
       <Section id="sizes" eyebrow="Compare sizes">
-        <SectionHead title="Three containers. One flat price each." />
-        <div className="mt-10">
+        <SectionHead title="Pick your size." intro="Same 20 × 7 ft footprint on every can — the 30-yard just has taller walls." />
+        <div className="mt-12">
           <DumpstersGrid />
         </div>
       </Section>
 
       <Section id="pricing" eyebrow="Pricing" tone="soft">
-        <div className="grid gap-10 lg:grid-cols-12 lg:items-start">
-          <div className="min-w-0 lg:col-span-8">
-            <SectionHead title="Honest pricing, posted on the page." />
-            <p className="mt-5 max-w-2xl text-[17px] leading-relaxed text-ink/80">
-              Overages are billed at <strong className="text-ink">${PRICING_TERMS.overagePerDay}/day</strong> past
-              the rental and <strong className="text-ink">${PRICING_TERMS.overagePerTon}/ton</strong> over the
-              included weight — nothing else.
-            </p>
-            <Reveal className="mt-8">
-              <FeesTable />
-            </Reveal>
-            <h3 className="mt-12 font-display text-2xl font-extrabold tracking-tight text-ink">Which size do I need?</h3>
-            <div className="mt-4">
-              <SizeHelper />
-            </div>
-          </div>
-          <aside className="lg:col-span-4 lg:sticky lg:top-24">
-            <DispatchCard />
-          </aside>
+        <SectionHead title="What's in the price." intro="Everything you need is in the flat rate. Here's the short list of what can cost extra." />
+        <div className="mt-12">
+          <PricingBreakdown />
         </div>
       </Section>
 
-      <Section id="what-goes-in" eyebrow="What goes in">
+      <Section id="which-size" eyebrow="Which size do I need?">
+        <SectionHead title="Find your size by project." />
+        <div className="mt-10">
+          <SizeMatcher />
+        </div>
+      </Section>
+
+      <Section id="what-goes-in" eyebrow="What goes in" tone="soft">
         <SectionHead
           title="What you can toss — and what needs a heads-up."
           intro="Pick the right can up front and the flat rate stays flat."
@@ -110,7 +96,7 @@ export default function DumpstersPage() {
         </div>
       </Section>
 
-      <Section id="faq" eyebrow="FAQ" tone="soft">
+      <Section id="faq" eyebrow="FAQ">
         <div className="grid gap-12 md:grid-cols-12">
           <div className="md:col-span-4">
             <h2 className="h-display text-3xl md:text-5xl text-ink">Good to know before you book.</h2>
@@ -120,6 +106,8 @@ export default function DumpstersPage() {
           </div>
         </div>
       </Section>
+
+      <BookingBand />
 
       <JsonLd data={faqSchema(FAQS)} />
       <JsonLd

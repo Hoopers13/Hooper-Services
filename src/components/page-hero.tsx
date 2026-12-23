@@ -81,7 +81,10 @@ export function PageHero({
               </div>
             )}
             {facts && facts.length > 0 && (
-              <dl className="mt-7 grid max-w-3xl grid-cols-2 gap-px overflow-hidden rounded-xl border border-line bg-line sm:grid-cols-4">
+              <dl
+                className="mt-7 grid max-w-3xl grid-cols-2 gap-px overflow-hidden rounded-xl border border-line bg-line sm:grid-cols-[repeat(var(--cols),minmax(0,1fr))]"
+                style={{ "--cols": Math.min(facts.length, 4) } as React.CSSProperties}
+              >
                 {facts.map((f) => (
                   <div key={f.k} className="bg-white px-4 py-3">
                     <dt className="text-[11px] font-semibold uppercase tracking-[0.12em] text-ink-muted">{f.k}</dt>

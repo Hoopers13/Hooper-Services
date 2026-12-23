@@ -94,10 +94,10 @@ export function ItemsGuide() {
 /** Project → size matcher. Rows come from each container's `bestFor` list. */
 export function SizeHelper() {
   const rows: { project: string; size: string; why: string }[] = [
-    { project: "Kitchen or bath remodel, garage cleanout", size: "20-yard", why: "About 6–7 pickup loads — fits a tight driveway" },
+    { project: "Kitchen or bath remodel, garage cleanout", size: "20-yard", why: "Fits most residential driveways" },
     { project: "Full-house cleanout, 2+ room remodel", size: "20-yard", why: "Our most-requested size for mixed debris" },
     { project: "Mid-size roof tear-off", size: "20-yard", why: "Shingles are heavy — 2 tons included" },
-    { project: "New construction, additions", size: "30-yard", why: "About 9–10 pickup loads, higher walls for bulky items" },
+    { project: "New construction, additions", size: "30-yard", why: "Taller 6 ft walls for bulky items" },
     { project: "Whole-home demo debris, estate cleanout", size: "30-yard", why: "3 tons included, 6 ft walls" },
     { project: "Concrete or block", size: "20-yard HD", why: "$600 flat — no dump fee, no weight limit" },
   ];

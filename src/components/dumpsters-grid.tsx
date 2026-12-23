@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, Ruler, Truck, Weight } from "lucide-react";
+import { ArrowRight, Ruler, Weight } from "lucide-react";
 import { DUMPSTERS, PRICING_TERMS } from "@/lib/dumpsters";
 import { SITE } from "@/lib/site";
 import { asset } from "@/lib/media";
@@ -9,7 +9,7 @@ import { cn } from "@/lib/utils";
 
 /**
  * Size & price cards. Modeled on how the national roll-off sites present sizes
- * (dimensions, pickup-truck loads, best uses) — but with Hoopers' real flat
+ * (dimensions, weight included, best uses) — but with Hoopers' real flat
  * price printed on every card instead of hidden behind a form.
  */
 export function DumpstersGrid() {
@@ -19,7 +19,6 @@ export function DumpstersGrid() {
         const popular = d.slug === "20-yard";
         const specs = [
           { icon: Ruler, v: `${d.dims.length.replace(" ft", "")} × ${d.dims.width.replace(" ft", "")} × ${d.dims.height}` },
-          { icon: Truck, v: d.pickupTruckEquiv.replace("≈ ", "About ") },
           d.tonsIncluded !== null
             ? { icon: Weight, v: `${d.tonsIncluded} tons included` }
             : { icon: Weight, v: "No weight limit · no dump fee" },

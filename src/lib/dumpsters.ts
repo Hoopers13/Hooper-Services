@@ -4,7 +4,6 @@ export type Dumpster = {
   name: string;
   image: string;
   dims: { length: string; width: string; height: string };
-  pickupTruckEquiv: string;
   /** Flat rental price in USD. null = call for pricing. */
   priceFrom: number | null;
   /** Included weight allowance in tons. null = no weight limit (concrete can). */
@@ -43,7 +42,6 @@ export const DUMPSTERS: Dumpster[] = [
     name: "20-Yard C&D",
     image: "/images/dumpsters-20-yard-hoopers-branded.jpeg",
     dims: { length: "20 ft", width: "7 ft", height: "3 ft" },
-    pickupTruckEquiv: "≈ 6–7 pickup loads",
     priceFrom: 512,
     tonsIncluded: 2,
     residentialDays: 14,
@@ -62,7 +60,6 @@ export const DUMPSTERS: Dumpster[] = [
     name: "30-Yard C&D",
     image: "/images/dumpsters-30-yard-hoopers-branded.jpeg",
     dims: { length: "20 ft", width: "7 ft", height: "6 ft" },
-    pickupTruckEquiv: "≈ 9–10 pickup loads",
     priceFrom: 617,
     tonsIncluded: 3,
     residentialDays: 14,
@@ -81,7 +78,6 @@ export const DUMPSTERS: Dumpster[] = [
     name: "20-Yard Concrete (HD)",
     image: "/images/dumpsters-20-yard-hoopers-branded.jpeg",
     dims: { length: "20 ft", width: "7 ft", height: "3 ft" },
-    pickupTruckEquiv: "≈ 6–7 pickup loads",
     priceFrom: 600,
     tonsIncluded: null,
     noDumpFee: true,

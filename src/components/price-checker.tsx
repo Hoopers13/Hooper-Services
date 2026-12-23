@@ -46,7 +46,7 @@ export function PriceChecker({ className }: { className?: string }) {
           <div>
             <p className="font-display text-xl font-extrabold text-ink">{d.name}</p>
             <p className="text-sm text-ink-muted">
-              {d.dims.length} × {d.dims.width} × {d.dims.height} · {d.pickupTruckEquiv.replace("≈ ", "~")}
+              {d.dims.length} × {d.dims.width} × {d.dims.height}
             </p>
           </div>
           <p className="font-display text-5xl font-black leading-none text-ink">

@@ -33,7 +33,7 @@ export const FROZEN_DEPTH: Record<string, FrozenSection[]> = {
       heading: "Jobs that fit a 20-yard",
       paragraphs: [
         "A kitchen and one bathroom: cabinets, a vanity, tile, drywall, and the packaging. A wood deck on a typical house, cut into pieces that sit below the 3-foot wall. A garage that has been a storage unit for a decade, once the appliances and the paint are pulled out and handled separately. A single layer of shingles on a smaller roof, if the crew is not also gutting the interior on the same can.",
-        "Six to seven pickup loads is the practical ceiling, not a suggestion to heap the box. Debris above the rim is a rejected pull. The driver will not tarp a can that is piled into a pyramid. If you are already at the rim and the pile in the yard is still large, stop and call for the 30-yard instead of forcing the 20.",
+        "The rim is the practical ceiling, not a suggestion to heap the box. Debris above the rim is a rejected pull. The driver will not tarp a can that is piled into a pyramid. If you are already at the rim and the pile in the yard is still large, stop and call for the 30-yard instead of forcing the 20.",
         "The footprint is 20 by 7 feet. That fits most residential driveways that can take a truck. Measure the straight length, not the diagonal. A curve, a basketball hoop, or a low oak limb will stop the set even when the square footage looks fine on paper.",
       ],
     },
@@ -48,7 +48,7 @@ export const FROZEN_DEPTH: Record<string, FrozenSection[]> = {
     {
       heading: "The 20-yard against the 30-yard",
       paragraphs: [
-        "The price gap is $105. The capacity gap is about three pickup loads and an extra foot of wall, plus 6 more feet of length. Choose the 20-yard when the driveway is tight and the pile is one room or one roof. Choose the 30-yard when a second drop is likely. Two 20-yard rentals are $1,024 before any overage. One 30-yard is $617. The arithmetic is the reason we ask for pickup loads before we recommend a size.",
+        "The price gap is $105. Both cans have the same 20 by 7 foot footprint; the 30-yard has 6-foot walls instead of 3. Choose the 20-yard when the driveway is tight and the pile is one room or one roof. Choose the 30-yard when a second drop is likely. Two 20-yard rentals are $1,024 before any overage. One 30-yard is $617. The arithmetic is the reason we ask about the job before we recommend a size.",
         "Both cans include 14 days on residential rentals (30 days on commercial terms) and then $15 a day. Both charge $75 per ton past their allowance. The 20-yard allowance is 2 tons. The 30-yard allowance is 3 tons. A heavier, bulkier cleanout often lands inside the 30-yard allowance and outside the 20-yard allowance, which eats the $100 you thought you saved.",
         "The truck still leaves 16297 Cortez Blvd. A 20-yard in Brooksville and a 20-yard in Pasco are the same box and the same $512. The appointment window is what changes with distance.",
       ],
@@ -59,7 +59,7 @@ export const FROZEN_DEPTH: Record<string, FrozenSection[]> = {
       heading: "Jobs that belong in a 30-yard",
       paragraphs: [
         "A whole-house cleanout where the furniture, the carpet, and the kitchen are leaving together. An addition that produces framing offcuts, sheathing, drywall, and packaging for more than a week. A roof tear-off combined with any interior work. Estate houses where the family cannot sort nine rooms into one 20-foot box.",
-        "Nine to ten pickup loads is the working size. The box has the same 20 by 7 foot footprint as the 20-yard, with 6-foot walls instead of 3. Walk the drop spot before you book. If the straight run cannot hold 20 feet of box, the plan is a street set, not a can that cannot be placed.",
+        "This is the can for bigger jobs. The box has the same 20 by 7 foot footprint as the 20-yard, with 6-foot walls instead of 3. Walk the drop spot before you book. If the straight run cannot hold 20 feet of box, the plan is a street set, not a can that cannot be placed.",
         "The walls are 6 feet. Bulky couches and mattresses drop inside instead of riding on top. That is also why a homeowner who is loading alone may prefer the 20-yard: the throw is lower. If a crew is loading, the 6-foot wall is not a problem and the extra volume is the point.",
       ],
     },

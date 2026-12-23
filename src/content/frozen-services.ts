@@ -54,7 +54,7 @@ export const FROZEN_SERVICES: FrozenServicePage[] = [
         heading: "What a dumpster rental includes",
         paragraphs: [
           RATES,
-          "The 20-yard box is 20 feet long, 7 feet wide, and 3 feet high. That is about six to seven pickup-truck loads. It is the can most remodels, roof tear-offs, and house cleanouts actually need. The 30-yard box is 20 feet long, 7 feet wide, and 6 feet high, about nine to ten pickup loads, for additions, whole-home debris, and estate cleanouts.",
+          "The 20-yard box is 20 feet long, 7 feet wide, and 3 feet high. It is the can most remodels, roof tear-offs, and house cleanouts actually need. The 30-yard box is 20 feet long, 7 feet wide, and 6 feet high, for additions, whole-home debris, and estate cleanouts.",
           "The flat rate covers the drop, the rental window, and the included tons. It does not cover a street the truck cannot reach, a city permit you were told to pull, or a load of tires, paint, or batteries. Say those things when you book so the can that shows up is the one that can legally leave.",
           YARD,
         ],
@@ -70,7 +70,7 @@ export const FROZEN_SERVICES: FrozenServicePage[] = [
       {
         heading: "Which can to ask for",
         paragraphs: [
-          "Count the debris in pickup loads before you call. Around six loads of mixed remodel trash is the 20-yard. Roofing plus household junk, or a full house cleanout, is the 30-yard. A pile that is mostly concrete or block is the heavy-duty 20-yard even when the pile looks small. Dense material reaches 2 tons while the box still looks half empty.",
+          "Tell us about the job before you call. Mixed remodel trash is usually the 20-yard. Roofing plus household junk, or a full house cleanout, is the 30-yard. A pile that is mostly concrete or block is the heavy-duty 20-yard even when the pile looks small. Dense material reaches 2 tons while the box still looks half empty.",
           "Do not order a 10-yard from this yard. We do not publish a 10-yard can. The sizes on the card are 20, 30, and the heavy-duty concrete 20. If a smaller pile is all you have, the 20-yard is still the can we drop, at the $512 rate, and you simply will not fill it.",
         ],
       },
@@ -122,7 +122,7 @@ export const FROZEN_SERVICES: FrozenServicePage[] = [
       {
         heading: "What the 20-yard holds",
         paragraphs: [
-          "About six to seven pickup-truck loads. That is a kitchen and bath remodel, a deck tear-off, a single-layer roof on a modest house, or a garage cleanout with some furniture. The walls are low enough that a homeowner can throw debris over the side without a ladder. It is the can we drop most often because it fits a residential driveway and still takes a real remodel.",
+          "The 20-yard fits a kitchen and bath remodel, a deck tear-off, a single-layer roof on a modest house, or a garage cleanout with some furniture. The walls are low enough that a homeowner can throw debris over the side without a ladder. It is the can we drop most often because it fits a residential driveway and still takes a real remodel.",
           RATES,
           "If the debris is concrete or block, do not use this standard 20-yard. Ask for the heavy-duty concrete can. It is the same outer size, but it is rated for dense loads, and it is $600 flat instead of the $512 mixed-debris rate, with no dump fee and no weight limit. A standard can full of concrete will exceed 2 tons long before it looks full, and the $75-per-ton overage will cost more than booking the right box.",
         ],
@@ -130,7 +130,7 @@ export const FROZEN_SERVICES: FrozenServicePage[] = [
       {
         heading: "When the 20-yard is the wrong can",
         paragraphs: [
-          "The 20-yard is the can we publish for a full-house cleanout, a larger remodel, a mid-size roof, and light demo. Use the 30-yard when the pile is a new addition, an estate, or roofing plus an interior gut that will not fit six or seven pickup loads. People who guess low and then order a second 20-yard spend more than starting with the larger can. If you are unsure, describe the pile in pickup loads.",
+          "The 20-yard is the can we publish for a full-house cleanout, a larger remodel, a mid-size roof, and light demo. Use the 30-yard when the pile is a new addition, an estate, or roofing plus an interior gut. People who guess low and then order a second 20-yard spend more than starting with the larger can. If you are unsure, describe the job when you call.",
           YARD,
           "The 20-yard still comes from Brooksville, including jobs in Spring Hill, Pasco, Citrus, and the Tampa side of the map. The rate on this page is the published card. A longer drive does not add a fuel line to the $512. If the street cannot take the truck, we say so before the drop instead of after.",
         ],
@@ -143,7 +143,7 @@ export const FROZEN_SERVICES: FrozenServicePage[] = [
       },
       {
         q: "How big is a 20-yard dumpster?",
-        a: "20 feet long, 7 feet wide, and 3 feet high. About six to seven pickup loads of mixed debris.",
+        a: "20 feet long, 7 feet wide, and 3 feet high.",
       },
       {
         q: "Can I put concrete in a 20-yard?",
@@ -169,7 +169,7 @@ export const FROZEN_SERVICES: FrozenServicePage[] = [
       {
         heading: "What the 30-yard is for",
         paragraphs: [
-          "About nine to ten pickup-truck loads. New construction, room additions, whole-home cleanouts, estate houses, and tenant-improvement debris. The walls are taller, so bulky furniture and roofing bundles sit inside the box instead of stacked above the rim. If the pile includes both a roof and a gutted kitchen, start here.",
+          "The 30-yard is for new construction, room additions, whole-home cleanouts, estate houses, and tenant-improvement debris. The walls are taller, so bulky furniture and roofing bundles sit inside the box instead of stacked above the rim. If the pile includes both a roof and a gutted kitchen, start here.",
           RATES,
           "The 30-yard has the same 20-foot footprint as the 20-yard; only the walls are taller. Measure the straight run before you book. Overhead wires and low tree limbs stop the truck even when the ground is fine. A photo of the drop spot saves a dry run.",
           YARD,
@@ -189,7 +189,7 @@ export const FROZEN_SERVICES: FrozenServicePage[] = [
       },
       {
         q: "How big is a 30-yard dumpster?",
-        a: "20 feet long, 7 feet wide, and 6 feet high. About nine to ten pickup loads.",
+        a: "20 feet long, 7 feet wide, and 6 feet high.",
       },
       {
         q: "Is the 30-yard worth it over the 20-yard?",

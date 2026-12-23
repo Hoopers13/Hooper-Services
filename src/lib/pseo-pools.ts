@@ -673,8 +673,8 @@ export const FAQ_CATEGORY: Record<ServiceCategory, FaqEntry[]> = {
       a: "Hazardous materials, tires with rims, batteries, and freon appliances are excluded. Almost everything else — drywall, lumber, roofing, concrete, soil, furniture — is fine for your {place} can.",
     },
     {
-      q: "How many pickup loads does a 20-yard hold?",
-      a: "Roughly six pickup-truck loads. It's our most popular size in {place} for remodels, deck rebuilds, and mid-size cleanouts.",
+      q: "What is a 20-yard dumpster good for?",
+      a: "It's our most popular size in {place} for remodels, deck rebuilds, and mid-size cleanouts.",
     },
     {
       q: "Do I need to be home for delivery in {place}?",

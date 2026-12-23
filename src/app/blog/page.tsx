@@ -46,7 +46,7 @@ export default function BlogPage() {
               Example: a 20-yard that scales at 2.7 tons is 0.7 tons over 2. At $75 a ton that is $52.50 on top of the $512. A 30-yard that scales at 4.5 tons is 1.5 tons over 3, which is $112.50 on top of the $617. A can that stays 21 days is 7 extra days, $105, on whichever size you rented. Mixed remodel debris usually stays inside the allowance. Dirt, tile, and block usually do not.
             </p>
             <p>
-              We do not publish a 10-yard can. A small pile still uses the 20-yard at $512. Two 20-yard drops are $1,024 before any overage. One 30-yard is $617. If the pile is nine or ten pickup loads, start with the larger can. The 20-yard is still the right call for a full-house cleanout, a larger remodel, a mid-size roof, and light demo when the volume fits six or seven pickup loads and the driveway can hold a 20-foot box.
+              We do not publish a 10-yard can. A small pile still uses the 20-yard at $512. Two 20-yard drops are $1,024 before any overage. One 30-yard is $617. If the job is an addition, an estate, or a whole-home demo, start with the larger can. The 20-yard is still the right call for a full-house cleanout, a larger remodel, a mid-size roof, and light demo when the driveway can hold a 20-foot box.
             </p>
             <p>
               You load a rental. If the crew has to load it, that is junk removal, and it is not priced off this card. If the structure is coming down, that is demolition, and haul-off is part of that crew. Call {SITE.phone}. Trucks leave {SITE.address.street}, {SITE.address.city}. Read the{" "}
@@ -68,7 +68,6 @@ export default function BlogPage() {
               <h2 className="text-2xl font-semibold text-foreground">{d.name}</h2>
               <p className="mt-3 text-foreground/80 leading-relaxed">
                 The box is {d.dims.length} long, {d.dims.width} wide, and {d.dims.height} high.
-                That is {d.pickupTruckEquiv}.{" "}
                 {d.tonsIncluded !== null
                   ? `Included weight is ${d.tonsIncluded} tons.`
                   : "There is no dump fee and no weight limit on this can."}
@@ -99,8 +98,8 @@ export default function BlogPage() {
           <article>
             <h2 className="text-2xl font-semibold text-foreground">How to pick before you call</h2>
             <p className="mt-3 text-foreground/80 leading-relaxed">
-              Count the debris in pickup-truck loads. Around six loads is the 20-yard.
-              Around nine or ten, or anything with roofing plus household junk, is the
+              Most single remodels and cleanouts fit the 20-yard.
+              Additions, estate cleanouts, or roofing plus household junk is the
               30-yard. If the pile is mostly concrete or block, ask for the
               heavy-duty 20-yard even if the pile looks small — dense material hits the
               tonnage limit before it hits the rim. Have the street address ready. The

@@ -43,7 +43,7 @@ export const PSEO_SERVICES: PseoService[] = [
     promise:
       "Our most popular size — 20-yard roll-off for kitchen/bath remodels, deck rebuilds, and mid-size cleanouts. $512 flat with 2 tons.",
     proof: [
-      "20-yard capacity holds ~6 pickup-truck loads of debris",
+      "20-yard and 30-yard sizes, 20 × 7 ft footprint",
       "2 tons included in the $512 flat rate",
       "Low-profile walls make loading by hand simple",
       "14-day residential / 30-day commercial rental window",

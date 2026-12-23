@@ -70,11 +70,11 @@ export function PricingBreakdown() {
 /** Project → size tiles (replaces the "Which size do I need?" table on the sizes page). */
 export function SizeMatcher() {
   const tiles = [
-    { project: "Kitchen or bath remodel", size: "20-yard", why: "About 6–7 pickup loads" },
+    { project: "Kitchen or bath remodel", size: "20-yard", why: "Fits most residential driveways" },
     { project: "Garage or full-house cleanout", size: "20-yard", why: "Our most-requested size" },
     { project: "Mid-size roof tear-off", size: "20-yard", why: `${twenty.tonsIncluded} tons included` },
     { project: "New construction or addition", size: "30-yard", why: "Taller 6 ft walls for bulky loads" },
-    { project: "Whole-home demo or estate cleanout", size: "30-yard", why: `About 9–10 pickup loads, ${thirty.tonsIncluded} tons included` },
+    { project: "Whole-home demo or estate cleanout", size: "30-yard", why: `${thirty.tonsIncluded} tons included` },
     { project: "Concrete or block", size: "Concrete can", why: "No dump fee, no weight limit" },
   ];
   return (

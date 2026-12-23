@@ -46,7 +46,7 @@ export default function BlogPage() {
               Example: a 20-yard that scales at 2.7 tons is 0.7 tons over 2. At $75 a ton that is $52.50 on top of the $512. A 30-yard that scales at 4.5 tons is 1.5 tons over 3, which is $112.50 on top of the $617. A can that stays 21 days is 7 extra days, $105, on whichever size you rented. Mixed remodel debris usually stays inside the allowance. Dirt, tile, and block usually do not.
             </p>
             <p>
-              We do not publish a 10-yard can. A small pile still uses the 20-yard at $512. Two 20-yard drops are $1,024 before any overage. One 30-yard is $617. If the pile is nine or ten pickup loads, start with the larger can. The 20-yard is still the right call for a full-house cleanout, a larger remodel, a mid-size roof, and light demo when the volume fits six or seven pickup loads and the driveway can hold a 16-foot box.
+              We do not publish a 10-yard can. A small pile still uses the 20-yard at $512. Two 20-yard drops are $1,024 before any overage. One 30-yard is $617. If the pile is nine or ten pickup loads, start with the larger can. The 20-yard is still the right call for a full-house cleanout, a larger remodel, a mid-size roof, and light demo when the volume fits six or seven pickup loads and the driveway can hold a 20-foot box.
             </p>
             <p>
               You load a rental. If the crew has to load it, that is junk removal, and it is not priced off this card. If the structure is coming down, that is demolition, and haul-off is part of that crew. Call {SITE.phone}. Trucks leave {SITE.address.street}, {SITE.address.city}. Read the{" "}

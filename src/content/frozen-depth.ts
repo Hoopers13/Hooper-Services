@@ -32,9 +32,9 @@ export const FROZEN_DEPTH: Record<string, FrozenSection[]> = {
     {
       heading: "Jobs that fit a 20-yard",
       paragraphs: [
-        "A kitchen and one bathroom: cabinets, a vanity, tile, drywall, and the packaging. A wood deck on a typical house, cut into pieces that sit below the 5-foot wall. A garage that has been a storage unit for a decade, once the appliances and the paint are pulled out and handled separately. A single layer of shingles on a smaller roof, if the crew is not also gutting the interior on the same can.",
+        "A kitchen and one bathroom: cabinets, a vanity, tile, drywall, and the packaging. A wood deck on a typical house, cut into pieces that sit below the 3-foot wall. A garage that has been a storage unit for a decade, once the appliances and the paint are pulled out and handled separately. A single layer of shingles on a smaller roof, if the crew is not also gutting the interior on the same can.",
         "Six to seven pickup loads is the practical ceiling, not a suggestion to heap the box. Debris above the rim is a rejected pull. The driver will not tarp a can that is piled into a pyramid. If you are already at the rim and the pile in the yard is still large, stop and call for the 30-yard instead of forcing the 20.",
-        "The footprint is 16 by 7.5 feet. That fits most residential driveways that can take a truck. Measure the straight length, not the diagonal. A curve, a basketball hoop, or a low oak limb will stop the set even when the square footage looks fine on paper.",
+        "The footprint is 20 by 7 feet. That fits most residential driveways that can take a truck. Measure the straight length, not the diagonal. A curve, a basketball hoop, or a low oak limb will stop the set even when the square footage looks fine on paper.",
       ],
     },
     {
@@ -58,8 +58,8 @@ export const FROZEN_DEPTH: Record<string, FrozenSection[]> = {
     {
       heading: "Jobs that belong in a 30-yard",
       paragraphs: [
-        "A whole-house cleanout where the furniture, the carpet, and the kitchen are leaving together. An addition that produces framing offcuts, sheathing, drywall, and packaging for more than a week. A roof tear-off combined with any interior work. Estate houses where the family cannot sort nine rooms into one 16-foot box.",
-        "Nine to ten pickup loads is the working size. The box is 22 feet long, so it needs a straight run the 20-yard does not. Walk it before you book. A 20-foot driveway with a carport column at the end is a 20-yard job even if the debris wants the larger can. In that case the plan is two 20-yard drops or a street set, not a 30-yard that cannot be placed.",
+        "A whole-house cleanout where the furniture, the carpet, and the kitchen are leaving together. An addition that produces framing offcuts, sheathing, drywall, and packaging for more than a week. A roof tear-off combined with any interior work. Estate houses where the family cannot sort nine rooms into one 20-foot box.",
+        "Nine to ten pickup loads is the working size. The box has the same 20 by 7 foot footprint as the 20-yard, with 6-foot walls instead of 3. Walk the drop spot before you book. If the straight run cannot hold 20 feet of box, the plan is a street set, not a can that cannot be placed.",
         "The walls are 6 feet. Bulky couches and mattresses drop inside instead of riding on top. That is also why a homeowner who is loading alone may prefer the 20-yard: the throw is lower. If a crew is loading, the 6-foot wall is not a problem and the extra volume is the point.",
       ],
     },

@@ -54,7 +54,7 @@ export const FROZEN_SERVICES: FrozenServicePage[] = [
         heading: "What a dumpster rental includes",
         paragraphs: [
           RATES,
-          "The 20-yard box is 16 feet long, 7.5 feet wide, and 5 feet high. That is about six to seven pickup-truck loads. It is the can most remodels, roof tear-offs, and house cleanouts actually need. The 30-yard box is 22 feet long, 7.5 feet wide, and 6 feet high, about nine to ten pickup loads, for additions, whole-home debris, and estate cleanouts.",
+          "The 20-yard box is 20 feet long, 7 feet wide, and 3 feet high. That is about six to seven pickup-truck loads. It is the can most remodels, roof tear-offs, and house cleanouts actually need. The 30-yard box is 20 feet long, 7 feet wide, and 6 feet high, about nine to ten pickup loads, for additions, whole-home debris, and estate cleanouts.",
           "The flat rate covers the drop, the rental window, and the included tons. It does not cover a street the truck cannot reach, a city permit you were told to pull, or a load of tires, paint, or batteries. Say those things when you book so the can that shows up is the one that can legally leave.",
           YARD,
         ],
@@ -108,10 +108,10 @@ export const FROZEN_SERVICES: FrozenServicePage[] = [
     slug: "20-yard-dumpster",
     title: "20 Yard Dumpster Rental in Brooksville, FL",
     description:
-      "20 yard dumpster rental is $512 with 2 tons and 14 days. The box is 16 ft by 7.5 ft by 5 ft. Call Hoopers at (352) 238-3147.",
+      "20 yard dumpster rental is $512 with 2 tons and 14 days. The box is 20 ft by 7 ft by 3 ft. Call Hoopers at (352) 238-3147.",
     h1: "20 yard dumpster rental in Brooksville, Florida",
     lead:
-      "The 20-yard dumpster rental from Hoopers is $512, with 2 tons and 14 days included, in a box that is 16 feet long, 7.5 feet wide, and 5 feet high.",
+      "The 20-yard dumpster rental from Hoopers is $512, with 2 tons and 14 days included, in a box that is 20 feet long, 7 feet wide, and 3 feet high.",
     links: [
       { href: "/dumpster-rental", label: "All dumpster rentals" },
       { href: "/30-yard-dumpster", label: "When you need the 30-yard" },
@@ -143,7 +143,7 @@ export const FROZEN_SERVICES: FrozenServicePage[] = [
       },
       {
         q: "How big is a 20-yard dumpster?",
-        a: "16 feet long, 7.5 feet wide, and 5 feet high. About six to seven pickup loads of mixed debris.",
+        a: "20 feet long, 7 feet wide, and 3 feet high. About six to seven pickup loads of mixed debris.",
       },
       {
         q: "Can I put concrete in a 20-yard?",
@@ -155,10 +155,10 @@ export const FROZEN_SERVICES: FrozenServicePage[] = [
     slug: "30-yard-dumpster",
     title: "30 Yard Dumpster Rental in Brooksville, FL",
     description:
-      "30 yard dumpster rental is $617 with 3 tons and 14 days. The box is 22 ft by 7.5 ft by 6 ft. Call Hoopers at (352) 238-3147.",
+      "30 yard dumpster rental is $617 with 3 tons and 14 days. The box is 20 ft by 7 ft by 6 ft. Call Hoopers at (352) 238-3147.",
     h1: "30 yard dumpster rental in Brooksville, Florida",
     lead:
-      "The 30-yard dumpster rental from Hoopers is $617, with 3 tons and 14 days included, in a box that is 22 feet long, 7.5 feet wide, and 6 feet high.",
+      "The 30-yard dumpster rental from Hoopers is $617, with 3 tons and 14 days included, in a box that is 20 feet long, 7 feet wide, and 6 feet high.",
     links: [
       { href: "/dumpster-rental", label: "All dumpster rentals" },
       { href: "/20-yard-dumpster", label: "The smaller 20-yard" },
@@ -171,7 +171,7 @@ export const FROZEN_SERVICES: FrozenServicePage[] = [
         paragraphs: [
           "About nine to ten pickup-truck loads. New construction, room additions, whole-home cleanouts, estate houses, and tenant-improvement debris. The walls are taller, so bulky furniture and roofing bundles sit inside the box instead of stacked above the rim. If the pile includes both a roof and a gutted kitchen, start here.",
           RATES,
-          "The 30-yard needs more driveway than the 20-yard because it is 22 feet long. Measure the straight run before you book. Overhead wires and low tree limbs stop the truck even when the ground is fine. A photo of the drop spot saves a dry run.",
+          "The 30-yard has the same 20-foot footprint as the 20-yard; only the walls are taller. Measure the straight run before you book. Overhead wires and low tree limbs stop the truck even when the ground is fine. A photo of the drop spot saves a dry run.",
           YARD,
         ],
       },
@@ -189,7 +189,7 @@ export const FROZEN_SERVICES: FrozenServicePage[] = [
       },
       {
         q: "How big is a 30-yard dumpster?",
-        a: "22 feet long, 7.5 feet wide, and 6 feet high. About nine to ten pickup loads.",
+        a: "20 feet long, 7 feet wide, and 6 feet high. About nine to ten pickup loads.",
       },
       {
         q: "Is the 30-yard worth it over the 20-yard?",

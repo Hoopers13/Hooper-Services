@@ -13,7 +13,7 @@ export const FROZEN_LAST: Record<string, FrozenSection[]> = {
     {
       heading: "Who should not order the 30-yard",
       paragraphs: [
-        "A single-room remodel, a small garage, or any driveway that cannot hold 22 feet of box. Those jobs are the 20-yard at $512, which is also the can we list for a full-house cleanout and a mid-size roof. Ordering this can and then finding it will not fit wastes the delivery window. Measure first. If the debris is concrete, neither standard can is the right quote. Ask for the heavy-duty 20-yard.",
+        "A single-room remodel or a small garage. Those jobs are the 20-yard at $512, which is also the can we list for a full-house cleanout and a mid-size roof. Both cans need a straight 20 feet of driveway, so measure first. If the debris is concrete, neither standard can is the right quote. Ask for the heavy-duty 20-yard.",
         "Homeowners loading alone sometimes want the lower wall of the 20-yard even when the volume wants this one. A crew loading a 6-foot wall does not have that problem. Say who is loading when you call so the recommendation matches the people on site, not a photo of an empty driveway.",
       ],
     },

@@ -14,7 +14,7 @@ export const dynamic = "force-static";
 const FAQS: { q: string; a: string }[] = [
   {
     q: "What size dumpster do I need for a garage cleanout?",
-    a: "A 20-yard roll-off (16' × 7.5' × 5') handles most garage cleanouts. For a full garage + driveway or a whole-house cleanout, step up to a 30-yard.",
+    a: "A 20-yard roll-off (20' × 7' × 3') handles most garage cleanouts. For a full garage + driveway or a whole-house cleanout, step up to a 30-yard.",
   },
   {
     q: "How much does a roll-off dumpster cost in Brooksville, FL?",

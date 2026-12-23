@@ -68,8 +68,7 @@ export default function HomePage() {
             </h1>
             <p className="mt-6 max-w-xl text-lg md:text-xl leading-relaxed text-ink/80">
               Roll-off dumpsters, demolition and site work from a family-owned
-              Brooksville crew. Real flat-rate prices on the page — no ZIP code
-              form, no runaround.
+              Brooksville crew. Real flat-rate prices on the page, no runaround.
             </p>
             <ul className="mt-6 grid max-w-xl gap-2 sm:grid-cols-2">
               {[

@@ -58,6 +58,7 @@ export function PriceChecker({ className }: { className?: string }) {
             ? [
                 "Delivery & pickup",
                 `${d.tonsIncluded} tons included`,
+                `$${PRICING_TERMS.overagePerTon} per ton over included tonnage`,
                 `${d.residentialDays} days residential · ${d.commercialDays} commercial`,
               ]
             : [

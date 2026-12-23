@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Section, SectionHead } from "@/components/ui/section";
 import { DumpstersGrid } from "@/components/dumpsters-grid";
 import { ItemsGuide } from "@/components/items-guide";
-import { PricingBreakdown, SizeMatcher, BookingBand } from "@/components/pricing-sections";
+import { PricingBreakdown, SizeMatcher } from "@/components/pricing-sections";
 import { PageHero } from "@/components/page-hero";
 import { Faq } from "@/components/faq";
 import { JsonLd } from "@/components/json-ld";
@@ -106,8 +106,6 @@ export default function DumpstersPage() {
           </div>
         </div>
       </Section>
-
-      <BookingBand />
 
       <JsonLd data={faqSchema(FAQS)} />
       <JsonLd

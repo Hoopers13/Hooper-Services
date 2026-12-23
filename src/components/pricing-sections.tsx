@@ -1,7 +1,5 @@
-import Link from "next/link";
-import { ArrowRight, CalendarClock, Check, Fuel, Phone, Scale, ShieldCheck, Truck } from "lucide-react";
+import { CalendarClock, Check, Fuel, Scale, ShieldCheck } from "lucide-react";
 import { DUMPSTERS, PRICING_TERMS } from "@/lib/dumpsters";
-import { SITE } from "@/lib/site";
 import { Reveal } from "./reveal";
 
 const twenty = DUMPSTERS.find((d) => d.slug === "20-yard")!;
@@ -95,41 +93,5 @@ export function SizeMatcher() {
         </Reveal>
       ))}
     </div>
-  );
-}
-
-/** Closing booking band. */
-export function BookingBand() {
-  return (
-    <section className="bg-paper py-16 md:py-20">
-      <div className="mx-auto max-w-6xl px-5 sm:px-8">
-        <div className="relative overflow-hidden rounded-3xl bg-brand px-7 py-10 text-white md:px-12 md:py-12">
-          <div className="absolute -right-16 -top-16 h-64 w-64 rounded-full bg-white/10" aria-hidden />
-          <div className="relative flex flex-col gap-8 md:flex-row md:items-center md:justify-between">
-            <div>
-              <p className="flex items-center gap-2 text-sm font-semibold text-white/80">
-                <Truck className="h-4 w-4" aria-hidden /> Family-owned · Brooksville yard
-              </p>
-              <h2 className="mt-3 font-display text-3xl font-extrabold tracking-tight md:text-4xl">Ready to book a dumpster?</h2>
-              <p className="mt-2 text-white/85">Book online in a couple of minutes, or call and a person answers.</p>
-            </div>
-            <div className="flex flex-col gap-3 sm:flex-row">
-              <Link
-                href="/book"
-                className="inline-flex h-12 items-center justify-center gap-2 rounded-xl bg-white px-6 text-[15px] font-semibold text-blue hover:bg-white/90"
-              >
-                Book online <ArrowRight className="h-4 w-4" aria-hidden />
-              </Link>
-              <a
-                href={SITE.phoneHref}
-                className="inline-flex h-12 items-center justify-center gap-2 rounded-xl border border-white/40 px-6 text-[15px] font-semibold text-white hover:bg-white/10"
-              >
-                <Phone className="h-4 w-4" aria-hidden /> {SITE.phone}
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
   );
 }
